@@ -73,12 +73,12 @@ The following table shows the status of each module.
 | ARM                       | Asm   |           |           |
 | BufferManager             | Asm   |           |           |
 | Debugger                  | Asm   |           |           |
-| RTC                       | Asm   |           |           |
+| RTC                       | Asm   | Works     | Partial   |
 | DMAManager                | Asm   |           |           |
 | RTCAdjust                 | Asm   |           |           |
 | RTCHW                     | Asm   |           |           |
 | OSPointer                 | Asm   |           |           |
-| Hourglass                 | Asm   |           |           |
+| Hourglass                 | Asm   | Partial   |           |
 | FileSwitch                | Asm   |           |           |
 | Squash                    | Asm/C |           |           |
 | ResourceFS                | Asm   |           |           |
@@ -127,6 +127,7 @@ The following table shows the status of each module.
 | Percussion                | Asm   |           |           |
 | SoundScheduler            | Asm   |           |           |
 | SharedSound               | Asm   |           |           |
+| SystemBell                | Asm   | Works     | Works     |
 | DeviceFS                  | Asm   |           |           |
 | ParallelDeviceDriver      | Asm   |           |           |
 | ColourTrans               | Asm   |           |           |
@@ -154,10 +155,10 @@ The following table shows the status of each module.
 | ConvertXBM                | C     |           |           |
 | ConvertPCX                | C     |           |           |
 | ConvertClear              | C     |           |           |
-| ImageFileRender           | C     |           |           |
+| ImageFileRender           | C     |           | Works     |
 | ImageFileRender_Artworks  | C     |           |           |
 | Zipper                    | C     |           |           |
-| PrinterBuffer             | Asm   |           |           |
+| PrinterBuffer             | Asm   | Works     | Works     |
 | PDriver                   | Asm   |           |           |
 | PDriverDP                 | Asm   |           |           |
 | PDumperSupport            | Asm   |           |           |
@@ -247,4 +248,4 @@ The following table shows the status of each module.
 | BootNet                   | Asm   |           |           |
 | AUNMsgs                   | Asm   |           |           |
 | !Alarm                    | BASIC |           |           |
-| LibraryHelp               | C     |           |           |
+| LibraryHelp               | C     | -         | Works     |
