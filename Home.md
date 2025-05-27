@@ -66,7 +66,7 @@ The following table shows the status of each module.
 | VideoSW                   | Asm   |           |           |
 | VideoHWVIDC               | Asm   |           |           |
 | VideoHWVF                 | Asm   |           |           |
-| VideoGuard                |       |           |           |
+| VideoGuard                | Asm   |           |           |
 | OSCommands                | Asm   |           |           |
 | FSCommands                | Asm   |           |           |
 | ModuleCommands            | Asm   |           |           |
