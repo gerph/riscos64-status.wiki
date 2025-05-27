@@ -11,26 +11,32 @@ The tools for developing 64-bit components need to be created.
 This section lists the build system components and how they have been addressed.
 
 * `amu` - make tool
+
   Makefile tools can use the standard GNU `make`. Or RISC OS AMU if necessary.
 
 * `cc` - C compiler
+
   Norcroft is not necessary; GNU `gcc` will work fine. CLI transform can be used
   to manipulate the command line to handle RISC OS style filenames.
 
 * `objasm` - Assembler
+
   Norcroft is not necessary; GNU `as` will work fine. However, `as` has ugly
   syntax, so a wrapper can be provided which transforms `objasm` syntax into `as`
   assembler.
 
 * `link` - Linker
+
   Norcroft is not necessary; GNU `ld` will work fine, with a suitable linker
   script. Function signatures can be added with post-processing. Run time
   relocation can be added as necessary.
 
 * `cmhg` - Module header generator
+
   Norcroft is not necessary; CMunge can be used, with suitable modifications.
 
 * `squeeze`/`modsqz` - binary compressor
+
   Not required, as disk space is cheap, and transmission time is low.
 
 
