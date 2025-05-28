@@ -221,6 +221,7 @@ The following table shows the status of each module.
 | !Alarm                    | BASIC |           |           |
 | LibraryHelp               | C     | -         | Works     |
 
+Notes:
 
 [^1]: Vector claims are not supported yet in RISC OS Pyromaniac or CMunge.
 
