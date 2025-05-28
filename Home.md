@@ -31,7 +31,7 @@ The following table shows the status of each module.
 | AppPatcher                | Asm   |           |           |
 | DiagnosticDump            | C     | -         |           |
 | CFrontDemangler           | C     | -         |           |
-| ReadLine                  | Asm   |           |           |
+| ReadLine                  | Asm   | Works     | Partial[^1] |
 | CLIV                      | Asm   |           |           |
 | VideoTTX                  | C     | -         |           |
 | VideoSW                   | Asm   |           |           |
