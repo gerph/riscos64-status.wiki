@@ -4,6 +4,227 @@
 
 This is just some notes on the status of RISC OS 64 development.
 
+
+## Modules
+
+The following table shows the status of each module.
+
+* `Lang` indicates the RISC OS Classic implementation
+* `C-State` indicates whether there is a port to C (for Asm components)
+* `64-state` indicates whether the port works in 64-bit.
+
+| Name                      | Lang  | C-state   | 64-state  |
+|---------------------------|-------|-----------|-----------|
+| UtilityModule             | Asm   |           |           |
+| IRQ                       | Asm   |           |           |
+| TimerManager              | Asm   |           |           |
+| Podule                    | Asm   |           |           |
+| IIC                       | Asm   |           |           |
+| NVRAMHW                   | Asm   |           |           |
+| Conversions               | Asm   |           |           |
+| OSSWIs                    | Asm   |           |           |
+| EvaluateExpression        | Asm   |           |           |
+| SystemVars                | Asm   |           |           |
+| FPEmulator                | Asm   |           |           |
+| SharedCLibrary            | C     | -         |           |
+| UnSqueezeAIF              | Asm   |           |           |
+| AppPatcher                | Asm   |           |           |
+| DiagnosticDump            | C     | -         |           |
+| CFrontDemangler           | C     | -         |           |
+| ReadLine                  | Asm   |           |           |
+| CLIV                      | Asm   |           |           |
+| VideoTTX                  | C     | -         |           |
+| VideoSW                   | Asm   |           |           |
+| VideoHWVIDC               | Asm   |           |           |
+| VideoHWVF                 | Asm   |           |           |
+| VideoGuard                | Asm   |           |           |
+| OSCommands                | Asm   |           |           |
+| FSCommands                | Asm   |           |           |
+| ModuleCommands            | Asm   |           |           |
+| ARM                       | Asm   |           |           |
+| BufferManager             | Asm   |           |           |
+| Debugger                  | Asm   |           |           |
+| RTC                       | Asm   | Works     | Partial[^1]   |
+| DMAManager                | Asm   |           |           |
+| RTCAdjust                 | Asm   |           |           |
+| RTCHW                     | Asm   |           |           |
+| OSPointer                 | Asm   |           |           |
+| Hourglass                 | Asm   | Partial   |           |
+| FileSwitch                | Asm   |           |           |
+| Squash                    | Asm/C |           |           |
+| ResourceFS                | Asm   |           |           |
+| ResourceFiler             | Asm   |           |           |
+| Messages                  | Asm   |           |           |
+| MessageTrans              | Asm   |           |           |
+| FSLock                    | Asm   |           |           |
+| TerritoryManager          | Asm   |           |           |
+| UK                        | Asm   |           |           |
+| International             | Asm   |           |           |
+| SerialDeviceDriver        | Asm   |           |           |
+| SerialDeviceSupport       | Asm   |           |           |
+| Mouse                     | Asm   |           |           |
+| SerialMouse               | Asm   |           |           |
+| PS2Driver                 | Asm   |           |           |
+| InternationalKeyboard     | Asm   |           |           |
+| KeyInput                  | C     | -         |           |
+| FileCore                  | Asm   |           |           |
+| ADFS                      | Asm   |           |           |
+| ADFSFiler                 | Asm   |           |           |
+| RamFS                     | Asm   |           |           |
+| RAMFSFiler                | Asm   |           |           |
+| CDFS                      | Asm   |           |           |
+| CDFSFiler                 | C     | -         |           |
+| DOSFS                     | C     | -         |           |
+| SystemDevices             | Asm   |           |           |
+| PipeFS                    | Asm   |           |           |
+| AIF                       | Asm   |           |           |
+| TransientUtility          | Asm   |           |           |
+| BASIC                     | Asm   |           |           |
+| BASIC64                   | Asm   |           |           |
+| BASICTrans                | Asm   |           |           |
+| Obey                      | Asm   |           |           |
+| DDEUtils                  | Asm   |           |           |
+| PathUtils                 | C     | -         |           |
+| SysLog                    | C     | -         |           |
+| BootCommands              | C     | -         |           |
+| GameModes                 | Asm   |           |           |
+| ScreenModes               | Asm   |           |           |
+| ScreenBlanker             | Asm   |           |           |
+| ScrSaver                  | C     | -         |           |
+| SoundDMA                  | Asm   |           |           |
+| SoundChannels             | Asm   |           |           |
+| WaveSynth                 | Asm   |           |           |
+| StringLib                 | Asm   |           |           |
+| Percussion                | Asm   |           |           |
+| SoundScheduler            | Asm   |           |           |
+| SharedSound               | Asm   |           |           |
+| SystemBell                | Asm   | Works     | Works     |
+| DeviceFS                  | Asm   |           |           |
+| ParallelDeviceDriver      | Asm   |           |           |
+| ColourTrans               | Asm   |           |           |
+| Draw                      | Asm   |           |           |
+| SpriteExtend              | Asm/C |           |           |
+| ColourMap                 | C     | -         |           |
+| BlendTable                | C     | -         |           |
+| InverseTable              | Asm   |           |           |
+| DrawFile                  | C     | -         |           |
+| FontMap                   | C     | -         |           |
+| ZLib                      | C     | -         |           |
+| PNG                       | C     | -         |           |
+| ROMFonts                  | Asm   |           |           |
+| FontManager               | Asm   |           |           |
+| SuperSample               | Asm   |           |           |
+| ImageFileConvert          | C     | -         |           |
+| CompressJPEG              | C     | -         |           |
+| ConvertPNG                | C     | -         |           |
+| ConvertBMP                | C     | -         |           |
+| ConvertGIF                | C     | -         |           |
+| ConvertICO                | C     | -         |           |
+| ConvertPNM                | C     | -         |           |
+| ConvertSprite             | C     | -         |           |
+| ConvertSun                | C     | -         |           |
+| ConvertXBM                | C     | -         |           |
+| ConvertPCX                | C     | -         |           |
+| ConvertClear              | C     | -         |           |
+| ImageFileRender           | C     | -         | Works     |
+| ImageFileRender_Artworks  | C     | -         |           |
+| Zipper                    | C     | -         |           |
+| PrinterBuffer             | Asm   | Works     | Works     |
+| PDriver                   | Asm   |           |           |
+| PDriverDP                 | Asm   |           |           |
+| PDumperSupport            | Asm   |           |           |
+| PDumper24                 | Asm   |           |           |
+| PDumperCX                 | Asm   |           |           |
+| PDumperDM                 | Asm   |           |           |
+| PDumperE2                 | Asm   |           |           |
+| PDumperIW                 | Asm   |           |           |
+| PDumperLJ                 | Asm   |           |           |
+| PDriverPS                 | Asm   |           |           |
+| MakePSFont                | Asm   |           |           |
+| RemotePrinterSupport      | C     | -         |           |
+| RemotePrinterMessages     | Asm   |           |           |
+| WindowManager             | Asm/C |           |           |
+| FilterManager             | Asm   |           |           |
+| RedrawManager             | Asm   |           |           |
+| Desktop                   | Asm   |           |           |
+| IconBorderPlain           | C     | -         |           |
+| IconBorderRound           | C     | -         |           |
+| TaskManager               | Asm   |           |           |
+| ShellCLI                  | Asm   |           |           |
+| DisplayManager            | Asm   |           |           |
+| DragASprite               | Asm   |           |           |
+| DragAnObject              | Asm   |           |           |
+| Filer                     | Asm/C |           |           |
+| FilerSWIs                 | Asm   |           |           |
+| Filer_Action              | C     | -         |           |
+| Free                      | Asm   |           |           |
+| Pinboard                  | Asm   |           |           |
+| ClipboardHolder           | C     | -         |           |
+| WindowScroll              | C     | -         |           |
+| ColourPicker              | C     | -         |           |
+| TaskWindow                | Asm   |           |           |
+| NetI                      | Asm   |           |           |
+| NetFS                     | Asm   |           |           |
+| NetStatus                 | Asm   |           |           |
+| NetFiler                  | Asm   |           |           |
+| NetPrint                  | Asm   |           |           |
+| MbufManager               | Asm   |           |           |
+| Internet                  | C     | -         |           |
+| InetServices              | C     | -         |           |
+| Resolver                  | C     | -         |           |
+| MimeMap                   | C     | -         |           |
+| InternetTime              | C     | -         |           |
+| InetConfigure             | C     | -         |           |
+| DHCPClient                | C     | -         |           |
+| ZeroConf                  | C     | -         |           |
+| RouterDiscovery           | C     | -         |           |
+| Freeway                   | C     | -         |           |
+| FreewayHosts              | C     | -         |           |
+| ShareFS                   | C     | -         |           |
+| LanManFS                  | C     | -         |           |
+| Toolbox                   | C     | -         |           |
+| Window                    | C     | -         |           |
+| Menu                      | C     | -         |           |
+| Iconbar                   | C     | -         |           |
+| ColourDbox                | C     | -         |           |
+| ColourMenu                | C     | -         |           |
+| DCS                       | C     | -         |           |
+| FileInfo                  | C     | -         |           |
+| FontDbox                  | C     | -         |           |
+| FontMenu                  | C     | -         |           |
+| PrintDbox                 | C     | -         |           |
+| ProgInfo                  | C     | -         |           |
+| SaveAs                    | C     | -         |           |
+| Scale                     | C     | -         |           |
+| GDivider                  | C     | -         |           |
+| ToolAction                | C     | -         |           |
+| TextGadgets               | C     | -         |           |
+| ImageFileGadget           | C     | -         |           |
+| CDFSResources             | Asm   |           |           |
+| CDFSdriver                | Asm   |           |           |
+| CDFSSoftATAPI             | Asm   |           |           |
+| CDFSSoftChinonEESOX       | Asm   |           |           |
+| CDFSSoftHitachiEESOX      | Asm   |           |           |
+| CDFSSoftPhilipsEESOX      | Asm   |           |           |
+| CDFSSoftSonyEESOX         | Asm   |           |           |
+| CDFSSoftToshibaEESOX      | Asm   |           |           |
+| LegacyBBC                 | Asm   |           |           |
+| LegacyScreen              | Asm   |           |           |
+| BBCEconet                 | Asm   |           |           |
+| SpriteUtils               | Asm   |           |           |
+| OwnerBanner               | Asm   |           |           |
+| IRQUtils                  | Asm   |           |           |
+| WindowUtils               | Asm   |           |           |
+| CallASWI                  | Asm   |           |           |
+| BootNet                   | Asm   |           |           |
+| AUNMsgs                   | Asm   |           |           |
+| !Alarm                    | BASIC |           |           |
+| LibraryHelp               | C     | -         | Works     |
+
+
+[^1]: Vector claims are not supported yet in RISC OS Pyromaniac or CMunge.
+
+
 ## Tools
 
 
@@ -35,223 +256,9 @@ This section lists the build system components and how they have been addressed.
 
   Norcroft is not necessary; CMunge can be used, with suitable modifications.
 
+  Outstanding issues: Not all interfaces implemented yet.
+
 * `squeeze`/`modsqz` - binary compressor
 
   Not required, as disk space is cheap, and transmission time is low.
 
-
-## Modules
-
-The following table shows the status of each module.
-
-* `Lang` indicates the RISC OS Classic implementation
-* `C-State` indicates whether there is a port to C (for Asm components)
-* `64-state` indicates whether the port works in 64-bit.
-
-| Name                      | Lang  | C-state   | 64-state  |
-|---------------------------|-------|-----------|-----------|
-| UtilityModule             | Asm   |           |           |
-| IRQ                       | Asm   |           |           |
-| TimerManager              | Asm   |           |           |
-| Podule                    | Asm   |           |           |
-| IIC                       | Asm   |           |           |
-| NVRAMHW                   | Asm   |           |           |
-| Conversions               | Asm   |           |           |
-| OSSWIs                    | Asm   |           |           |
-| EvaluateExpression        | Asm   |           |           |
-| SystemVars                | Asm   |           |           |
-| FPEmulator                | Asm   |           |           |
-| SharedCLibrary            | C     |           |           |
-| UnSqueezeAIF              | Asm   |           |           |
-| AppPatcher                | Asm   |           |           |
-| DiagnosticDump            | C     |           |           |
-| CFrontDemangler           | C     |           |           |
-| ReadLine                  | Asm   |           |           |
-| CLIV                      | Asm   |           |           |
-| VideoTTX                  | C     |           |           |
-| VideoSW                   | Asm   |           |           |
-| VideoHWVIDC               | Asm   |           |           |
-| VideoHWVF                 | Asm   |           |           |
-| VideoGuard                | Asm   |           |           |
-| OSCommands                | Asm   |           |           |
-| FSCommands                | Asm   |           |           |
-| ModuleCommands            | Asm   |           |           |
-| ARM                       | Asm   |           |           |
-| BufferManager             | Asm   |           |           |
-| Debugger                  | Asm   |           |           |
-| RTC                       | Asm   | Works     | Partial   |
-| DMAManager                | Asm   |           |           |
-| RTCAdjust                 | Asm   |           |           |
-| RTCHW                     | Asm   |           |           |
-| OSPointer                 | Asm   |           |           |
-| Hourglass                 | Asm   | Partial   |           |
-| FileSwitch                | Asm   |           |           |
-| Squash                    | Asm/C |           |           |
-| ResourceFS                | Asm   |           |           |
-| ResourceFiler             | Asm   |           |           |
-| Messages                  | Asm   |           |           |
-| MessageTrans              | Asm   |           |           |
-| FSLock                    | Asm   |           |           |
-| TerritoryManager          | Asm   |           |           |
-| UK                        | Asm   |           |           |
-| International             | Asm   |           |           |
-| SerialDeviceDriver        | Asm   |           |           |
-| SerialDeviceSupport       | Asm   |           |           |
-| Mouse                     | Asm   |           |           |
-| SerialMouse               | Asm   |           |           |
-| PS2Driver                 | Asm   |           |           |
-| InternationalKeyboard     | Asm   |           |           |
-| KeyInput                  | C     |           |           |
-| FileCore                  | Asm   |           |           |
-| ADFS                      | Asm   |           |           |
-| ADFSFiler                 | Asm   |           |           |
-| RamFS                     | Asm   |           |           |
-| RAMFSFiler                | Asm   |           |           |
-| CDFS                      | Asm   |           |           |
-| CDFSFiler                 | C     |           |           |
-| DOSFS                     | C     |           |           |
-| SystemDevices             | Asm   |           |           |
-| PipeFS                    | Asm   |           |           |
-| AIF                       | Asm   |           |           |
-| TransientUtility          | Asm   |           |           |
-| BASIC                     | Asm   |           |           |
-| BASIC64                   | Asm   |           |           |
-| BASICTrans                | Asm   |           |           |
-| Obey                      | Asm   |           |           |
-| DDEUtils                  | Asm   |           |           |
-| PathUtils                 | C     |           |           |
-| SysLog                    | C     |           |           |
-| BootCommands              | C     |           |           |
-| GameModes                 | Asm   |           |           |
-| ScreenModes               | Asm   |           |           |
-| ScreenBlanker             | Asm   |           |           |
-| ScrSaver                  | C     |           |           |
-| SoundDMA                  | Asm   |           |           |
-| SoundChannels             | Asm   |           |           |
-| WaveSynth                 | Asm   |           |           |
-| StringLib                 | Asm   |           |           |
-| Percussion                | Asm   |           |           |
-| SoundScheduler            | Asm   |           |           |
-| SharedSound               | Asm   |           |           |
-| SystemBell                | Asm   | Works     | Works     |
-| DeviceFS                  | Asm   |           |           |
-| ParallelDeviceDriver      | Asm   |           |           |
-| ColourTrans               | Asm   |           |           |
-| Draw                      | Asm   |           |           |
-| SpriteExtend              | Asm/C |           |           |
-| ColourMap                 | C     |           |           |
-| BlendTable                | C     |           |           |
-| InverseTable              | Asm   |           |           |
-| DrawFile                  | C     |           |           |
-| FontMap                   | C     |           |           |
-| ZLib                      | C     |           |           |
-| PNG                       | C     |           |           |
-| ROMFonts                  | Asm   |           |           |
-| FontManager               | Asm   |           |           |
-| SuperSample               | Asm   |           |           |
-| ImageFileConvert          | C     |           |           |
-| CompressJPEG              | C     |           |           |
-| ConvertPNG                | C     |           |           |
-| ConvertBMP                | C     |           |           |
-| ConvertGIF                | C     |           |           |
-| ConvertICO                | C     |           |           |
-| ConvertPNM                | C     |           |           |
-| ConvertSprite             | C     |           |           |
-| ConvertSun                | C     |           |           |
-| ConvertXBM                | C     |           |           |
-| ConvertPCX                | C     |           |           |
-| ConvertClear              | C     |           |           |
-| ImageFileRender           | C     |           | Works     |
-| ImageFileRender_Artworks  | C     |           |           |
-| Zipper                    | C     |           |           |
-| PrinterBuffer             | Asm   | Works     | Works     |
-| PDriver                   | Asm   |           |           |
-| PDriverDP                 | Asm   |           |           |
-| PDumperSupport            | Asm   |           |           |
-| PDumper24                 | Asm   |           |           |
-| PDumperCX                 | Asm   |           |           |
-| PDumperDM                 | Asm   |           |           |
-| PDumperE2                 | Asm   |           |           |
-| PDumperIW                 | Asm   |           |           |
-| PDumperLJ                 | Asm   |           |           |
-| PDriverPS                 | Asm   |           |           |
-| MakePSFont                | Asm   |           |           |
-| RemotePrinterSupport      | C     |           |           |
-| RemotePrinterMessages     | Asm   |           |           |
-| WindowManager             | Asm/C |           |           |
-| FilterManager             | Asm   |           |           |
-| RedrawManager             | Asm   |           |           |
-| Desktop                   | Asm   |           |           |
-| IconBorderPlain           | C     |           |           |
-| IconBorderRound           | C     |           |           |
-| TaskManager               | Asm   |           |           |
-| ShellCLI                  | Asm   |           |           |
-| DisplayManager            | Asm   |           |           |
-| DragASprite               | Asm   |           |           |
-| DragAnObject              | Asm   |           |           |
-| Filer                     | Asm/C |           |           |
-| FilerSWIs                 | Asm   |           |           |
-| Filer_Action              | C     |           |           |
-| Free                      | Asm   |           |           |
-| Pinboard                  | Asm   |           |           |
-| ClipboardHolder           | C     |           |           |
-| WindowScroll              | C     |           |           |
-| ColourPicker              | C     |           |           |
-| TaskWindow                | Asm   |           |           |
-| NetI                      | Asm   |           |           |
-| NetFS                     | Asm   |           |           |
-| NetStatus                 | Asm   |           |           |
-| NetFiler                  | Asm   |           |           |
-| NetPrint                  | Asm   |           |           |
-| MbufManager               | Asm   |           |           |
-| Internet                  | C     |           |           |
-| InetServices              | C     |           |           |
-| Resolver                  | C     |           |           |
-| MimeMap                   | C     |           |           |
-| InternetTime              | C     |           |           |
-| InetConfigure             | C     |           |           |
-| DHCPClient                | C     |           |           |
-| ZeroConf                  | C     |           |           |
-| RouterDiscovery           | C     |           |           |
-| Freeway                   | C     |           |           |
-| FreewayHosts              | C     |           |           |
-| ShareFS                   | C     |           |           |
-| LanManFS                  | C     |           |           |
-| Toolbox                   | C     |           |           |
-| Window                    | C     |           |           |
-| Menu                      | C     |           |           |
-| Iconbar                   | C     |           |           |
-| ColourDbox                | C     |           |           |
-| ColourMenu                | C     |           |           |
-| DCS                       | C     |           |           |
-| FileInfo                  | C     |           |           |
-| FontDbox                  | C     |           |           |
-| FontMenu                  | C     |           |           |
-| PrintDbox                 | C     |           |           |
-| ProgInfo                  | C     |           |           |
-| SaveAs                    | C     |           |           |
-| Scale                     | C     |           |           |
-| GDivider                  | C     |           |           |
-| ToolAction                | C     |           |           |
-| TextGadgets               | C     |           |           |
-| ImageFileGadget           | C     |           |           |
-| CDFSResources             | Asm   |           |           |
-| CDFSdriver                | Asm   |           |           |
-| CDFSSoftATAPI             | Asm   |           |           |
-| CDFSSoftChinonEESOX       | Asm   |           |           |
-| CDFSSoftHitachiEESOX      | Asm   |           |           |
-| CDFSSoftPhilipsEESOX      | Asm   |           |           |
-| CDFSSoftSonyEESOX         | Asm   |           |           |
-| CDFSSoftToshibaEESOX      | Asm   |           |           |
-| LegacyBBC                 | Asm   |           |           |
-| LegacyScreen              | Asm   |           |           |
-| BBCEconet                 | Asm   |           |           |
-| SpriteUtils               | Asm   |           |           |
-| OwnerBanner               | Asm   |           |           |
-| IRQUtils                  | Asm   |           |           |
-| WindowUtils               | Asm   |           |           |
-| CallASWI                  | Asm   |           |           |
-| BootNet                   | Asm   |           |           |
-| AUNMsgs                   | Asm   |           |           |
-| !Alarm                    | BASIC |           |           |
-| LibraryHelp               | C     | -         | Works     |
