@@ -3,8 +3,8 @@
 ## Summary
 
 This document is based on the planned phases of development (described in
-[Phases](Phases.md)) and the current status (as reported in the
-[Status](Status.md)). The document shows the current progress of each
+[Phases](Phases)) and the current status (as reported in the
+[Status](Status)). The document shows the current progress of each
 component which is meant to be delivered within a phase. The completion
 of a given functionality implies that all the functionanities before have been
 completed.

@@ -111,14 +111,14 @@ separately.
 The breakdown of the work can be viewed in two ways:
 
 * Broken down by the Phases
-    * [Phase 1: Simple modules and stubs](Phase-1.md)
-    * [Phase 2: Stub implemented / advancing functionality](Phase-2.md)
-    * [Phase 3: Stack wiring / advancing functionality](Phase-3.md)
-    * [Phase 4: Desktop / Networking / advancing functionality](Phase-4.md)
-    * [Phase 5: Hardware wiring / Printer / advancing functionality](Phase-5.md)
-    * [Phase 6: Applications / advancing functionality](Phase-6.md)
-    * [Phase 7: Compatibility and future proofing](Phase-7.md)
-* [Broken down by the Stacks](Stacks.md)
+    * [Phase 1: Simple modules and stubs](Phase-1)
+    * [Phase 2: Stub implemented / advancing functionality](Phase-2)
+    * [Phase 3: Stack wiring / advancing functionality](Phase-3)
+    * [Phase 4: Desktop / Networking / advancing functionality](Phase-4)
+    * [Phase 5: Hardware wiring / Printer / advancing functionality](Phase-5)
+    * [Phase 6: Applications / advancing functionality](Phase-6)
+    * [Phase 7: Compatibility and future proofing](Phase-7)
+* [Broken down by the Stacks](Stacks)
 
 
 ## Late stage development / not needed
