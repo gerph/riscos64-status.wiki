@@ -11,6 +11,8 @@ The tables within this document indicate the status of each component.
 
 There are footnotes beside the component state notes which indicate how far the development has progressed, limitations, or changes in the implementation of the component.
 
+For a phase-focused view of the status, see the [Progress page](Progress).
+
 ## Terminology
 
 The state of each component can be described in terms of how far developed it is.
