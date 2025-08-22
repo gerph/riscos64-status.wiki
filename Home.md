@@ -8,4 +8,5 @@
     * [Phase 5: Hardware wiring / Printer / advancing functionality](Phase-5.md)
     * [Phase 6: Applications / advancing functionality](Phase-6.md)
     * [Phase 7: Compatibility and future proofing](Phase-7.md)
+    * [Break down by stack](Stacks.md)
 * [Current status](Status.md)
