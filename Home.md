@@ -1,12 +1,14 @@
 # RISC OS 64 status
 
 * [Planned work](Planning)
-    * [Phase 1: Simple modules and stubs](Phase-1.md)
-    * [Phase 2: Stub implemented / advancing functionality](Phase-2.md)
-    * [Phase 3: Stack wiring / advancing functionality](Phase-3.md)
-    * [Phase 4: Desktop / Networking / advancing functionality](Phase-4.md)
-    * [Phase 5: Hardware wiring / Printer / advancing functionality](Phase-5.md)
-    * [Phase 6: Applications / advancing functionality](Phase-6.md)
-    * [Phase 7: Compatibility and future proofing](Phase-7.md)
-    * [Break down by stack](Stacks.md)
-* [Current status](Status.md)
+    * [Phase 1: Simple modules and stubs](Phase-1)
+    * [Phase 2: Stub implemented / advancing functionality](Phase-2)
+    * [Phase 3: Stack wiring / advancing functionality](Phase-3)
+    * [Phase 4: Desktop / Networking / advancing functionality](Phase-4)
+    * [Phase 5: Hardware wiring / Printer / advancing functionality](Phase-5)
+    * [Phase 6: Applications / advancing functionality](Phase-6)
+    * [Phase 7: Compatibility and future proofing](Phase-7)
+    * [Break down by stack](Stacks)
+* [Current status for all components in 32-bit/64-bit](Status)
+* [Progress converting modules to 64-bit](Progress)
+
