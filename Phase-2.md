@@ -168,10 +168,6 @@ gantt
     Tested              : tested,           1908, 1y
     Automated           : automated,        1909, 1y
 
-    section ARM
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-
     section AUNMsgs
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
@@ -192,23 +188,8 @@ gantt
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
-    section BootCommands
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
-
     section BootNet
     ...    : investigate_none  , 1901, 1y
-
-    section BufferManager
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
-    ...    : functional_none   , 1906, 1y
 
     section CDFS
     ...    : investigate_none  , 1901, 1y
@@ -220,14 +201,6 @@ gantt
     section CDFSResources
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
-
-    section CLIV
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
-    ...    : functional_none   , 1906, 1y
 
     section ColourTrans
     ...    : investigate_none  , 1901, 1y
@@ -248,14 +221,6 @@ gantt
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
-
-    section Debugger
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
 
     section Desktop
     ...    : investigate_none  , 1901, 1y
@@ -290,23 +255,7 @@ gantt
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
 
-    section ErrorLog
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ...    : internals_none    , 1905, 1y
-    ...    : functional_none   , 1906, 1y
-
     section EvaluateExpression
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
-    ...    : functional_none   , 1906, 1y
-
-    section FSCommands
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
     ...    : prototype_none    , 1903, 1y
@@ -317,14 +266,6 @@ gantt
     section FileSwitch
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
-
-    section FileTypes
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
 
     section FontManager
     ...    : investigate_none  , 1901, 1y
@@ -357,18 +298,6 @@ gantt
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
-
-    section Hourglass
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
-    ...    : functional_none   , 1906, 1y
-
-    section IIC
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
 
     section International
     ...    : investigate_none  , 1901, 1y
@@ -412,22 +341,6 @@ gantt
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
 
-    section LibraryHelp
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
-
-    section MessageTrans
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
-
     section Messages
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
@@ -440,19 +353,6 @@ gantt
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
-    section ModuleCommands
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
-
-    section NVRAMHW
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-
     section NetI
     ...    : investigate_none  , 1901, 1y
 
@@ -463,18 +363,6 @@ gantt
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
-
-    section OSCommands
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
-    ...    : functional_none   , 1906, 1y
-
-    section OSPointer
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
 
     section OSSWIs
     ...    : investigate_none  , 1901, 1y
@@ -496,65 +384,14 @@ gantt
     ✔      : internals         , 1905, 1y
     ✔      : functional        , 1906, 1y
 
-    section PathUtils
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
-
     section Percussion
     ...    : investigate_none  , 1901, 1y
-
-    section Portable
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-
-    section PrinterBuffer
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
 
     section ROMFonts
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
 
-    section RTC
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
-
-    section ReadLine
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
-    ...    : functional_none   , 1906, 1y
-
     section RemotePrinterMessages
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-
-    section RemotePrinterSupport
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-
-    section ResourceFS
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
-
-    section ScreenBlanker
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
 
@@ -592,20 +429,8 @@ gantt
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
 
-    section SpriteUtils
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-
     section StringLib
     ...    : investigate_none  , 1901, 1y
-
-    section SystemBell
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
 
     section SystemDevices
     ...    : investigate_none  , 1901, 1y
@@ -633,39 +458,12 @@ gantt
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
 
-    section TimerManager
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
-
     section UK
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
     ...    : prototype_none    , 1903, 1y
 
-    section UtilityModule
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
-    ...    : functional_none   , 1906, 1y
-
-    section VideoGuard
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-
     section VideoSW
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
-    ...    : functional_none   , 1906, 1y
-
-    section VideoTTX
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
     ...    : prototype_none    , 1903, 1y
@@ -683,13 +481,6 @@ gantt
     section Wimp:SWIs
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
-
-    section Wimp:Templates
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
 
     section Wimp:TextRender
     ...    : investigate_none  , 1901, 1y
