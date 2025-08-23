@@ -138,8 +138,8 @@ gantt
     Automated           : automated,        1909, 1y
 
     section ARM
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section BootCommands
     ...    : investigate_none  , 1901, 1y
