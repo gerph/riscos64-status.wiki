@@ -270,7 +270,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 <sup><a name="foodnote-debugger"></a>note 4</sup>: Debugger Functional in 32bit and 64bit, and decodes ARM, Thumb and AArch64. [⏎](#footnotereturn-5) [⏎](#footnotereturn-6)
 
-<sup><a name="foodnote-arm"></a>note 5</sup>: Stub creted which has a dummy *Command and that's it. [⏎](#footnotereturn-3)
+<sup><a name="foodnote-arm"></a>note 5</sup>: Stub created which has a dummy *Command and that's it. [⏎](#footnotereturn-3)
 
 <sup><a name="foodnote-buffermanager"></a>note 6</sup>: Buffer vectors InsV, RemV, CnPV have very poor interfaces, which should not be propagated into RISC OS 64. [⏎](#footnotereturn-4)
 
