@@ -1,5 +1,6 @@
 # RISC OS 64 status
 
+* [Terminology and definitions](Terminology)
 * [Planned work](Planning)
     * [Phase 1: Simple modules and stubs](Phase-1)
     * [Phase 2: Stub implemented / advancing functionality](Phase-2)
