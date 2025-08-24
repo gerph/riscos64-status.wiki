@@ -248,8 +248,10 @@ gantt
     ...    : stub_none         , 1902, 1y
 
     section DrawFile
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
 
     section Econet
     ...    : investigate_none  , 1901, 1y
