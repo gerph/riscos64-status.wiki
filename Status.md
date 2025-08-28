@@ -29,11 +29,11 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | Podule                    | Asm   |               |               |
 | IIC                       | Asm   |               |               |
 | NVRAMHW                   | Asm   |               |               |
-| Conversions               | Asm   |               |               |
+| Conversions               | Asm   | Complete      | Complete      |
 | OSSWIs                    | Asm   |               |               |
 | EvaluateExpression        | Asm   |               |               |
 | SystemVars                | Asm   |               |               |
-| FileTypes                 | Asm   | Functional    | Functional    |
+| FileTypes                 | Asm   | Complete      | Complete      |
 | FPEmulator                | Asm   |               |               |
 | SharedCLibrary            | C     | -             |               |
 | UnSqueezeAIF              | Asm   |               |               |
@@ -99,7 +99,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | BootCommands              | C     | -         | Functional<sup><a name="footnotereturn-13"></a>[note 14](#foodnote-bootcmds)</sup>  |
 | GameModes                 | Asm   |           |           |
 | ScreenModes               | Asm   |           |           |
-| ScreenBlanker             | Asm   |           |           |
+| ScreenBlanker             | Asm   |           | Investigate          |
 | ScrSaver                  | C     | -         |           |
 | SoundDMA                  | Asm   |           |           |
 | SoundChannels             | Asm   |           |           |
@@ -373,7 +373,7 @@ Libraries have a slightly different lifecycle, as they don't produce a tool or m
 | Name          | Lang      | C-state   | 64-state  |
 |---------------|-----------|-----------|-----------|
 | C library     | C/Asm     | -         | Functional<sup><a name="footnotereturn-27"></a>[note 20](#foodnote-clib)</sup>  |
-| OSLib         | DSL/Asm   |           | Functional<sup><a name="footnotereturn-28"></a>[note 21](#foodnote-oslib)</sup>  |
+| OSLib         | DSL/Asm   |           | Complete<sup><a name="footnotereturn-28"></a>[note 21](#foodnote-oslib)</sup>  |
 | Base64        | C         | -         | Built   |
 | ANTMemLib     | C         | -         | |
 | AOFLink       | C         | -         | <sup><a name="footnotereturn-29"></a>[note 22](#foodnote-aoflink)</sup>  |
@@ -393,33 +393,34 @@ Libraries have a slightly different lifecycle, as they don't produce a tool or m
 | INIRead       | C         | -         | Built |
 | Interact      | C         | -         | Built |
 | Interfaces    | C         | -         | <sup><a name="footnotereturn-33"></a>[note 16](#foodnote-network)</sup>  |
-| JBacktrace    | C         | -         | <sup><a name="footnotereturn-34"></a>[note 25](#foodnote-architecture)</sup>  |
+| JBacktrace    | C         | -         | <sup><a name="footnotereturn-34"></a>[note 26](#foodnote-architecture)</sup>  |
 | JavaScript    | C         | -         | |
 | LongLong      | C         | -         | |
 | MD5           | C         | -         | Built |
-| MemCheck      | C         | -         | <sup><a name="footnotereturn-35"></a>[note 25](#foodnote-architecture)</sup>  |
+| MemCheck      | C         | -         | <sup><a name="footnotereturn-35"></a>[note 26](#foodnote-architecture)</sup>  |
 | MiniDump      | C         | -         | |
 | ModMalloc     | C         | -         | |
 | ModuleTask    | Asm       |           | |
 | ModuleWrap    | Asm       |           | |
 | PBTS          | C         | -         | |
 | PlainArgv     | C         | -         | |
-| RISC_OSLib    | C         | -         | |
-| RISC_OSLibSA  | C         | -         | |
+| RISC_OSLibSA  | C         | -         | Built |
 | ROLib         | C         | -         | Built |
 | RegExp        | C         | -         | Built |
 | Resolver      | C         | -         | <sup><a name="footnotereturn-36"></a>[note 16](#foodnote-network)</sup>  |
-| SCLStubsG     | C         | -         | <sup><a name="footnotereturn-37"></a>[note 25](#foodnote-architecture)</sup>  |
+| SCLStubsG     | C         | -         | <sup><a name="footnotereturn-37"></a>[note 26](#foodnote-architecture)</sup>  |
 | SHA1          | C         | -         | Built |
 | SQLite        | C         | -         | |
-| Support       | C         | -         | |
+| Support       | C         | -         | Built<sup><a name="footnotereturn-38"></a>[note 25](#foodnote-support)</sup>  |
 | TCPIPLibs     | C         | -         | |
 | TGRlib        | C         | -         | |
 | TIFF          | C         | -         | |
-| TaskWindow    | C         | -         | <sup><a name="footnotereturn-38"></a>[note 23](#foodnote-libtoolbox)</sup>  |
+| TaskWindow    | C         | -         | <sup><a name="footnotereturn-39"></a>[note 23](#foodnote-libtoolbox)</sup>  |
 | Throwback     | C         | -         | Built |
 | URLFetch      | C         | -         | Built |
-| WebImage      | C         | -         | |
+| WebImage:WebImage | C     | -         | Built |
+| WebImage:XBM      | C     | -         | Built |
+| WebImage:GIF      | C     | -         | Built |
 | WimpKeyName   | C         | -         | Built |
 | Zipper        | C         | -         | Built |
 | mDNSCore      | C         | -         | Built |
@@ -427,16 +428,18 @@ Libraries have a slightly different lifecycle, as they don't produce a tool or m
 
 <sup><a name="foodnote-clib"></a>note 20</sup>: C library has been reimplemented, using open source and custom components. [⏎](#footnotereturn-27)
 
-<sup><a name="foodnote-oslib"></a>note 21</sup>: Most OSLib SWI interfaces have been implemented and exported, although some are not functional. [⏎](#footnotereturn-28)
+<sup><a name="foodnote-oslib"></a>note 21</sup>: OSLib for RISC OS 64 is now complete. [⏎](#footnotereturn-28)
 
 
 <sup><a name="foodnote-aoflink"></a>note 22</sup>: AOFLink isn't relevant for 64-bit. [⏎](#footnotereturn-29)
 
-<sup><a name="foodnote-libtoolbox"></a>note 23</sup>: Requires Toolbox libraries. [⏎](#footnotereturn-30) [⏎](#footnotereturn-38)
+<sup><a name="foodnote-libtoolbox"></a>note 23</sup>: Requires Toolbox libraries. [⏎](#footnotereturn-30) [⏎](#footnotereturn-39)
 
 <sup><a name="foodnote-libzlib"></a>note 24</sup>: Requires ZLib library. [⏎](#footnotereturn-22)
 
-<sup><a name="foodnote-architecture"></a>note 25</sup>: Isn't relevant for AArch64? [⏎](#footnotereturn-34) [⏎](#footnotereturn-35) [⏎](#footnotereturn-37)
+<sup><a name="foodnote-support"></a>note 25</sup>: Support library is mostly built with a few internal libs missing. [⏎](#footnotereturn-38)
+
+<sup><a name="foodnote-architecture"></a>note 26</sup>: Isn't relevant for AArch64? [⏎](#footnotereturn-34) [⏎](#footnotereturn-35) [⏎](#footnotereturn-37)
 
 
 ## Tools
@@ -457,27 +460,27 @@ The table below shows information about various tools and their support:
 
 | Tool          | Name                   | Lang      | C-state   | 64-state       | Linux                    | Mac                  | Windows        |
 |---------------|------------------------|-----------|-----------|----------------|--------------------------|----------------------|----------------|
-| C Compiler    | cc (Norcroft)          | C         | -         | N/A<sup><a name="footnotereturn-39"></a>[note 26](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
-| C Compiler    | gcc (GCC)              | C         |           | N/A<sup><a name="footnotereturn-40"></a>[note 32](#foodnote-gcc)</sup>       | Functional<sup><a name="footnotereturn-41"></a>[note 39](#foodnote-riscos64-cc)</sup>  | Via Docker           | Via WSL?       |
-| C Compiler    | tcc (as compiler)      | C         |           | Functional<sup><a name="footnotereturn-42"></a>[note 33](#foodnote-tcc)</sup>  | No                     | Functional<sup><a name="footnotereturn-43"></a>[note 33](#foodnote-tcc)</sup>      |                |
-| C++ Compiler  | c++ (Norcroft)         | C         | -         | N/A<sup><a name="footnotereturn-44"></a>[note 26](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-45"></a>[note 27](#foodnote-cfront)</sup>  | N/A             | N/A                  | N/A            |
-| Assembler     | objasm (Norcroft)      | C         | -         | N/A<sup><a name="footnotereturn-46"></a>[note 26](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
-| Assembler     | gas (GCC)              | C         |           | N/A<sup><a name="footnotereturn-47"></a>[note 34](#foodnote-gas)</sup>       | Functional<sup><a name="footnotereturn-48"></a>[note 40](#foodnote-riscos64-objasm)</sup>   | Via Docker      | Via WSL?       |
-| Linker        | link (Norcroft)        | C         | -         | N/A<sup><a name="footnotereturn-49"></a>[note 26](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
-| Linker        | ld (BinUtils)          | C         |           | N/A<sup><a name="footnotereturn-50"></a>[note 35](#foodnote-ld)</sup>        | Functional<sup><a name="footnotereturn-51"></a>[note 41](#foodnote-riscos64-link)</sup>     | Via Docker      | Via WSL?       |
-| Linker        | tcc (as linker)        | C         |           | Built<sup><a name="footnotereturn-52"></a>[note 33](#foodnote-tcc)</sup>     | No                       | Built<sup><a name="footnotereturn-53"></a>[note 33](#foodnote-tcc)</sup>           |                |
-| Lib maker     | libfile (Norcroft)     | C         | -         | N/A<sup><a name="footnotereturn-54"></a>[note 26](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
-| Lib maker     | makealf                | C         | -         | N/A<sup><a name="footnotereturn-55"></a>[note 36](#foodnote-makealf)</sup>   | N/A                      | N/A                  | N/A            |
-| Lib maker     | ar (BinUtils)          | C         |           | N/A<sup><a name="footnotereturn-56"></a>[note 37](#foodnote-ar)</sup>        | Functional<sup><a name="footnotereturn-57"></a>[note 42](#foodnote-riscos64-libfile)</sup>  | Via Docker      | Via WSL?       |
-| Module header | cmhg (Norcroft)        | C         | -         | N/A<sup><a name="footnotereturn-58"></a>[note 26](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-59"></a>[note 28](#foodnote-cmhg)</sup>  | N/A               | N/A                  | N/A            |
-| Module header | cmunge                 | C         | -         | Functional<sup><a name="footnotereturn-60"></a>[note 31](#foodnote-cmunge)</sup>  | Functional          | Functional           | N/A            |
-| Make tool     | amu (Norcroft)         | C         | -         | N/A<sup><a name="footnotereturn-61"></a>[note 26](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
-| Make tool     | make (GNU)             | C         |           | N/A<sup><a name="footnotereturn-62"></a>[note 38](#foodnote-make)</sup>      | Functional<sup><a name="footnotereturn-63"></a>[note 38](#foodnote-make)</sup>         | Functional<sup><a name="footnotereturn-64"></a>[note 38](#foodnote-make)</sup>     | Via WSL?       |
-| AOF-to-C      | aoftoc (Norcroft)      | C         | -         | N/A<sup><a name="footnotereturn-65"></a>[note 26](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
-| Bin-to-AOF    | binaof (Norcroft)      | C         | -         | N/A<sup><a name="footnotereturn-66"></a>[note 26](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
-| Decode AOF    | decaof (Norcroft)      | C         | -         | N/A<sup><a name="footnotereturn-67"></a>[note 26](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
-| Code compress | squeeze (Norcroft)     | C         | -         | N/A<sup><a name="footnotereturn-68"></a>[note 26](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-69"></a>[note 30](#foodnote-squeeze)</sup>  | N/A            | N/A                  | N/A            |
-| Code compress | modsqz (Norcroft)      | C         | -         | N/A<sup><a name="footnotereturn-70"></a>[note 26](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-71"></a>[note 29](#foodnote-modsqz)</sup>  | N/A             | N/A                  | N/A            |
+| C Compiler    | cc (Norcroft)          | C         | -         | N/A<sup><a name="footnotereturn-40"></a>[note 27](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
+| C Compiler    | gcc (GCC)              | C         |           | N/A<sup><a name="footnotereturn-41"></a>[note 33](#foodnote-gcc)</sup>       | Functional<sup><a name="footnotereturn-42"></a>[note 40](#foodnote-riscos64-cc)</sup>  | Via Docker           | Via WSL?       |
+| C Compiler    | tcc (as compiler)      | C         |           | Functional<sup><a name="footnotereturn-43"></a>[note 34](#foodnote-tcc)</sup>  | No                     | Functional<sup><a name="footnotereturn-44"></a>[note 34](#foodnote-tcc)</sup>      |                |
+| C++ Compiler  | c++ (Norcroft)         | C         | -         | N/A<sup><a name="footnotereturn-45"></a>[note 27](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-46"></a>[note 28](#foodnote-cfront)</sup>  | N/A             | N/A                  | N/A            |
+| Assembler     | objasm (Norcroft)      | C         | -         | N/A<sup><a name="footnotereturn-47"></a>[note 27](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
+| Assembler     | gas (GCC)              | C         |           | N/A<sup><a name="footnotereturn-48"></a>[note 35](#foodnote-gas)</sup>       | Functional<sup><a name="footnotereturn-49"></a>[note 41](#foodnote-riscos64-objasm)</sup>   | Via Docker      | Via WSL?       |
+| Linker        | link (Norcroft)        | C         | -         | N/A<sup><a name="footnotereturn-50"></a>[note 27](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
+| Linker        | ld (BinUtils)          | C         |           | N/A<sup><a name="footnotereturn-51"></a>[note 36](#foodnote-ld)</sup>        | Functional<sup><a name="footnotereturn-52"></a>[note 42](#foodnote-riscos64-link)</sup>     | Via Docker      | Via WSL?       |
+| Linker        | tcc (as linker)        | C         |           | Built<sup><a name="footnotereturn-53"></a>[note 34](#foodnote-tcc)</sup>     | No                       | Built<sup><a name="footnotereturn-54"></a>[note 34](#foodnote-tcc)</sup>           |                |
+| Lib maker     | libfile (Norcroft)     | C         | -         | N/A<sup><a name="footnotereturn-55"></a>[note 27](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
+| Lib maker     | makealf                | C         | -         | N/A<sup><a name="footnotereturn-56"></a>[note 37](#foodnote-makealf)</sup>   | N/A                      | N/A                  | N/A            |
+| Lib maker     | ar (BinUtils)          | C         |           | N/A<sup><a name="footnotereturn-57"></a>[note 38](#foodnote-ar)</sup>        | Functional<sup><a name="footnotereturn-58"></a>[note 43](#foodnote-riscos64-libfile)</sup>  | Via Docker      | Via WSL?       |
+| Module header | cmhg (Norcroft)        | C         | -         | N/A<sup><a name="footnotereturn-59"></a>[note 27](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-60"></a>[note 29](#foodnote-cmhg)</sup>  | N/A               | N/A                  | N/A            |
+| Module header | cmunge                 | C         | -         | Functional<sup><a name="footnotereturn-61"></a>[note 32](#foodnote-cmunge)</sup>  | Functional          | Functional           | N/A            |
+| Make tool     | amu (Norcroft)         | C         | -         | N/A<sup><a name="footnotereturn-62"></a>[note 27](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
+| Make tool     | make (GNU)             | C         |           | N/A<sup><a name="footnotereturn-63"></a>[note 39](#foodnote-make)</sup>      | Functional<sup><a name="footnotereturn-64"></a>[note 39](#foodnote-make)</sup>         | Functional<sup><a name="footnotereturn-65"></a>[note 39](#foodnote-make)</sup>     | Via WSL?       |
+| AOF-to-C      | aoftoc (Norcroft)      | C         | -         | N/A<sup><a name="footnotereturn-66"></a>[note 27](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
+| Bin-to-AOF    | binaof (Norcroft)      | C         | -         | N/A<sup><a name="footnotereturn-67"></a>[note 27](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
+| Decode AOF    | decaof (Norcroft)      | C         | -         | N/A<sup><a name="footnotereturn-68"></a>[note 27](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
+| Code compress | squeeze (Norcroft)     | C         | -         | N/A<sup><a name="footnotereturn-69"></a>[note 27](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-70"></a>[note 31](#foodnote-squeeze)</sup>  | N/A            | N/A                  | N/A            |
+| Code compress | modsqz (Norcroft)      | C         | -         | N/A<sup><a name="footnotereturn-71"></a>[note 27](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-72"></a>[note 30](#foodnote-modsqz)</sup>  | N/A             | N/A                  | N/A            |
 
 
 
@@ -485,71 +488,71 @@ The table below shows information about various tools and their support:
 
 | Tool         | Name                   | Lang      | C-state   | 64-state       | Linux                    | Mac                  | Windows        |
 |--------------|------------------------|-----------|-----------|----------------|--------------------------|----------------------|----------------|
-| Perl         | perl (5.001)           | C         | -         | Functional<sup><a name="footnotereturn-72"></a>[note 43](#foodnote-perl)</sup>  |                       |                      |                |
+| Perl         | perl (5.001)           | C         | -         | Functional<sup><a name="footnotereturn-73"></a>[note 44](#foodnote-perl)</sup>  |                       |                      |                |
 | Detokeniser  | basicdetokenise        | C         | -         |                |                          |                      |                |
 | Tokeniser    | basictokenise          | Perl      |           |                | Functional               | Functional                |                |
-| Parser gen   | bison                  | C         | -         | Built<sup><a name="footnotereturn-73"></a>[note 44](#foodnote-bison)</sup>   |                          |                      |                |
-| OSLib gen    | defmod                 | C         | -         |                | N/A<sup><a name="footnotereturn-74"></a>[note 46](#foodnote-defmod)</sup>              |                      |                |
-| OSLib gen    | oslib parser           | Python    |           |                | Functional<sup><a name="footnotereturn-75"></a>[note 46](#foodnote-defmod)</sup>       | Works<sup><a name="footnotereturn-76"></a>[note 46](#foodnote-defmod)</sup>        |                |
-| Lex analyser | flex                   | C         | -         | Built<sup><a name="footnotereturn-77"></a>[note 45](#foodnote-flex)</sup>    |                          |                      |                |
+| Parser gen   | bison                  | C         | -         | Built<sup><a name="footnotereturn-74"></a>[note 45](#foodnote-bison)</sup>   |                          |                      |                |
+| OSLib gen    | defmod                 | C         | -         |                | N/A<sup><a name="footnotereturn-75"></a>[note 47](#foodnote-defmod)</sup>              |                      |                |
+| OSLib gen    | oslib parser           | Python    |           |                | Functional<sup><a name="footnotereturn-76"></a>[note 47](#foodnote-defmod)</sup>       | Works<sup><a name="footnotereturn-77"></a>[note 47](#foodnote-defmod)</sup>        |                |
+| Lex analyser | flex                   | C         | -         | Built<sup><a name="footnotereturn-78"></a>[note 46](#foodnote-flex)</sup>    |                          |                      |                |
 | Header maker | hdrtoh                 | Perl      |           |                |                          |                      |                |
-| Cat file     | kitten                 | C         | -         | Functional<sup><a name="footnotereturn-78"></a>[note 48](#foodnote-kitten)</sup>  |                     |                      |                |
-| Mod decoder  | modservices            | C         | -         | Functional<sup><a name="footnotereturn-79"></a>[note 49](#foodnote-modservices)</sup>  |                |                      |                |
-| Stream edit  | sed                    | C         | -         | Built<sup><a name="footnotereturn-80"></a>[note 50](#foodnote-sed)</sup>     |                          |                      |                |
-| Version Trans | vtranslate            | C         | -         | Functional<sup><a name="footnotereturn-81"></a>[note 51](#foodnote-vtranslate)</sup> |                  |                      |                |
+| Cat file     | kitten                 | C         | -         | Functional<sup><a name="footnotereturn-79"></a>[note 49](#foodnote-kitten)</sup>  |                     |                      |                |
+| Mod decoder  | modservices            | C         | -         | Functional<sup><a name="footnotereturn-80"></a>[note 50](#foodnote-modservices)</sup>  |                |                      |                |
+| Stream edit  | sed                    | C         | -         | Built<sup><a name="footnotereturn-81"></a>[note 51](#foodnote-sed)</sup>     |                          |                      |                |
+| Version Trans | vtranslate            | C         | -         | Functional<sup><a name="footnotereturn-82"></a>[note 52](#foodnote-vtranslate)</sup> |                  |                      |                |
 
 
-<sup><a name="foodnote-norcroft"></a>note 26</sup>: The Norcroft toolchain only builds 32-bit binaries, so it is not useful to port this to RISC OS 64. As other compilers exist for AArch64 code, it is more sensible to use them instead of updating the aging Norcroft toolchain. [⏎](#footnotereturn-39) [⏎](#footnotereturn-44) [⏎](#footnotereturn-46) [⏎](#footnotereturn-49) [⏎](#footnotereturn-54) [⏎](#footnotereturn-58) [⏎](#footnotereturn-61) [⏎](#footnotereturn-65) [⏎](#footnotereturn-66) [⏎](#footnotereturn-67) [⏎](#footnotereturn-68) [⏎](#footnotereturn-70)
+<sup><a name="foodnote-norcroft"></a>note 27</sup>: The Norcroft toolchain only builds 32-bit binaries, so it is not useful to port this to RISC OS 64. As other compilers exist for AArch64 code, it is more sensible to use them instead of updating the aging Norcroft toolchain. [⏎](#footnotereturn-40) [⏎](#footnotereturn-45) [⏎](#footnotereturn-47) [⏎](#footnotereturn-50) [⏎](#footnotereturn-55) [⏎](#footnotereturn-59) [⏎](#footnotereturn-62) [⏎](#footnotereturn-66) [⏎](#footnotereturn-67) [⏎](#footnotereturn-68) [⏎](#footnotereturn-69) [⏎](#footnotereturn-71)
 
-<sup><a name="foodnote-cfront"></a>note 27</sup>: CFront hasn't even been attempted, as it is ancient and doesn't really support modern C++. It also doesn't built itself with C++ compilers. [⏎](#footnotereturn-45)
+<sup><a name="foodnote-cfront"></a>note 28</sup>: CFront hasn't even been attempted, as it is ancient and doesn't really support modern C++. It also doesn't built itself with C++ compilers. [⏎](#footnotereturn-46)
 
-<sup><a name="foodnote-cmhg"></a>note 28</sup>: CMHG constructs the module header from binary code fragments, which would need to have significant changes to make it work with AArch64. CMunge is a better solution as it creates assembler files which can be examined and modified easily. [⏎](#footnotereturn-59)
+<sup><a name="foodnote-cmhg"></a>note 29</sup>: CMHG constructs the module header from binary code fragments, which would need to have significant changes to make it work with AArch64. CMunge is a better solution as it creates assembler files which can be examined and modified easily. [⏎](#footnotereturn-60)
 
-<sup><a name="foodnote-modsqz"></a>note 29</sup>: Code compression is redundant these days as disc is cheap and fast. [⏎](#footnotereturn-71)
+<sup><a name="foodnote-modsqz"></a>note 30</sup>: Code compression is redundant these days as disc is cheap and fast. [⏎](#footnotereturn-72)
 
-<sup><a name="foodnote-squeeze"></a>note 30</sup>: Code compression is redundant these days as disc is cheap and fast. [⏎](#footnotereturn-69)
+<sup><a name="foodnote-squeeze"></a>note 31</sup>: Code compression is redundant these days as disc is cheap and fast. [⏎](#footnotereturn-70)
 
-<sup><a name="foodnote-cmunge"></a>note 31</sup>: CMunge has been updated to generate AArch64 module headers. Not all the interfaces are complete; in particular vector handlers cannot claim the vector as yet. [⏎](#footnotereturn-60)
+<sup><a name="foodnote-cmunge"></a>note 32</sup>: CMunge has been updated to generate AArch64 module headers. Not all the interfaces are complete; in particular vector handlers cannot claim the vector as yet. [⏎](#footnotereturn-61)
 
-<sup><a name="foodnote-gcc"></a>note 32</sup>: GCC has not been ported to RISC OS 64. [⏎](#footnotereturn-40)
+<sup><a name="foodnote-gcc"></a>note 33</sup>: GCC has not been ported to RISC OS 64. [⏎](#footnotereturn-41)
 
-<sup><a name="foodnote-tcc"></a>note 33</sup>: TCC has been ported to RISC OS 64 and demonstrated to create objects that are linkable. It can be compiled for macOS and will create code suitable for use on RISC OS 64. [⏎](#footnotereturn-42) [⏎](#footnotereturn-43) [⏎](#footnotereturn-52) [⏎](#footnotereturn-53)
+<sup><a name="foodnote-tcc"></a>note 34</sup>: TCC has been ported to RISC OS 64 and demonstrated to create objects that are linkable. It can be compiled for macOS and will create code suitable for use on RISC OS 64. [⏎](#footnotereturn-43) [⏎](#footnotereturn-44) [⏎](#footnotereturn-53) [⏎](#footnotereturn-54)
 
-<sup><a name="foodnote-gas"></a>note 34</sup>: GAS has not been ported to RISC OS 64. GAS has an ugly syntax, but can be used to build AArch64 binaries on other platforms. [⏎](#footnotereturn-47)
+<sup><a name="foodnote-gas"></a>note 35</sup>: GAS has not been ported to RISC OS 64. GAS has an ugly syntax, but can be used to build AArch64 binaries on other platforms. [⏎](#footnotereturn-48)
 
-<sup><a name="foodnote-ld"></a>note 35</sup>: ld has not been ported to RISC OS 64. [⏎](#footnotereturn-50)
+<sup><a name="foodnote-ld"></a>note 36</sup>: ld has not been ported to RISC OS 64. [⏎](#footnotereturn-51)
 
-<sup><a name="foodnote-makealf"></a>note 36</sup>: MakeALF only operates on ALF files so has not been ported to RISC OS 64. [⏎](#footnotereturn-55)
+<sup><a name="foodnote-makealf"></a>note 37</sup>: MakeALF only operates on ALF files so has not been ported to RISC OS 64. [⏎](#footnotereturn-56)
 
-<sup><a name="foodnote-ar"></a>note 37</sup>: ar has not been ported to RISC OS 64. [⏎](#footnotereturn-56)
+<sup><a name="foodnote-ar"></a>note 38</sup>: ar has not been ported to RISC OS 64. [⏎](#footnotereturn-57)
 
-<sup><a name="foodnote-make"></a>note 38</sup>: GNU make has not been ported to RISC OS 64. It can be used to orchestrate the building of AArch64 binaries for use with RISC OS 64 on other platforms, as a native tool. [⏎](#footnotereturn-62) [⏎](#footnotereturn-63) [⏎](#footnotereturn-64)
+<sup><a name="foodnote-make"></a>note 39</sup>: GNU make has not been ported to RISC OS 64. It can be used to orchestrate the building of AArch64 binaries for use with RISC OS 64 on other platforms, as a native tool. [⏎](#footnotereturn-63) [⏎](#footnotereturn-64) [⏎](#footnotereturn-65)
 
-<sup><a name="foodnote-riscos64-cc"></a>note 39</sup>: The `riscos64-cc` tool has been created as a wrapper around `gcc` which sets up the necessary environment for building RISC OS 64 binaries. [⏎](#footnotereturn-41)
+<sup><a name="foodnote-riscos64-cc"></a>note 40</sup>: The `riscos64-cc` tool has been created as a wrapper around `gcc` which sets up the necessary environment for building RISC OS 64 binaries. [⏎](#footnotereturn-42)
 
-<sup><a name="foodnote-riscos64-objasm"></a>note 40</sup>: The `riscos64-objasm` tool has been created as a wrapper around `objasm2gas` and `as` which translates sources in `objasm` format to those that can be used by `as`, as ObjAsm is a much more familiar format for RISC OS users. [⏎](#footnotereturn-48)
+<sup><a name="foodnote-riscos64-objasm"></a>note 41</sup>: The `riscos64-objasm` tool has been created as a wrapper around `objasm2gas` and `as` which translates sources in `objasm` format to those that can be used by `as`, as ObjAsm is a much more familiar format for RISC OS users. [⏎](#footnotereturn-49)
 
-<sup><a name="foodnote-riscos64-link"></a>note 41</sup>: The `riscos64-link` tool has been created as a wrapper around `ld` (with other tooling for function signatures and relocation code) to build RISC OS 64 binaries (AIF, RMF, Utility). [⏎](#footnotereturn-51)
+<sup><a name="foodnote-riscos64-link"></a>note 42</sup>: The `riscos64-link` tool has been created as a wrapper around `ld` (with other tooling for function signatures and relocation code) to build RISC OS 64 binaries (AIF, RMF, Utility). [⏎](#footnotereturn-52)
 
-<sup><a name="foodnote-riscos64-libfile"></a>note 42</sup>: The `riscos64-libfile` tool has been created as a wrapper around `ar`, which has `libfile` syntax to create libraries for RISC OS 64 (as a syntactic sugar). [⏎](#footnotereturn-57)
+<sup><a name="foodnote-riscos64-libfile"></a>note 43</sup>: The `riscos64-libfile` tool has been created as a wrapper around `ar`, which has `libfile` syntax to create libraries for RISC OS 64 (as a syntactic sugar). [⏎](#footnotereturn-58)
 
-<sup><a name="foodnote-perl"></a>note 43</sup>: Perl in RISC OS 64 is functional, but cannot invoke commands due to the lack of `system` in the C library. [⏎](#footnotereturn-72)
+<sup><a name="foodnote-perl"></a>note 44</sup>: Perl in RISC OS 64 is functional, but cannot invoke commands due to the lack of `system` in the C library. [⏎](#footnotereturn-73)
 
-<sup><a name="foodnote-bison"></a>note 44</sup>: Bison has been built but not tested in its built form. [⏎](#footnotereturn-73)
+<sup><a name="foodnote-bison"></a>note 45</sup>: Bison has been built but not tested in its built form. [⏎](#footnotereturn-74)
 
-<sup><a name="foodnote-flex"></a>note 45</sup>: Flex has been built but not tested in its built form. [⏎](#footnotereturn-77)
+<sup><a name="foodnote-flex"></a>note 46</sup>: Flex has been built but not tested in its built form. [⏎](#footnotereturn-78)
 
-<sup><a name="foodnote-defmod"></a>note 46</sup>: Defmod relies on AArch32 output, so is not useful for AArch64. [⏎](#footnotereturn-74) [⏎](#footnotereturn-75) [⏎](#footnotereturn-76)
+<sup><a name="foodnote-defmod"></a>note 47</sup>: Defmod relies on AArch32 output, so is not useful for AArch64. [⏎](#footnotereturn-75) [⏎](#footnotereturn-76) [⏎](#footnotereturn-77)
 
-<sup><a name="foodnote-oslib-parser"></a>note 47</sup>: The Python OSLib Parser can generate AArch64 code from OSLib def files.
+<sup><a name="foodnote-oslib-parser"></a>note 48</sup>: The Python OSLib Parser can generate AArch64 code from OSLib def files.
 
-<sup><a name="foodnote-kitten"></a>note 48</sup>: A small version of cat. [⏎](#footnotereturn-78)
+<sup><a name="foodnote-kitten"></a>note 49</sup>: A small version of cat. [⏎](#footnotereturn-79)
 
-<sup><a name="foodnote-modservices"></a>note 49</sup>: Lists services used by modules. For AArch64 this is only dispatched through a table, so is trivial to decode. [⏎](#footnotereturn-79)
+<sup><a name="foodnote-modservices"></a>note 50</sup>: Lists services used by modules. For AArch64 this is only dispatched through a table, so is trivial to decode. [⏎](#footnotereturn-80)
 
-<sup><a name="foodnote-sed"></a>note 50</sup>: SEd has been built but not tested in its built form. [⏎](#footnotereturn-80)
+<sup><a name="foodnote-sed"></a>note 51</sup>: SEd has been built but not tested in its built form. [⏎](#footnotereturn-81)
 
-<sup><a name="foodnote-vtranslate"></a>note 51</sup>: Version number translator has been built and works. [⏎](#footnotereturn-81)
+<sup><a name="foodnote-vtranslate"></a>note 52</sup>: Version number translator has been built and works. [⏎](#footnotereturn-82)
 
 The Docker build environment provides the build tooling for 32bit and 64bit systems.
 The environment is functional as a tooling environment for building applications, utilities and modules.

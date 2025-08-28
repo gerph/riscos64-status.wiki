@@ -166,8 +166,13 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Conversions
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
+    ✔      : functional        , 1906, 1y
+    ✔      : complete          , 1907, 1y
 
     section Debugger
     ✔      : investigate       , 1901, 1y
@@ -204,6 +209,7 @@ gantt
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
     ✔      : functional        , 1906, 1y
+    ✔      : complete          , 1907, 1y
 
     section Hourglass
     ...    : investigate_none  , 1901, 1y
@@ -306,7 +312,7 @@ gantt
     ...    : internals_none    , 1905, 1y
 
     section ScreenBlanker
-    ...    : investigate_none  , 1901, 1y
+    ✔      : investigate       , 1901, 1y
     ...    : stub_none         , 1902, 1y
 
     section SpriteUtils
