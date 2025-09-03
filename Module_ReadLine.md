@@ -2,7 +2,7 @@
 
 ## Discovered features
 
-
+* Uses console input
 * Uses console output
 
 ---
@@ -13,7 +13,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Console line input |
+| :white_check_mark:      | :black_square_button:       | Console line input |
 | :black_square_button:      | :black_square_button:       | Os swis |
 
 ### Commands
@@ -25,7 +25,10 @@
 ### SWIs
 
 
-*None*
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `OS_ReadLine` |
+| :white_check_mark:      | :black_square_button:       | `OS_ReadLine32` |
 
 
 ### Services
@@ -39,7 +42,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `ReadLineV` |
+| :white_check_mark:      | :black_square_button:       | `ReadLineV` |
 
 
 ### Events
@@ -69,7 +72,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `ReadLineV` |
+| :white_check_mark:      | :black_square_button:       | `ReadLineV` |
 
 
 ### Events

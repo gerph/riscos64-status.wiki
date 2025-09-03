@@ -22,18 +22,19 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `*Modules` |
-| :black_square_button:      | :black_square_button:       | `*RMClear` |
-| :black_square_button:      | :black_square_button:       | `*RMEnsure` |
+| :white_check_mark:      | :white_check_mark:       | `*Modules` |
+| :black_square_button:      | :black_square_button:       | `*Help Modules` |
+| :white_check_mark:      | :white_check_mark:       | `*RMClear` |
+| :white_check_mark:      | :white_check_mark:       | `*RMEnsure` |
 | :black_square_button:      | :black_square_button:       | `*RMFaster` |
-| :black_square_button:      | :black_square_button:       | `*RMInsert` |
-| :black_square_button:      | :black_square_button:       | `*RMKill` |
-| :black_square_button:      | :black_square_button:       | `*RMLoad` |
-| :black_square_button:      | :black_square_button:       | `*RMReInit` |
-| :black_square_button:      | :black_square_button:       | `*RMRun` |
-| :black_square_button:      | :black_square_button:       | `*RMTidy` |
-| :black_square_button:      | :black_square_button:       | `*ROMModules` |
-| :black_square_button:      | :black_square_button:       | `*Unplug` |
+| :white_check_mark:      | :white_check_mark:       | `*RMInsert` |
+| :white_check_mark:      | :white_check_mark:       | `*RMKill` |
+| :white_check_mark:      | :white_check_mark:       | `*RMLoad` |
+| :white_check_mark:      | :white_check_mark:       | `*RMReInit` |
+| :white_check_mark:      | :white_check_mark:       | `*RMRun` |
+| :white_check_mark:      | :white_check_mark:       | `*RMTidy` |
+| :white_check_mark:      | :white_check_mark:       | `*ROMModules` |
+| :white_check_mark:      | :white_check_mark:       | `*Unplug` |
 
 
 ### SWIs

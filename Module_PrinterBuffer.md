@@ -15,7 +15,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Buffers |
+| :white_check_mark:      | :black_square_button:       | Buffer for PrinterDriver |
 
 ### Commands
 
@@ -34,7 +34,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Service_BufferStarting` |
+| :white_check_mark:      | :black_square_button:       | `Service_BufferStarting` |
 
 
 ### Vectors

@@ -13,8 +13,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-
-*None found*
+| :white_check_mark:      | :white_check_mark:       | Configures variables from file |
 
 ### Commands
 

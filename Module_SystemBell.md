@@ -35,7 +35,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Service_ExternalBell` |
+| :white_check_mark:      | :white_check_mark:       | `Service_ExternalBell` |
 
 
 ### Vectors

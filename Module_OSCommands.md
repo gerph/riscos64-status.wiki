@@ -26,33 +26,34 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `*Break` |
+| :black_square_button:      | :black_square_button:       | `*Help Break` |
 | :black_square_button:      | :black_square_button:       | `*ChangeDynamicArea` |
-| :black_square_button:      | :black_square_button:       | `*Commands` |
+| :black_square_button:      | :black_square_button:       | `*Help Commands` |
 | :black_square_button:      | :black_square_button:       | `*Configure` |
-| :black_square_button:      | :black_square_button:       | `*Echo` |
-| :black_square_button:      | :black_square_button:       | `*Error` |
-| :black_square_button:      | :black_square_button:       | `*FX` |
+| :white_check_mark:      | :white_check_mark:       | `*Echo` |
+| :white_check_mark:      | :white_check_mark:       | `*Error` |
+| :white_check_mark:      | :white_check_mark:       | `*FX` |
 | :black_square_button:      | :black_square_button:       | `*FileCommands` |
 | :black_square_button:      | :black_square_button:       | `*GO` |
 | :black_square_button:      | :black_square_button:       | `*GOS` |
 | :black_square_button:      | :black_square_button:       | `*Help` |
-| :black_square_button:      | :black_square_button:       | `*IF` |
+| :white_check_mark:      | :white_check_mark:       | `*IF` |
 | :black_square_button:      | :black_square_button:       | `*Ignore` |
-| :black_square_button:      | :black_square_button:       | `*Key` |
-| :black_square_button:      | :black_square_button:       | `*PowerOn` |
-| :black_square_button:      | :black_square_button:       | `*Quit` |
-| :black_square_button:      | :black_square_button:       | `*Reset` |
-| :black_square_button:      | :black_square_button:       | `*Set` |
-| :black_square_button:      | :black_square_button:       | `*SetEval` |
-| :black_square_button:      | :black_square_button:       | `*SetMacro` |
+| :white_check_mark:      | :white_check_mark:       | `*Key` |
+| :black_square_button:      | :black_square_button:       | `*Help PowerOn` |
+| :white_check_mark:      | :white_check_mark:       | `*Quit` |
+| :black_square_button:      | :black_square_button:       | `*Help Reset` |
+| :white_check_mark:      | :white_check_mark:       | `*Set` |
+| :white_check_mark:      | :white_check_mark:       | `*SetEval` |
+| :white_check_mark:      | :white_check_mark:       | `*SetMacro` |
+| :white_check_mark:      | :white_check_mark:       | `*SetEvalMacro` (optionally) |
 | :black_square_button:      | :black_square_button:       | `*Shadow` |
-| :black_square_button:      | :black_square_button:       | `*Show` |
+| :white_check_mark:      | :white_check_mark:       | `*Show` |
 | :black_square_button:      | :black_square_button:       | `*Status` |
-| :black_square_button:      | :black_square_button:       | `*Syntax` |
-| :black_square_button:      | :black_square_button:       | `*TV` |
-| :black_square_button:      | :black_square_button:       | `*Time` |
-| :black_square_button:      | :black_square_button:       | `*Unset` |
+| :black_square_button:      | :black_square_button:       | `*Help Syntax` |
+| :white_check_mark:      | :white_check_mark:       | `*TV` |
+| :white_check_mark:      | :white_check_mark:       | `*Time` |
+| :white_check_mark:      | :white_check_mark:       | `*Unset` |
 
 
 ### SWIs

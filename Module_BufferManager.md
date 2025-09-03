@@ -32,16 +32,16 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Buffer_Create` (&42940) |
-| :black_square_button:      | :black_square_button:       | `Buffer_Remove` (&42941) |
-| :black_square_button:      | :black_square_button:       | `Buffer_Register` (&42942) |
-| :black_square_button:      | :black_square_button:       | `Buffer_Deregister` (&42943) |
-| :black_square_button:      | :black_square_button:       | `Buffer_ModifyFlags` (&42944) |
-| :black_square_button:      | :black_square_button:       | `Buffer_LinkDevice` (&42945) |
-| :black_square_button:      | :black_square_button:       | `Buffer_UnlinkDevice` (&42946) |
-| :black_square_button:      | :black_square_button:       | `Buffer_GetInfo` (&42947) |
-| :black_square_button:      | :black_square_button:       | `Buffer_Threshold` (&42948) |
-| :black_square_button:      | :black_square_button:       | `Buffer_InternalInfo` (&42949) |
+| :white_check_mark:      | :white_check_mark:       | `Buffer_Create` (&42940) |
+| :white_check_mark:      | :white_check_mark:       | `Buffer_Remove` (&42941) |
+| :white_check_mark:      | :white_check_mark:       | `Buffer_Register` (&42942) |
+| :white_check_mark:      | :white_check_mark:       | `Buffer_Deregister` (&42943) |
+| :white_check_mark:      | :white_check_mark:       | `Buffer_ModifyFlags` (&42944) |
+| :white_check_mark:      | :white_check_mark:       | `Buffer_LinkDevice` (&42945) |
+| :white_check_mark:      | :white_check_mark:       | `Buffer_UnlinkDevice` (&42946) |
+| :white_check_mark:      | :white_check_mark:       | `Buffer_GetInfo` (&42947) |
+| :white_check_mark:      | :white_check_mark:       | `Buffer_Threshold` (&42948) |
+| :white_check_mark:      | :black_square_button:       | `Buffer_InternalInfo` (&42949) |
 
 
 ### Services
@@ -57,9 +57,9 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `CNPV` |
-| :black_square_button:      | :black_square_button:       | `INSV` |
-| :black_square_button:      | :black_square_button:       | `REMV` |
+| :white_check_mark:      | :black_square_button:       | `CNPV` |
+| :white_check_mark:      | :black_square_button:       | `INSV` |
+| :white_check_mark:      | :black_square_button:       | `REMV` |
 
 
 ### Events
@@ -72,6 +72,28 @@
 
 
 *None*
+
+
+### Others
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | Call device for wakeup |
+| :black_square_button:      | :black_square_button:       | Call device for owner change |
+| :white_check_mark:      | :white_check_mark:       | System buffer `SerialIn` (1) |
+| :white_check_mark:      | :white_check_mark:       | System buffer `SerialOut` (2) |
+| :white_check_mark:      | :white_check_mark:       | System buffer `Keyboard` (0) |
+| :white_check_mark:      | :white_check_mark:       | Fast dispatch `InsertByte`   (0)  |
+| :white_check_mark:      | :white_check_mark:       | Fast dispatch `InsertBlock`  (1)  |
+| :white_check_mark:      | :white_check_mark:       | Fast dispatch `RemoveByte`   (2)  |
+| :white_check_mark:      | :white_check_mark:       | Fast dispatch `RemoveBlock`  (3)  |
+| :white_check_mark:      | :white_check_mark:       | Fast dispatch `ExamineByte`  (4)  |
+| :white_check_mark:      | :white_check_mark:       | Fast dispatch `ExamineBlock` (5)  |
+| :white_check_mark:      | :white_check_mark:       | Fast dispatch `UsedSpace`    (6)  |
+| :white_check_mark:      | :white_check_mark:       | Fast dispatch `FreeSpace`    (7)  |
+| :white_check_mark:      | :white_check_mark:       | Fast dispatch `PurgeBuffer`  (8)  |
+| :black_square_button:      | :black_square_button:       | Fast dispatch `NextBlock`    (9)  |
 
 
 ---
@@ -83,7 +105,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Service_BufferStarting` |
+| :white_check_mark:      | :white_check_mark:       | `Service_BufferStarting` |
 
 
 ### Vectors
@@ -91,7 +113,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `UpCallV` |
+| :white_check_mark:      | :white_check_mark:       | `UpCallV` |
 
 
 ### Events
@@ -99,8 +121,8 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Event_InputFull` |
-| :black_square_button:      | :black_square_button:       | `Event_OutputEmpty` |
+| :white_check_mark:      | :white_check_mark:       | `Event_InputFull` |
+| :white_check_mark:      | :white_check_mark:       | `Event_OutputEmpty` |
 
 
 ### UpCalls
@@ -108,8 +130,8 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `UpCall_BufferEmptying` |
-| :black_square_button:      | :black_square_button:       | `UpCall_BufferFilling` |
+| :white_check_mark:      | :white_check_mark:       | `UpCall_BufferEmptying` |
+| :white_check_mark:      | :white_check_mark:       | `UpCall_BufferFilling` |
 
 
 ### Modules

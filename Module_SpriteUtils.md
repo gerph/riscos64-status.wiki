@@ -24,21 +24,21 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `*SChoose` |
-| :black_square_button:      | :black_square_button:       | `*SCopy` |
-| :black_square_button:      | :black_square_button:       | `*SDelete` |
-| :black_square_button:      | :black_square_button:       | `*SFlipX` |
-| :black_square_button:      | :black_square_button:       | `*SFlipY` |
-| :black_square_button:      | :black_square_button:       | `*SGet` |
-| :black_square_button:      | :black_square_button:       | `*SInfo` |
-| :black_square_button:      | :black_square_button:       | `*SList` |
-| :black_square_button:      | :black_square_button:       | `*SLoad` |
-| :black_square_button:      | :black_square_button:       | `*SMerge` |
-| :black_square_button:      | :black_square_button:       | `*SNew` |
-| :black_square_button:      | :black_square_button:       | `*SRename` |
-| :black_square_button:      | :black_square_button:       | `*SSave` |
-| :black_square_button:      | :black_square_button:       | `*ScreenLoad` |
-| :black_square_button:      | :black_square_button:       | `*ScreenSave` |
+| :white_check_mark:      | :white_check_mark:       | `*SChoose` |
+| :white_check_mark:      | :white_check_mark:       | `*SCopy` |
+| :white_check_mark:      | :white_check_mark:       | `*SDelete` |
+| :white_check_mark:      | :white_check_mark:       | `*SFlipX` |
+| :white_check_mark:      | :white_check_mark:       | `*SFlipY` |
+| :white_check_mark:      | :white_check_mark:       | `*SGet` |
+| :white_check_mark:      | :white_check_mark:       | `*SInfo` |
+| :white_check_mark:      | :white_check_mark:       | `*SList` |
+| :white_check_mark:      | :white_check_mark:       | `*SLoad` |
+| :white_check_mark:      | :white_check_mark:       | `*SMerge` |
+| :white_check_mark:      | :white_check_mark:       | `*SNew` |
+| :white_check_mark:      | :white_check_mark:       | `*SRename` |
+| :white_check_mark:      | :white_check_mark:       | `*SSave` |
+| :white_check_mark:      | :white_check_mark:       | `*ScreenLoad` |
+| :white_check_mark:      | :white_check_mark:       | `*ScreenSave` |
 
 
 ### SWIs

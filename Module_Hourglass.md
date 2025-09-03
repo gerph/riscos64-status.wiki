@@ -25,8 +25,8 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `*HOff` |
-| :black_square_button:      | :black_square_button:       | `*HOn` |
+| :white_check_mark:      | :black_square_button:       | `*HOff` |
+| :white_check_mark:      | :black_square_button:       | `*HOn` |
 
 
 ### SWIs
@@ -34,13 +34,13 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Hourglass_On` (&406C0) |
-| :black_square_button:      | :black_square_button:       | `Hourglass_Off` (&406C1) |
-| :black_square_button:      | :black_square_button:       | `Hourglass_Smash` (&406C2) |
-| :black_square_button:      | :black_square_button:       | `Hourglass_Start` (&406C3) |
-| :black_square_button:      | :black_square_button:       | `Hourglass_Percentage` (&406C4) |
-| :black_square_button:      | :black_square_button:       | `Hourglass_LEDs` (&406C5) |
-| :black_square_button:      | :black_square_button:       | `Hourglass_Colours` (&406C6) |
+| :white_check_mark:      | :black_square_button:       | `Hourglass_On` (&406C0) |
+| :white_check_mark:      | :black_square_button:       | `Hourglass_Off` (&406C1) |
+| :white_check_mark:      | :black_square_button:       | `Hourglass_Smash` (&406C2) |
+| :white_check_mark:      | :black_square_button:       | `Hourglass_Start` (&406C3) |
+| :white_check_mark:      | :black_square_button:       | `Hourglass_Percentage` (&406C4) |
+| :white_check_mark:      | :black_square_button:       | `Hourglass_LEDs` (&406C5) |
+| :white_check_mark:      | :black_square_button:       | `Hourglass_Colours` (&406C6) |
 
 
 ### Services

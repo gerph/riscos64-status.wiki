@@ -30,15 +30,15 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `MessageTrans_FileInfo` (&41500) |
-| :black_square_button:      | :black_square_button:       | `MessageTrans_OpenFile` (&41501) |
-| :black_square_button:      | :black_square_button:       | `MessageTrans_Lookup` (&41502) |
-| :black_square_button:      | :black_square_button:       | `MessageTrans_MakeMenus` (&41503) |
-| :black_square_button:      | :black_square_button:       | `MessageTrans_CloseFile` (&41504) |
-| :black_square_button:      | :black_square_button:       | `MessageTrans_EnumerateTokens` (&41505) |
-| :black_square_button:      | :black_square_button:       | `MessageTrans_ErrorLookup` (&41506) |
-| :black_square_button:      | :black_square_button:       | `MessageTrans_GSLookup` (&41507) |
-| :black_square_button:      | :black_square_button:       | `MessageTrans_CopyError` (&41508) |
+| :white_check_mark:      | :black_square_button:       | `MessageTrans_FileInfo` (&41500) |
+| :white_check_mark:      | :black_square_button:       | `MessageTrans_OpenFile` (&41501) |
+| :white_check_mark:      | :black_square_button:       | `MessageTrans_Lookup` (&41502) |
+| :white_check_mark:      | :black_square_button:       | `MessageTrans_MakeMenus` (&41503) |
+| :white_check_mark:      | :black_square_button:       | `MessageTrans_CloseFile` (&41504) |
+| :white_check_mark:      | :black_square_button:       | `MessageTrans_EnumerateTokens` (&41505) |
+| :white_check_mark:      | :black_square_button:       | `MessageTrans_ErrorLookup` (&41506) |
+| :white_check_mark:      | :black_square_button:       | `MessageTrans_GSLookup` (&41507) |
+| :white_check_mark:      | :black_square_button:       | `MessageTrans_CopyError` (&41508) |
 | :black_square_button:      | :black_square_button:       | `MessageTrans_Dictionary` (&41509) |
 
 
@@ -79,7 +79,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `?` |
+| :white_check_mark:      | :black_square_button:       | `Service_MessageFileClosed` |
 
 
 ### Vectors

@@ -16,7 +16,10 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | System banner |
+| :white_check_mark:      | :white_check_mark:       | System banner text on startup |
+| :white_check_mark:      | :white_check_mark:       | System banner user name/address text on startup |
+| :black_square_button:      | :black_square_button:       | System banner graphics on startup |
+| :black_square_button:      | :black_square_button:       | System banner graphics on start desktop |
 
 ### Commands
 
@@ -36,7 +39,7 @@
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | `Service_DesktopWelcome` |
-| :black_square_button:      | :black_square_button:       | `Service_OSInitBanner` |
+| :white_check_mark:      | :white_check_mark:       | `Service_OSInitBanner` |
 
 
 ### Vectors
