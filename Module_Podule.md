@@ -1,0 +1,118 @@
+# Module: Podule
+
+## Discovered features
+
+
+* Has dynamic code
+* Has file access
+* Has services
+* Has services fast
+* Has swis
+* Is hardware specific
+* Uses messagetrans
+
+---
+
+## Provides
+
+### Functionality
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+
+*None found*
+
+### Commands
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `*PoduleLoad` |
+| :black_square_button:      | :black_square_button:       | `*PoduleSave` |
+| :black_square_button:      | :black_square_button:       | `*Podules` |
+
+
+### SWIs
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `Podule_ReadID` (&40280) |
+| :black_square_button:      | :black_square_button:       | `Podule_ReadHeader` (&40281) |
+| :black_square_button:      | :black_square_button:       | `Podule_EnumerateChunks` (&40282) |
+| :black_square_button:      | :black_square_button:       | `Podule_ReadChunk` (&40283) |
+| :black_square_button:      | :black_square_button:       | `Podule_ReadBytes` (&40284) |
+| :black_square_button:      | :black_square_button:       | `Podule_WriteBytes` (&40285) |
+| :black_square_button:      | :black_square_button:       | `Podule_CallLoader` (&40286) |
+| :black_square_button:      | :black_square_button:       | `Podule_RawRead` (&40287) |
+| :black_square_button:      | :black_square_button:       | `Podule_RawWrite` (&40288) |
+| :black_square_button:      | :black_square_button:       | `Podule_HardwareAddress` (&40289) |
+| :black_square_button:      | :black_square_button:       | `Podule_EnumerateChunksWithInfo` (&4028A) |
+| :black_square_button:      | :black_square_button:       | `Podule_HardwareAddresses` (&4028B) |
+| :black_square_button:      | :black_square_button:       | `Podule_ReturnNumber` (&4028C) |
+| :black_square_button:      | :black_square_button:       | `Podule_ReadInfo` (&4028D) |
+| :black_square_button:      | :black_square_button:       | `Podule_SetSpeed` (&4028E) |
+
+
+### Services
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `Service_PreReset` |
+| :black_square_button:      | :black_square_button:       | `Service_Reset` |
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+---
+
+## Issues calls to
+
+### Services
+
+
+*None*
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+### Modules
+
+
+* `MessageTrans`
+* `Podule`
+
+

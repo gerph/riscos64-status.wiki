@@ -1,0 +1,112 @@
+# Module: ZeroConf
+
+## Discovered features
+
+
+* Has background processing
+* Has services
+* Has services fast
+* Has swis
+* Is c
+* Is hardware specific
+* Uses internet
+* Uses logging
+
+---
+
+## Provides
+
+### Functionality
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | Dci4 statistics |
+
+### Commands
+
+
+*None*
+
+
+### SWIs
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `ZeroConf_Control` (&56A00) |
+| :white_check_mark:      | :black_square_button:       | `ZeroConf_Status` (&56A01) |
+| :white_check_mark:      | :black_square_button:       | `ZeroConf_DCI4Statistics` (&56A02) |
+
+
+### Services
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `Service_DCIDriverStatus` |
+| :white_check_mark:      | :black_square_button:       | `Service_DCIProtocolStatus` |
+| :white_check_mark:      | :black_square_button:       | `Service_InternetStatus` |
+| :white_check_mark:      | :black_square_button:       | `Service_StatisticEnumerate` |
+
+
+### Vectors
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `EventV` |
+
+
+### Events
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `Event_Internet` |
+
+
+### UpCalls
+
+
+*None*
+
+
+---
+
+## Issues calls to
+
+### Services
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `Service_InternetStatus` |
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+### Modules
+
+
+* `MessageTrans`
+* `SharedCLibrary`
+* `Socket`
+* `SysLog`
+
+

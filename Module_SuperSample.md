@@ -1,0 +1,91 @@
+# Module: SuperSample
+
+## Discovered features
+
+
+* Has swis
+
+---
+
+## Provides
+
+### Functionality
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+
+*None found*
+
+### Commands
+
+
+*None*
+
+
+### SWIs
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `Super_Sample90` (&40D80) |
+| :black_square_button:      | :black_square_button:       | `Super_Sample45` (&40D81) |
+
+
+### Services
+
+
+*None*
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+---
+
+## Issues calls to
+
+### Services
+
+
+*None*
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+### Modules
+
+
+* `MessageTrans`
+
+

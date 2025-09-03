@@ -1,0 +1,113 @@
+# Module: SharedSound
+
+## Discovered features
+
+
+* Has background processing
+* Has services
+* Has services fast
+* Has swis
+
+---
+
+## Provides
+
+### Functionality
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | License info |
+| :black_square_button:      | :black_square_button:       | Sound driver |
+
+### Commands
+
+
+*None*
+
+
+### SWIs
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `SharedSound_InstallHandler` (&4B440) |
+| :black_square_button:      | :black_square_button:       | `SharedSound_RemoveHandler` (&4B441) |
+| :black_square_button:      | :black_square_button:       | `SharedSound_HandlerInfo` (&4B442) |
+| :black_square_button:      | :black_square_button:       | `SharedSound_HandlerVolume` (&4B443) |
+| :black_square_button:      | :black_square_button:       | `SharedSound_HandlerSampleType` (&4B444) |
+| :black_square_button:      | :black_square_button:       | `SharedSound_HandlerPause` (&4B445) |
+| :black_square_button:      | :black_square_button:       | `SharedSound_SampleRate` (&4B446) |
+| :black_square_button:      | :black_square_button:       | `SharedSound_InstallDriver` (&4B447) |
+| :black_square_button:      | :black_square_button:       | `SharedSound_RemoveDriver` (&4B448) |
+| :black_square_button:      | :black_square_button:       | `SharedSound_DriverInfo` (&4B449) |
+| :black_square_button:      | :black_square_button:       | `SharedSound_DriverVolume` (&4B44A) |
+| :black_square_button:      | :black_square_button:       | `SharedSound_DriverMixer` (&4B44B) |
+| :black_square_button:      | :black_square_button:       | `SharedSound_CheckDriver` (&4B44C) |
+| :black_square_button:      | :black_square_button:       | `SharedSound_ControlWord` (&4B44D) |
+| :black_square_button:      | :black_square_button:       | `SharedSound_HandlerType` (&4B44E) |
+
+
+### Services
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `Service_Sound` |
+| :black_square_button:      | :black_square_button:       | `Service_TaskManagerAcknowledgements` |
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+---
+
+## Issues calls to
+
+### Services
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `Service_Sound` |
+| :black_square_button:      | :black_square_button:       | `Service_TaskManagerAcknowledgements` |
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+### Modules
+
+
+* `Sound`
+
+

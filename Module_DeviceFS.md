@@ -1,0 +1,121 @@
+# Module: DeviceFS
+
+## Discovered features
+
+
+* Has services
+* Has services fast
+* Has swis
+* Sets variables
+* Uses messagetrans
+
+---
+
+## Provides
+
+### Functionality
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | Buffers |
+| :black_square_button:      | :black_square_button:       | Filesystem |
+
+### Commands
+
+
+*None*
+
+
+### SWIs
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `DeviceFS_Register` (&42740) |
+| :black_square_button:      | :black_square_button:       | `DeviceFS_Deregister` (&42741) |
+| :black_square_button:      | :black_square_button:       | `DeviceFS_RegisterObjects` (&42742) |
+| :black_square_button:      | :black_square_button:       | `DeviceFS_DeregisterObjects` (&42743) |
+| :black_square_button:      | :black_square_button:       | `DeviceFS_CallDevice` (&42744) |
+| :black_square_button:      | :black_square_button:       | `DeviceFS_Threshold` (&42745) |
+| :black_square_button:      | :black_square_button:       | `DeviceFS_ReceivedCharacter` (&42746) |
+| :black_square_button:      | :black_square_button:       | `DeviceFS_TransmitCharacter` (&42747) |
+
+
+### Services
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `Service_FSRedeclare` |
+| :black_square_button:      | :black_square_button:       | `Service_Reset` |
+
+
+### Vectors
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `UpCallV` |
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+---
+
+## Issues calls to
+
+### Services
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `Service_DeviceDead` |
+| :black_square_button:      | :black_square_button:       | `Service_DeviceFSCloseRequest` |
+| :black_square_button:      | :black_square_button:       | `Service_DeviceFSDying` |
+| :black_square_button:      | :black_square_button:       | `Service_DeviceFSStarting` |
+
+
+### Vectors
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `UpCallV` |
+
+
+### Events
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `Event_DeviceOverRun` |
+
+
+### UpCalls
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `UpCall_DeviceRxDataPresent` |
+| :black_square_button:      | :black_square_button:       | `UpCall_ModifyingFile` |
+| :black_square_button:      | :black_square_button:       | `UpCall_StreamClosed` |
+| :black_square_button:      | :black_square_button:       | `UpCall_StreamCreated` |
+
+
+### Modules
+
+
+* `Buffer`
+* `MessageTrans`
+
+

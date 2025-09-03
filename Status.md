@@ -21,249 +21,249 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 ### ROM modules
 
-| Name                      | Lang  | C-state       | 64-state      |
+ Name                      | Lang  | C-state       | 64-state      |
 |---------------------------|-------|---------------|---------------|
 | UtilityModule             | Asm   |               |               |
-| IRQ                       | Asm   |               |               |
-| TimerManager              | Asm   |               |               |
-| Podule                    | Asm   |               |               |
-| IIC                       | Asm   |               |               |
-| NVRAMHW                   | Asm   |               |               |
-| Conversions               | Asm   | Complete      | Complete      |
-| OSSWIs                    | Asm   |               |               |
-| EvaluateExpression        | Asm   |               |               |
-| SystemVars                | Asm   |               |               |
-| FileTypes                 | Asm   | Complete      | Complete      |
-| FPEmulator                | Asm   |               |               |
-| SharedCLibrary            | C     | -             |               |
-| UnSqueezeAIF              | Asm   |               |               |
-| AppPatcher                | Asm   |               |               |
-| DiagnosticDump            | C     | -             |               |
-| CFrontDemangler           | C     | -             |               |
-| ReadLine                  | Asm   | Functional    | Internals<sup><a name="footnotereturn-0"></a>[note 1](#foodnote-1)</sup>  |
-| CLIV                      | Asm   |               |           |
-| VideoTTX                  | C     | -             |           |
-| VideoSW                   | Asm   |               |           |
-| VideoHWVIDC               | Asm   |               |           |
+| [IRQ](Module_IRQ)                       | Asm   |               |               |
+| [TimerManager](Module_TimerManager)              | Asm   |               |               |
+| [Podule](Module_Podule)                    | Asm   |               |               |
+| [IIC](Module_IIC)                       | Asm   |               |               |
+| [NVRAMHW](Module_NVRAMHW)                   | Asm   |               |               |
+| [Conversions](Module_Conversions)               | Asm   | Complete      | Complete      |
+| [OSSWIs](Module_OSSWIs)                    | Asm   |               |               |
+| [EvaluateExpression](Module_EvaluateExpression)        | Asm   |               |               |
+| [SystemVars](Module_SystemVars)                | Asm   |               |               |
+| [FileTypes](Module_FileTypes)                 | Asm   | Complete      | Complete      |
+| [FPEmulator](Module_FPEmulator)                | Asm   |               |               |
+| [SharedCLibrary](Module_SharedCLibrary)            | C     | -             |               |
+| [UnSqueezeAIF](Module_UnSqueezeAIF)              | Asm   |               |               |
+| [AppPatcher](Module_AppPatcher)                | Asm   |               |               |
+| [DiagnosticDump](Module_DiagnosticDump)            | C     | -             |               |
+| [CFrontDemangler](Module_CFrontDemangler)           | C     | -             |               |
+| [ReadLine](Module_ReadLine)                  | Asm   | Functional    | Internals<sup><a name="footnotereturn-0"></a>[note 1](#foodnote-1)</sup>  |
+| [CLIV](Module_CLIV)                      | Asm   |               |           |
+| [VideoTTX](Module_VideoTTX)                  | C     | -             |           |
+| [VideoSW](Module_VideoSW)                   | Asm   |               |           |
+| [VideoHWVIDC](Module_VideoHWVIDC)               | Asm   |               |           |
 | VideoHWVF                 | Asm   |               |           |
-| VideoGuard                | Asm   |               |           |
-| OSCommands                | Asm   | Stub          | Stub      |
-| FSCommands                | Asm   |               |           |
-| ModuleCommands            | Asm   | Functional<sup><a name="footnotereturn-1"></a>[note 2](#foodnote-cmungehelp)</sup>  | Functional<sup><a name="footnotereturn-2"></a>[note 2](#foodnote-cmungehelp)</sup>  |
-| ARM                       | Asm   | Stub          | Stub<sup><a name="footnotereturn-3"></a>[note 5](#foodnote-arm)</sup>  |
-| BufferManager             | Asm   | Stub          | Stub<sup><a name="footnotereturn-4"></a>[note 6](#foodnote-buffermanager)</sup>  |
-| Debugger                  | Asm   | Functional<sup><a name="footnotereturn-5"></a>[note 4](#foodnote-debugger)</sup>  | Functional<sup><a name="footnotereturn-6"></a>[note 4](#foodnote-debugger)</sup>  |
-| RTC                       | Asm   | Functional    | Internals<sup><a name="footnotereturn-7"></a>[note 1](#foodnote-1)</sup>    |
-| DMAManager                | Asm   |           |           |
-| RTCAdjust                 | Asm   |           |           |
-| RTCHW                     | Asm   |           |           |
-| OSPointer                 | Asm   |           |           |
-| Hourglass                 | Asm   | Prototype<sup><a name="footnotereturn-8"></a>[note 9](#foodnote-hourglass)</sup>  |           |
-| Portable                  | Asm   | Prototype | Prototype |
-| FileSwitch                | Asm   |           |           |
-| Squash                    | Asm/C |           |           |
-| ResourceFS                | Asm   |           |           |
+| [VideoGuard](Module_VideoGuard)                | Asm   |               |           |
+| [OSCommands](Module_OSCommands)                | Asm   | Stub          | Stub      |
+| [FSCommands](Module_FSCommands)                | Asm   |               |           |
+| [ModuleCommands](Module_ModuleCommands)            | Asm   | Functional<sup><a name="footnotereturn-1"></a>[note 2](#foodnote-cmungehelp)</sup>  | Functional<sup><a name="footnotereturn-2"></a>[note 2](#foodnote-cmungehelp)</sup>  |
+| [ARM](Module_ARM)                       | Asm   | Stub          | Stub<sup><a name="footnotereturn-3"></a>[note 5](#foodnote-arm)</sup>  |
+| [BufferManager](Module_BufferManager)             | Asm   | Stub          | Stub<sup><a name="footnotereturn-4"></a>[note 6](#foodnote-buffermanager)</sup>  |
+| [Debugger](Module_Debugger)                  | Asm   | Functional<sup><a name="footnotereturn-5"></a>[note 4](#foodnote-debugger)</sup>  | Functional<sup><a name="footnotereturn-6"></a>[note 4](#foodnote-debugger)</sup>  |
+| [RTC](Module_RTC)                       | Asm   | Functional    | Internals<sup><a name="footnotereturn-7"></a>[note 1](#foodnote-1)</sup>    |
+| [DMAManager](Module_DMAManager)                | Asm   |           |           |
+| [RTCAdjust](Module_RTCAdjust)                 | Asm   |           |           |
+| [RTCHW](Module_RTCHW)                     | Asm   |           |           |
+| [OSPointer](Module_OSPointer)                 | Asm   |           |           |
+| [Hourglass](Module_Hourglass)                 | Asm   | Prototype<sup><a name="footnotereturn-8"></a>[note 9](#foodnote-hourglass)</sup>  |           |
+| [Portable](Module_Portable)                  | Asm   | Prototype | Prototype |
+| [FileSwitch](Module_FileSwitch)                | Asm   |           |           |
+| [Squash](Module_Squash)                    | Asm/C |           |           |
+| [ResourceFS](Module_ResourceFS)                | Asm   |           |           |
 | ResourceFiler             | Asm   |           |           |
 | Messages                  | Asm   |           |           |
-| MessageTrans              | Asm   | Functional<sup><a name="footnotereturn-9"></a>[note 13](#foodnote-messagetrans)</sup>  | Functional<sup><a name="footnotereturn-10"></a>[note 13](#foodnote-messagetrans)</sup>  |
-| FSLock                    | Asm   |           |           |
-| TerritoryManager          | Asm   |           |           |
-| UK                        | Asm   |           |           |
-| International             | Asm   |           |           |
-| SerialDeviceDriver        | Asm   |           |           |
-| SerialDeviceSupport       | Asm   |           |           |
-| Mouse                     | Asm   |           |           |
-| SerialMouse               | Asm   |           |           |
-| PS2Driver                 | Asm   |           |           |
+| [MessageTrans](Module_MessageTrans)              | Asm   | Functional<sup><a name="footnotereturn-9"></a>[note 13](#foodnote-messagetrans)</sup>  | Functional<sup><a name="footnotereturn-10"></a>[note 13](#foodnote-messagetrans)</sup>  |
+| [FSLock](Module_FSLock)                    | Asm   |           |           |
+| [TerritoryManager](Module_TerritoryManager)          | Asm   |           |           |
+| [UK](Module_UK)                        | Asm   |           |           |
+| [International](Module_International)             | Asm   |           |           |
+| [SerialDeviceDriver](Module_SerialDeviceDriver)        | Asm   |           |           |
+| [SerialDeviceSupport](Module_SerialDeviceSupport)       | Asm   |           |           |
+| [Mouse](Module_Mouse)                     | Asm   |           |           |
+| [SerialMouse](Module_SerialMouse)               | Asm   |           |           |
+| [PS2Driver](Module_PS2Driver)                 | Asm   |           |           |
 | InternationalKeyboard     | Asm   |           |           |
-| KeyInput                  | C     | -         | Built     |
-| FileCore                  | Asm   |           |           |
-| ADFS                      | Asm   |           |           |
-| ADFSFiler                 | Asm   |           |           |
-| RamFS                     | Asm   |           |           |
-| RAMFSFiler                | Asm   |           |           |
-| CDFS                      | Asm   |           |           |
-| CDFSFiler                 | C     | -         |           |
-| DOSFS                     | C     | -         |           |
-| SystemDevices             | Asm   |           |           |
-| PipeFS                    | Asm   |           |           |
-| AIF                       | Asm   |           |           |
-| TransientUtility          | Asm   |           |           |
-| BASIC                     | Asm   | Stub<sup><a name="footnotereturn-11"></a>[note 10](#foodnote-srevill)</sup>  |           |
+| [KeyInput](Module_KeyInput)                  | C     | -         | Built     |
+| [FileCore](Module_FileCore)                  | Asm   |           |           |
+| [ADFS](Module_ADFS)                      | Asm   |           |           |
+| [ADFSFiler](Module_ADFSFiler)                 | Asm   |           |           |
+| [RamFS](Module_RamFS)                     | Asm   |           |           |
+| [RAMFSFiler](Module_RAMFSFiler)                | Asm   |           |           |
+| [CDFS](Module_CDFS)                      | Asm   |           |           |
+| [CDFSFiler](Module_CDFSFiler)                 | C     | -         |           |
+| [DOSFS](Module_DOSFS)                     | C     | -         |           |
+| [SystemDevices](Module_SystemDevices)             | Asm   |           |           |
+| [PipeFS](Module_PipeFS)                    | Asm   |           |           |
+| [AIF](Module_AIF)                       | Asm   |           |           |
+| [TransientUtility](Module_TransientUtility)          | Asm   |           |           |
+| [BASIC](Module_BASIC)                     | Asm   | Stub<sup><a name="footnotereturn-11"></a>[note 10](#foodnote-srevill)</sup>  |           |
 | BASIC64                   | Asm   |           |           |
-| BASICTrans                | Asm   |           |           |
-| Obey                      | Asm   | Complete<sup><a name="footnotereturn-12"></a>[note 11](#foodnote-jstamp)</sup>       |           |
-| DDEUtils                  | Asm   |           |           |
-| PathUtils                 | C     | -         | Functional |
-| SysLog                    | C     | -         |           |
-| BootCommands              | C     | -         | Functional<sup><a name="footnotereturn-13"></a>[note 14](#foodnote-bootcmds)</sup>  |
-| GameModes                 | Asm   |           |           |
-| ScreenModes               | Asm   |           |           |
-| ScreenBlanker             | Asm   |           | Investigate          |
-| ScrSaver                  | C     | -         |           |
-| SoundDMA                  | Asm   |           |           |
-| SoundChannels             | Asm   |           |           |
-| WaveSynth                 | Asm   |           |           |
-| StringLib                 | Asm   |           |           |
-| Percussion                | Asm   |           |           |
-| SoundScheduler            | Asm   |           |           |
-| SharedSound               | Asm   |           |           |
-| SystemBell                | Asm   | Functional | Functional |
-| DeviceFS                  | Asm   |           |           |
-| ParallelDeviceDriver      | Asm   |           |           |
-| ColourTrans               | Asm   |           |           |
-| Draw                      | Asm   |           |           |
-| SpriteExtend              | Asm/C |           |           |
-| ColourMap                 | C     | -         |           |
-| BlendTable                | C     | -         | Built     |
+| [BASICTrans](Module_BASICTrans)                | Asm   |           |           |
+| [Obey](Module_Obey)                      | Asm   | Complete<sup><a name="footnotereturn-12"></a>[note 11](#foodnote-jstamp)</sup>       |           |
+| [DDEUtils](Module_DDEUtils)                  | Asm   |           |           |
+| [PathUtils](Module_PathUtils)                 | C     | -         | Functional |
+| [SysLog](Module_SysLog)                    | C     | -         |           |
+| [BootCommands](Module_BootCommands)              | C     | -         | Functional<sup><a name="footnotereturn-13"></a>[note 14](#foodnote-bootcmds)</sup>  |
+| [GameModes](Module_GameModes)                 | Asm   |           |           |
+| [ScreenModes](Module_ScreenModes)               | Asm   |           |           |
+| [ScreenBlanker](Module_ScreenBlanker)             | Asm   |           | Investigate          |
+| [ScrSaver](Module_ScrSaver)                  | C     | -         |           |
+| [SoundDMA](Module_SoundDMA)                  | Asm   |           |           |
+| [SoundChannels](Module_SoundChannels)             | Asm   |           |           |
+| [WaveSynth](Module_WaveSynth)                 | Asm   |           |           |
+| [StringLib](Module_StringLib)                 | Asm   |           |           |
+| [Percussion](Module_Percussion)                | Asm   |           |           |
+| [SoundScheduler](Module_SoundScheduler)            | Asm   |           |           |
+| [SharedSound](Module_SharedSound)               | Asm   |           |           |
+| [SystemBell](Module_SystemBell)                | Asm   | Functional | Functional |
+| [DeviceFS](Module_DeviceFS)                  | Asm   |           |           |
+| [ParallelDeviceDriver](Module_ParallelDeviceDriver)      | Asm   |           |           |
+| [ColourTrans](Module_ColourTrans)               | Asm   |           |           |
+| [Draw](Module_Draw)                      | Asm   |           |           |
+| [SpriteExtend](Module_SpriteExtend)              | Asm/C |           |           |
+| [ColourMap](Module_ColourMap)                 | C     | -         |           |
+| [BlendTable](Module_BlendTable)                | C     | -         | Built     |
 | InverseTable              | Asm   |           |           |
-| DrawFile                  | C     | -         | Built<sup><a name="footnotereturn-14"></a>[note 15](#foodnote-drawfile)</sup>  |
-| FontMap                   | C     | -         |           |
-| ZLib                      | C     | -         | Built     |
-| PNG                       | C     | -         |           |
+| [DrawFile](Module_DrawFile)                  | C     | -         | Built<sup><a name="footnotereturn-14"></a>[note 15](#foodnote-drawfile)</sup>  |
+| [FontMap](Module_FontMap)                   | C     | -         |           |
+| [ZLib](Module_ZLib)                      | C     | -         | Built     |
+| [PNG](Module_PNG)                       | C     | -         |           |
 | ROMFonts                  | Asm   |           |           |
-| FontManager               | Asm   |           |           |
-| SuperSample               | Asm   |           |           |
-| ImageFileConvert          | C     | -         |           |
-| CompressJPEG              | C     | -         |           |
-| ConvertPNG                | C     | -         |           |
-| ConvertBMP                | C     | -         | Built     |
-| ConvertDoom               | C     | -         | Built     |
-| ConvertGIF                | C     | -         |           |
-| ConvertICO                | C     | -         | Built     |
-| ConvertPCX                | C     | -         | Built     |
-| ConvertPNM                | C     | -         | Built     |
-| ConvertSprite             | C     | -         |           |
-| ConvertSun                | C     | -         | Built     |
-| ConvertXBM                | C     | -         |           |
-| ConvertClear              | Asm   |           |           |
-| ImageFileRender           | C     | -         | Functional |
-| ImageFileRender_Artworks  | C     | -         |           |
-| Zipper                    | C     | -         |           |
-| PrinterBuffer             | Asm   | Functional | Functional |
-| PDriver                   | Asm   |           |           |
-| PDriverDP                 | Asm   |           |           |
-| PDumperSupport            | Asm   |           |           |
+| [FontManager](Module_FontManager)               | Asm   |           |           |
+| [SuperSample](Module_SuperSample)               | Asm   |           |           |
+| [ImageFileConvert](Module_ImageFileConvert)          | C     | -         |           |
+| [CompressJPEG](Module_CompressJPEG)              | C     | -         |           |
+| [ConvertPNG](Module_ConvertPNG)                | C     | -         |           |
+| [ConvertBMP](Module_ConvertBMP)                | C     | -         | Built     |
+| [ConvertDoom](Module_ConvertDoom)               | C     | -         | Built     |
+| [ConvertGIF](Module_ConvertGIF)                | C     | -         |           |
+| [ConvertICO](Module_ConvertICO)                | C     | -         | Built     |
+| [ConvertPCX](Module_ConvertPCX)                | C     | -         | Built     |
+| [ConvertPNM](Module_ConvertPNM)                | C     | -         | Built     |
+| [ConvertSprite](Module_ConvertSprite)             | C     | -         |           |
+| [ConvertSun](Module_ConvertSun)                | C     | -         | Built     |
+| [ConvertXBM](Module_ConvertXBM)                | C     | -         |           |
+| [ConvertClear](Module_ConvertClear)              | Asm   |           |           |
+| [ImageFileRender](Module_ImageFileRender)           | C     | -         | Functional |
+| [ImageFileRender_Artworks](Module_ImageFileRender_Artworks)  | C     | -         |           |
+| [Zipper](Module_Zipper)                    | C     | -         |           |
+| [PrinterBuffer](Module_PrinterBuffer)             | Asm   | Functional | Functional |
+| [PDriver](Module_PDriver)                   | Asm   |           |           |
+| [PDriverDP](Module_PDriverDP)                 | Asm   |           |           |
+| [PDumperSupport](Module_PDumperSupport)            | Asm   |           |           |
 | PDumper24                 | Asm   |           |           |
 | PDumperCX                 | Asm   |           |           |
 | PDumperDM                 | Asm   |           |           |
 | PDumperE2                 | Asm   |           |           |
 | PDumperIW                 | Asm   |           |           |
 | PDumperLJ                 | Asm   |           |           |
-| PDriverPS                 | Asm   |           |           |
-| MakePSFont                | Asm   |           |           |
-| RemotePrinterSupport      | C     | -         | Built     |
+| [PDriverPS](Module_PDriverPS)                 | Asm   |           |           |
+| [MakePSFont](Module_MakePSFont)                | Asm   |           |           |
+| [RemotePrinterSupport](Module_RemotePrinterSupport)      | C     | -         | Built     |
 | RemotePrinterMessages     | Asm   |           |           |
-| WindowManager             | Asm/C |           |           |
-| FilterManager             | Asm   |           |           |
+| [WindowManager](Module_WindowManager)             | Asm/C |           |           |
+| [FilterManager](Module_FilterManager)             | Asm   |           |           |
 | RedrawManager             | Asm   |           |           |
-| Desktop                   | Asm   |           |           |
-| IconBorderBeveled         | C     | -         | Built     |
-| IconBorderFob             | C     | -         | Built     |
+| [Desktop](Module_Desktop)                   | Asm   |           |           |
+| [IconBorderBeveled](Module_IconBorderBeveled)         | C     | -         | Built     |
+| [IconBorderFob](Module_IconBorderFob)             | C     | -         | Built     |
 | IconBorderCross           | C     | -         | Built     |
-| IconBorderLoop            | C     | -         | Built     |
+| [IconBorderLoop](Module_IconBorderLoop)            | C     | -         | Built     |
 | IconBorderPopping         | C     | -         | Built     |
-| IconBorderPlain           | C     | -         | Built     |
-| IconBorderRound           | C     | -         |           |
+| [IconBorderPlain](Module_IconBorderPlain)           | C     | -         | Built     |
+| [IconBorderRound](Module_IconBorderRound)           | C     | -         |           |
 | TaskManager               | Asm   |           |           |
-| ShellCLI                  | Asm   |           |           |
+| [ShellCLI](Module_ShellCLI)                  | Asm   |           |           |
 | DisplayManager            | Asm   |           |           |
-| DragASprite               | Asm   |           |           |
-| DragAnObject              | Asm   |           |           |
-| Filer                     | Asm/C |           |           |
-| FilerSWIs                 | Asm   |           |           |
+| [DragASprite](Module_DragASprite)               | Asm   |           |           |
+| [DragAnObject](Module_DragAnObject)              | Asm   |           |           |
+| [Filer](Module_Filer)                     | Asm/C |           |           |
+| [FilerSWIs](Module_FilerSWIs)                 | Asm   |           |           |
 | Filer_Action              | C     | -         |           |
-| Free                      | Asm   |           |           |
-| Pinboard                  | Asm   |           |           |
-| ClipboardHolder           | C     | -         |           |
-| WindowScroll              | C     | -         |           |
-| ColourPicker              | C     | -         |           |
-| TaskWindow                | Asm   |           |           |
-| NetI                      | Asm   |           |           |
-| NetFS                     | Asm   |           |           |
-| NetStatus                 | Asm   |           |           |
-| NetFiler                  | Asm   |           |           |
-| NetPrint                  | Asm   |           |           |
-| MbufManager               | Asm   |           |           |
-| Internet                  | C     | -         |           |
-| InetServices              | C     | -         |           |
-| Resolver                  | C     | -         |           |
-| MimeMap                   | C     | -         |           |
-| InternetTime              | C     | -         |           |
-| InetConfigure             | C     | -         |           |
-| DHCPClient                | C     | -         |           |
-| ZeroConf                  | C     | -         |           |
-| RouterDiscovery           | C     | -         |           |
-| Freeway                   | C     | -         |           |
-| FreewayHosts              | C     | -         |           |
-| ShareFS                   | C     | -         |           |
+| [Free](Module_Free)                      | Asm   |           |           |
+| [Pinboard](Module_Pinboard)                  | Asm   |           |           |
+| [ClipboardHolder](Module_ClipboardHolder)           | C     | -         |           |
+| [WindowScroll](Module_WindowScroll)              | C     | -         |           |
+| [ColourPicker](Module_ColourPicker)              | C     | -         |           |
+| [TaskWindow](Module_TaskWindow)                | Asm   |           |           |
+| [NetI](Module_NetI)                      | Asm   |           |           |
+| [NetFS](Module_NetFS)                     | Asm   |           |           |
+| [NetStatus](Module_NetStatus)                 | Asm   |           |           |
+| [NetFiler](Module_NetFiler)                  | Asm   |           |           |
+| [NetPrint](Module_NetPrint)                  | Asm   |           |           |
+| [MbufManager](Module_MbufManager)               | Asm   |           |           |
+| [Internet](Module_Internet)                  | C     | -         |           |
+| [InetServices](Module_InetServices)              | C     | -         |           |
+| [Resolver](Module_Resolver)                  | C     | -         |           |
+| [MimeMap](Module_MimeMap)                   | C     | -         |           |
+| [InternetTime](Module_InternetTime)              | C     | -         |           |
+| [InetConfigure](Module_InetConfigure)             | C     | -         |           |
+| [DHCPClient](Module_DHCPClient)                | C     | -         |           |
+| [ZeroConf](Module_ZeroConf)                  | C     | -         |           |
+| [RouterDiscovery](Module_RouterDiscovery)           | C     | -         |           |
+| [Freeway](Module_Freeway)                   | C     | -         |           |
+| [FreewayHosts](Module_FreewayHosts)              | C     | -         |           |
+| [ShareFS](Module_ShareFS)                   | C     | -         |           |
 | LanManFS                  | C     | -         |           |
-| Toolbox                   | C     | -         |           |
-| Window                    | C     | -         |           |
-| Menu                      | C     | -         |           |
-| Iconbar                   | C     | -         |           |
-| ColourDbox                | C     | -         |           |
-| ColourMenu                | C     | -         |           |
-| DCS                       | C     | -         |           |
-| FileInfo                  | C     | -         |           |
-| FontDbox                  | C     | -         |           |
-| FontMenu                  | C     | -         |           |
-| PrintDbox                 | C     | -         |           |
-| ProgInfo                  | C     | -         |           |
-| SaveAs                    | C     | -         |           |
-| Scale                     | C     | -         |           |
+| [Toolbox](Module_Toolbox)                   | C     | -         |           |
+| [Window](Module_Window)                    | C     | -         |           |
+| [Menu](Module_Menu)                      | C     | -         |           |
+| [Iconbar](Module_Iconbar)                   | C     | -         |           |
+| [ColourDbox](Module_ColourDbox)                | C     | -         |           |
+| [ColourMenu](Module_ColourMenu)                | C     | -         |           |
+| [DCS](Module_DCS)                       | C     | -         |           |
+| [FileInfo](Module_FileInfo)                  | C     | -         |           |
+| [FontDbox](Module_FontDbox)                  | C     | -         |           |
+| [FontMenu](Module_FontMenu)                  | C     | -         |           |
+| [PrintDbox](Module_PrintDbox)                 | C     | -         |           |
+| [ProgInfo](Module_ProgInfo)                  | C     | -         |           |
+| [SaveAs](Module_SaveAs)                    | C     | -         |           |
+| [Scale](Module_Scale)                     | C     | -         |           |
 | GDivider                  | C     | -         |           |
-| ToolAction                | C     | -         |           |
+| [ToolAction](Module_ToolAction)                | C     | -         |           |
 | TextGadgets               | C     | -         |           |
 | ImageFileGadget           | C     | -         |           |
 | CDFSResources             | Asm   |           |           |
-| CDFSdriver                | Asm   |           |           |
-| CDFSSoftATAPI             | Asm   |           |           |
+| [CDFSdriver](Module_CDFSdriver)                | Asm   |           |           |
+| [CDFSSoftATAPI](Module_CDFSSoftATAPI)             | Asm   |           |           |
 | CDFSSoftChinonEESOX       | Asm   |           |           |
 | CDFSSoftHitachiEESOX      | Asm   |           |           |
 | CDFSSoftPhilipsEESOX      | Asm   |           |           |
 | CDFSSoftSonyEESOX         | Asm   |           |           |
 | CDFSSoftToshibaEESOX      | Asm   |           |           |
-| LegacyBBC                 | Asm   |           |           |
-| LegacyScreen              | Asm   |           |           |
-| BBCEconet                 | Asm   |           |           |
-| SpriteUtils               | Asm   | Stub<sup><a name="footnotereturn-15"></a>[note 8](#foodnote-spriteutils)</sup>  | Stub<sup><a name="footnotereturn-16"></a>[note 8](#foodnote-spriteutils)</sup>  |
-| OwnerBanner               | Asm   | Functional<sup><a name="footnotereturn-17"></a>[note 7](#foodnote-ownerbanner)</sup>  | Functional<sup><a name="footnotereturn-18"></a>[note 7](#foodnote-ownerbanner)</sup>  |
-| IRQUtils                  | Asm   |           |           |
-| WindowUtils               | Asm   |           |           |
-| CallASWI                  | Asm   |           |           |
-| BootNet                   | Asm   |           |           |
-| AUNMsgs                   | Asm   |           |           |
+| [LegacyBBC](Module_LegacyBBC)                 | Asm   |           |           |
+| [LegacyScreen](Module_LegacyScreen)              | Asm   |           |           |
+| [BBCEconet](Module_BBCEconet)                 | Asm   |           |           |
+| [SpriteUtils](Module_SpriteUtils)               | Asm   | Stub<sup><a name="footnotereturn-15"></a>[note 8](#foodnote-spriteutils)</sup>  | Stub<sup><a name="footnotereturn-16"></a>[note 8](#foodnote-spriteutils)</sup>  |
+| [OwnerBanner](Module_OwnerBanner)               | Asm   | Functional<sup><a name="footnotereturn-17"></a>[note 7](#foodnote-ownerbanner)</sup>  | Functional<sup><a name="footnotereturn-18"></a>[note 7](#foodnote-ownerbanner)</sup>  |
+| [IRQUtils](Module_IRQUtils)                  | Asm   |           |           |
+| [WindowUtils](Module_WindowUtils)               | Asm   |           |           |
+| [CallASWI](Module_CallASWI)                  | Asm   |           |           |
+| [BootNet](Module_BootNet)                   | Asm   |           |           |
+| [AUNMsgs](Module_AUNMsgs)                   | Asm   |           |           |
 | !Alarm                    | BASIC |           |           |
-| LibraryHelp               | C     | -         | Functional     |
-| ErrorLog                  | C     | -         | Built     |
+| [LibraryHelp](Module_LibraryHelp)               | C     | -         | Functional     |
+| [ErrorLog](Module_ErrorLog)                  | C     | -         | Built     |
 
 ### New ROM modules
 
-| Name                      | C-state   | 64-state  |
+ Name                      | C-state   | 64-state  |
 |---------------------------|-----------|-----------|
 | SystemVarsDefaults        | Functional     | Functional     |
 
 
 ### System modules
 
-| Name                      | Lang  | C-state   | 64-state  |
+ Name                      | Lang  | C-state   | 64-state  |
 |---------------------------|-------|-----------|-----------|
-| RateTracker               | C     | -         | Built     |
+| [RateTracker](Module_RateTracker)               | C     | -         | Built     |
 
 (to be updated)
 
 
 ### Additional modules
 
-| Name                      | Lang  | C-state   | 64-state  |
+ Name                      | Lang  | C-state   | 64-state  |
 |---------------------------|-------|-----------|-----------|
-| IconBorderBeveled         | C     | -         | Built     |
-| IconBorderCrossy          | C     | -         | Built     |
-| IconBorderFob             | C     | -         | Built     |
-| IconBorderPlain           | C     | -         | Built     |
-| IconBorderPlainPopping    | C     | -         | Built     |
-| IconBorderSkins           | C     | -         | Built     |
+| [IconBorderBeveled](Module_IconBorderBeveled)         | C     | -         | Built     |
+| [IconBorderCrossy](Module_IconBorderCrossy)          | C     | -         | Built     |
+| [IconBorderFob](Module_IconBorderFob)             | C     | -         | Built     |
+| [IconBorderPlain](Module_IconBorderPlain)           | C     | -         | Built     |
+| [IconBorderPlainPopping](Module_IconBorderPlainPopping)    | C     | -         | Built     |
+| [IconBorderSkins](Module_IconBorderSkins)           | C     | -         | Built     |
 
 
 
@@ -300,7 +300,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 ### ROM resources
 
-| Name          | Filetype  | Lang      | C-state   | 64-state  |
+ Name          | Filetype  | Lang      | C-state   | 64-state  |
 |---------------|-----------|-----------|-----------|-----------|
 | BootMenu      | Absolute  | C         | -         | Functional<sup><a name="footnotereturn-19"></a>[note 16](#foodnote-network)</sup> <sup><a name="footnotereturn-20"></a>[note 17](#foodnote-link)</sup>  |
 | Repeat        | Absolute  | C         | -         |           |
@@ -313,7 +313,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 ### Library files
 
-| Name          | Filetype  | Lang      | C-state   | 64-state  |
+ Name          | Filetype  | Lang      | C-state   | 64-state  |
 |---------------|-----------|-----------|-----------|-----------|
 | ForHooks      | Absolute  | C         | -         | Built     |
 | ImgConvert    | Absolute  | C         | -         | Built     |
@@ -347,18 +347,18 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 ### Boot utilities
 
-| Name          | Filetype  | Lang      | C-state   | 64-state  |
+ Name          | Filetype  | Lang      | C-state   | 64-state  |
 |---------------|-----------|-----------|-----------|-----------|
 | AddToRMA      | Utility   | Asm       |           |           |
 | BandLimit     | Absolute  | C         | -         | Built     |
-| BootLog       | Module    | C         | -         | Built     |
+| [BootLog](Module_BootLog)       | Module    | C         | -         | Built     |
 | BootRun       | Obey      | Script    |           |           |
 | BootVars      | Absolute  | C         | -         | <sup><a name="footnotereturn-25"></a>[note 18](#foodnote-libsupport)</sup>  |
 | CheckMouse    | Absolute  | C         | -         | Built     |
 | DeskCheck     | BASIC     | Script    |           |           |
 | DeskRun       | Obey      | Script    |           |           |
 | Desktop       | Desktop   | Script    |           |           |
-| ErrorLog      | Module    | C         | -         | Built     |
+| [ErrorLog](Module_ErrorLog)      | Module    | C         | -         | Built     |
 | FileCoreCheck | Absolute  | C         | -         | <sup><a name="footnotereturn-26"></a>[note 19](#foodnote-csystem)</sup>  |
 | FreePool      | Utility   | Asm       |           |           |
 | HWScan        | Absolute  | C         | -         | Built     |
@@ -376,7 +376,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 Libraries have a slightly different lifecycle, as they don't produce a tool or module themselves which is usable, but are used by others. As such, the `Built` state indicates that the library has been exported and is available for use - but that it hasn't been validated that it works properly.
 
-| Name          | Lang      | C-state   | 64-state  |
+ Name          | Lang      | C-state   | 64-state  |
 |---------------|-----------|-----------|-----------|
 | C library     | C/Asm     | -         | Functional<sup><a name="footnotereturn-27"></a>[note 20](#foodnote-clib)</sup>  |
 | OSLib         | DSL/Asm   |           | Complete<sup><a name="footnotereturn-28"></a>[note 21](#foodnote-oslib)</sup>  |
@@ -410,11 +410,11 @@ Libraries have a slightly different lifecycle, as they don't produce a tool or m
 | ModuleWrap    | Asm       |           | |
 | PBTS          | C         | -         | |
 | PlainArgv     | C         | -         | |
-| PNG           | C         | -         | |
+| [PNG](Module_PNG)           | C         | -         | |
 | RISC_OSLibSA  | C         | -         | Built |
 | ROLib         | C         | -         | Built |
 | RegExp        | C         | -         | Built |
-| Resolver      | C         | -         | <sup><a name="footnotereturn-36"></a>[note 16](#foodnote-network)</sup>  |
+| [Resolver](Module_Resolver)      | C         | -         | <sup><a name="footnotereturn-36"></a>[note 16](#foodnote-network)</sup>  |
 | SCLStubsG     | C         | -         | <sup><a name="footnotereturn-37"></a>[note 26](#foodnote-architecture)</sup>  |
 | SHA1          | C         | -         | Built |
 | SQLite        | C         | -         | |
@@ -422,15 +422,15 @@ Libraries have a slightly different lifecycle, as they don't produce a tool or m
 | TCPIPLibs     | C         | -         | |
 | TGRlib        | C         | -         | |
 | TIFF          | C         | -         | |
-| TaskWindow    | C         | -         | <sup><a name="footnotereturn-39"></a>[note 23](#foodnote-libtoolbox)</sup>  |
+| [TaskWindow](Module_TaskWindow)    | C         | -         | <sup><a name="footnotereturn-39"></a>[note 23](#foodnote-libtoolbox)</sup>  |
 | Throwback     | C         | -         | Built |
 | URLFetch      | C         | -         | Built |
 | WebImage:WebImage | C     | -         | Built |
 | WebImage:XBM      | C     | -         | Built |
 | WebImage:GIF      | C     | -         | Built |
 | WimpKeyName   | C         | -         | Built |
-| Zipper        | C         | -         | Built |
-| ZLib          | C         | -         |  |
+| [Zipper](Module_Zipper)        | C         | -         | Built |
+| [ZLib](Module_ZLib)          | C         | -         |  |
 | mDNSCore      | C         | -         | Built |
 
 
@@ -466,7 +466,7 @@ The table below shows information about various tools and their support:
 
 ### Primary toolchain
 
-| Tool          | Name                   | Lang      | C-state   | 64-state       | Linux                    | Mac                  | Windows        |
+ Tool          | Name                   | Lang      | C-state   | 64-state       | Linux                    | Mac                  | Windows        |
 |---------------|------------------------|-----------|-----------|----------------|--------------------------|----------------------|----------------|
 | C Compiler    | cc (Norcroft)          | C         | -         | N/A<sup><a name="footnotereturn-40"></a>[note 27](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
 | C Compiler    | gcc (GCC)              | C         |           | N/A<sup><a name="footnotereturn-41"></a>[note 33](#foodnote-gcc)</sup>       | Functional<sup><a name="footnotereturn-42"></a>[note 40](#foodnote-riscos64-cc)</sup>  | Via Docker           | Via WSL?       |
@@ -494,7 +494,7 @@ The table below shows information about various tools and their support:
 
 ### Additional tools
 
-| Tool         | Name                   | Lang      | C-state   | 64-state       | Linux                    | Mac                  | Windows        |
+ Tool         | Name                   | Lang      | C-state   | 64-state       | Linux                    | Mac                  | Windows        |
 |--------------|------------------------|-----------|-----------|----------------|--------------------------|----------------------|----------------|
 | Perl         | perl (5.001)           | C         | -         | Functional<sup><a name="footnotereturn-73"></a>[note 44](#foodnote-perl)</sup>  |                       |                      |                |
 | Detokeniser  | basicdetokenise        | C         | -         |                |                          |                      |                |

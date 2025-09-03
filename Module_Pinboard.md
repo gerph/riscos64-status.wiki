@@ -1,0 +1,120 @@
+# Module: Pinboard
+
+## Discovered features
+
+
+* Has argument parsing
+* Has file access
+* Has nvram state
+* Has services
+* Has services fast
+* Is desktop application
+* Sets variables
+* Uses graphics output
+* Uses messagetrans
+
+---
+
+## Provides
+
+### Functionality
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | Default desktop application |
+| :black_square_button:      | :black_square_button:       | Desktop filer icon |
+
+### Commands
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `*AddTinyDir` |
+| :black_square_button:      | :black_square_button:       | `*BackDrop` |
+| :black_square_button:      | :black_square_button:       | `*Desktop_Pinboard` |
+| :black_square_button:      | :black_square_button:       | `*Pin` |
+| :black_square_button:      | :black_square_button:       | `*Pinboard` |
+| :black_square_button:      | :black_square_button:       | `*PinboardOptions` |
+| :black_square_button:      | :black_square_button:       | `*RemoveTinyDir` |
+| :black_square_button:      | :black_square_button:       | `*XPin` |
+
+
+### SWIs
+
+
+*None*
+
+
+### Services
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `Service_Memory` |
+| :black_square_button:      | :black_square_button:       | `Service_Reset` |
+| :black_square_button:      | :black_square_button:       | `Service_StartFiler` |
+| :black_square_button:      | :black_square_button:       | `Service_StartWimp` |
+| :black_square_button:      | :black_square_button:       | `Service_StartedWimp` |
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+---
+
+## Issues calls to
+
+### Services
+
+
+*None*
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+### Modules
+
+
+* `ColourTrans`
+* `DragASprite`
+* `FilerAction`
+* `Font`
+* `Hourglass`
+* `ImageFileRender`
+* `MessageTrans`
+* `TaskManager`
+* `Territory`
+* `Wimp`
+
+

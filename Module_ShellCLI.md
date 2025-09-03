@@ -1,0 +1,106 @@
+# Module: ShellCLI
+
+## Discovered features
+
+
+* Has application environment
+* Has services
+* Has services fast
+* Has swis
+* Is desktop application
+* Uses console input
+* Uses console output
+* Uses messagetrans
+
+---
+
+## Provides
+
+### Functionality
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+
+*None found*
+
+### Commands
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `*ShellCLI` |
+
+
+### SWIs
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `Shell_Create` (&805C0) |
+| :black_square_button:      | :black_square_button:       | `Shell_Destroy` (&805C1) |
+
+
+### Services
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `Service_Memory` |
+| :black_square_button:      | :black_square_button:       | `Service_Reset` |
+| :black_square_button:      | :black_square_button:       | `Service_WimpCloseDown` |
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+---
+
+## Issues calls to
+
+### Services
+
+
+*None*
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+### Modules
+
+
+* `MessageTrans`
+* `Shell`
+* `Wimp`
+
+

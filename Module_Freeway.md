@@ -1,0 +1,118 @@
+# Module: Freeway
+
+## Discovered features
+
+
+* Has background processing
+* Has services
+* Has services fast
+* Has swis
+* Is c
+* Sets variables
+* Uses econet
+* Uses internet
+* Uses messagetrans
+
+---
+
+## Provides
+
+### Functionality
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | Internet service |
+
+### Commands
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `*FwShow` |
+
+
+### SWIs
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `Freeway_Register` (&47A80) |
+| :white_check_mark:      | :black_square_button:       | `Freeway_Write` (&47A81) |
+| :white_check_mark:      | :black_square_button:       | `Freeway_Read` (&47A82) |
+| :white_check_mark:      | :black_square_button:       | `Freeway_Enumerate` (&47A83) |
+| :white_check_mark:      | :black_square_button:       | `Freeway_Status` (&47A84) |
+| :white_check_mark:      | :black_square_button:       | `Freeway_Serial` (&47A85) |
+| :white_check_mark:      | :black_square_button:       | `Freeway_Remote` (&47A86) |
+
+
+### Services
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `Service_DCIDriverStatus` |
+| :white_check_mark:      | :black_square_button:       | `Service_DCIProtocolStatus` |
+| :white_check_mark:      | :black_square_button:       | `Service_InternetStatus` |
+
+
+### Vectors
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `?` |
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+---
+
+## Issues calls to
+
+### Services
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `?` |
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `UpCall_Freeway` |
+
+
+### Modules
+
+
+* `Econet`
+* `MessageTrans`
+* `SharedCLibrary`
+* `Socket`
+
+

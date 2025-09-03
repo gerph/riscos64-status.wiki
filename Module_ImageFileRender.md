@@ -1,0 +1,113 @@
+# Module: ImageFileRender
+
+## Discovered features
+
+
+* Can print
+* Has swis
+* Is c
+* Uses graphics output
+
+---
+
+## Provides
+
+### Functionality
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+
+*None found*
+
+### Commands
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `*ImageFileRenderers` |
+| :white_check_mark:      | :black_square_button:       | `*ImageFileViewer` |
+
+
+### SWIs
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `ImageFileRender_Render` (&562C0) |
+| :white_check_mark:      | :black_square_button:       | `ImageFileRender_BBox` (&562C1) |
+| :white_check_mark:      | :black_square_button:       | `ImageFileRender_Transform` (&562C2) |
+| :white_check_mark:      | :black_square_button:       | `ImageFileRender_DeclareFonts` (&562C3) |
+| :white_check_mark:      | :black_square_button:       | `ImageFileRender_Info` (&562C4) |
+| :white_check_mark:      | :black_square_button:       | `ImageFileRender_RendererInfo` (&562C5) |
+| :white_check_mark:      | :black_square_button:       | `ImageFileRender_Register` (&562C6) |
+| :white_check_mark:      | :black_square_button:       | `ImageFileRender_Deregister` (&562C7) |
+| :white_check_mark:      | :black_square_button:       | `ImageFileRender_EnumerateRenderers` (&562C8) |
+
+
+### Services
+
+
+*None*
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+---
+
+## Issues calls to
+
+### Services
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `Service_ImageFileRender_Dying` |
+| :white_check_mark:      | :black_square_button:       | `Service_ImageFileRender_RendererChanged` |
+| :white_check_mark:      | :black_square_button:       | `Service_ImageFileRender_Started` |
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+### Modules
+
+
+* `ColourTrans`
+* `DrawFile`
+* `JPEG`
+* `MessageTrans`
+* `SharedCLibrary`
+* `Wimp`
+
+

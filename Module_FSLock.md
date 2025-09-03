@@ -1,0 +1,103 @@
+# Module: FSLock
+
+## Discovered features
+
+
+* Has argument parsing
+* Has nvram state
+* Has swis
+* Uses console input
+* Uses messagetrans
+
+---
+
+## Provides
+
+### Functionality
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+
+*None found*
+
+### Commands
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `*FSLock_ChangePassword` |
+| :black_square_button:      | :black_square_button:       | `*FSLock_Lock` |
+| :black_square_button:      | :black_square_button:       | `*FSLock_Status` |
+| :black_square_button:      | :black_square_button:       | `*FSLock_Unlock` |
+
+
+### SWIs
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `FSLock_Version` (&44780) |
+
+
+### Services
+
+
+*None*
+
+
+### Vectors
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `ByteV` |
+| :black_square_button:      | :black_square_button:       | `FSCV` |
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+---
+
+## Issues calls to
+
+### Services
+
+
+*None*
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+### Modules
+
+
+* `FSLock`
+* `MessageTrans`
+
+
