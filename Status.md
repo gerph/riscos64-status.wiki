@@ -129,13 +129,13 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [ConvertPNG](Module_ConvertPNG)                | C     | -         |           |
 | [ConvertBMP](Module_ConvertBMP)                | C     | -         | Built     |
 | [ConvertDoom](Module_ConvertDoom)               | C     | -         | Built     |
-| [ConvertGIF](Module_ConvertGIF)                | C     | -         |           |
+| [ConvertGIF](Module_ConvertGIF)                | C     | -         | Built     |
 | [ConvertICO](Module_ConvertICO)                | C     | -         | Built     |
 | [ConvertPCX](Module_ConvertPCX)                | C     | -         | Built     |
 | [ConvertPNM](Module_ConvertPNM)                | C     | -         | Built     |
 | [ConvertSprite](Module_ConvertSprite)             | C     | -         |           |
 | [ConvertSun](Module_ConvertSun)                | C     | -         | Built     |
-| [ConvertXBM](Module_ConvertXBM)                | C     | -         |           |
+| [ConvertXBM](Module_ConvertXBM)                | C     | -         | Built     |
 | [ConvertClear](Module_ConvertClear)              | Asm   |           |           |
 | [ImageFileRender](Module_ImageFileRender)           | C     | -         | Functional |
 | [ImageFileRender_Artworks](Module_ImageFileRender_Artworks)  | C     | -         |           |
