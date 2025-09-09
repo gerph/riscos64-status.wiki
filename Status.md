@@ -508,9 +508,12 @@ The table below shows information about various tools and their support:
 | Mod decoder  | modservices            | C         | -         | Functional<sup><a name="footnotereturn-80"></a>[note 50](#foodnote-modservices)</sup>  |                |                      |                |
 | Stream edit  | sed                    | C         | -         | Built<sup><a name="footnotereturn-81"></a>[note 51](#foodnote-sed)</sup>     |                          |                      |                |
 | Version Trans | vtranslate            | C         | -         | Functional<sup><a name="footnotereturn-82"></a>[note 52](#foodnote-vtranslate)</sup> |                  |                      |                |
+| Binary includes | binaof              | C         | -         | N/A<sup><a name="footnotereturn-83"></a>[note 27](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-84"></a>[note 53](#foodnote-binaof)</sup>  | N/A             | N/A                  | N/A            |
+| Resource mods | modgen                | C         | -         | Functional<sup><a name="footnotereturn-85"></a>[note 54](#foodnote-modgen)</sup>  | N/A                 | N/A                  | N/A            |
+| Resource includes | resgen            | C         | -         | N/A<sup><a name="footnotereturn-86"></a>[note 27](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-87"></a>[note 55](#foodnote-resgen)</sup>  | N/A             | N/A                  | N/A            |
 
 
-<sup><a name="foodnote-norcroft"></a>note 27</sup>: The Norcroft toolchain only builds 32-bit binaries, so it is not useful to port this to RISC OS 64. As other compilers exist for AArch64 code, it is more sensible to use them instead of updating the aging Norcroft toolchain. [⏎](#footnotereturn-40) [⏎](#footnotereturn-45) [⏎](#footnotereturn-47) [⏎](#footnotereturn-50) [⏎](#footnotereturn-55) [⏎](#footnotereturn-59) [⏎](#footnotereturn-62) [⏎](#footnotereturn-66) [⏎](#footnotereturn-67) [⏎](#footnotereturn-68) [⏎](#footnotereturn-69) [⏎](#footnotereturn-71)
+<sup><a name="foodnote-norcroft"></a>note 27</sup>: The Norcroft toolchain only builds 32-bit binaries, so it is not useful to port this to RISC OS 64. As other compilers exist for AArch64 code, it is more sensible to use them instead of updating the aging Norcroft toolchain. [⏎](#footnotereturn-40) [⏎](#footnotereturn-45) [⏎](#footnotereturn-47) [⏎](#footnotereturn-50) [⏎](#footnotereturn-55) [⏎](#footnotereturn-59) [⏎](#footnotereturn-62) [⏎](#footnotereturn-66) [⏎](#footnotereturn-67) [⏎](#footnotereturn-68) [⏎](#footnotereturn-69) [⏎](#footnotereturn-71) [⏎](#footnotereturn-83) [⏎](#footnotereturn-86)
 
 <sup><a name="foodnote-cfront"></a>note 28</sup>: CFront hasn't even been attempted, as it is ancient and doesn't really support modern C++. It also doesn't built itself with C++ compilers. [⏎](#footnotereturn-46)
 
@@ -561,6 +564,12 @@ The table below shows information about various tools and their support:
 <sup><a name="foodnote-sed"></a>note 51</sup>: SEd has been built but not tested in its built form. [⏎](#footnotereturn-81)
 
 <sup><a name="foodnote-vtranslate"></a>note 52</sup>: Version number translator has been built and works. [⏎](#footnotereturn-82)
+
+<sup><a name="foodnote-binaof"></a>note 53</sup>: BinAOF creates AOF files directly, so isn't useful for non-32bit systems. Similar tools like `bin2c` might be a suitable alternative in the future. [⏎](#footnotereturn-84)
+
+<sup><a name="foodnote-modgen"></a>note 54</sup>: ModGen creates a module which just contains resources (like the Messages module). [⏎](#footnotereturn-85)
+
+<sup><a name="foodnote-resgen"></a>note 55</sup>: ResGen builds resource contents that we can register, but as an AOF file. It would be handy to replace this with a tool that created ELF as well. [⏎](#footnotereturn-87)
 
 The Docker build environment provides the build tooling for 32bit and 64bit systems.
 The environment is functional as a tooling environment for building applications, utilities and modules.
