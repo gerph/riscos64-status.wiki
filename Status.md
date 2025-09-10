@@ -62,7 +62,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [Portable](Module_Portable)                  | Asm   | Prototype | Prototype |
 | [FileSwitch](Module_FileSwitch)                | Asm   |           |           |
 | [Squash](Module_Squash)                    | Asm/C |           |           |
-| [ResourceFS](Module_ResourceFS)                | Asm   |           |           |
+| [ResourceFS](Module_ResourceFS)                | Asm   | Stub      | Stub      |
 | ResourceFiler             | Asm   |           |           |
 | Messages                  | Asm   |           |           |
 | [MessageTrans](Module_MessageTrans)              | Asm   | Functional<sup><a name="footnotereturn-9"></a>[note 13](#foodnote-messagetrans)</sup>  | Functional<sup><a name="footnotereturn-10"></a>[note 13](#foodnote-messagetrans)</sup>  |
