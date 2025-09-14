@@ -18,6 +18,7 @@
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | Filesystem |
+| :black_square_button:      | :black_square_button:       | Can list files |
 
 ### Commands
 
@@ -32,8 +33,8 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `ResourceFS_RegisterFiles` (&41B40) |
-| :black_square_button:      | :black_square_button:       | `ResourceFS_DeregisterFiles` (&41B41) |
+| :white_check_mark:      | :black_square_button:       | `ResourceFS_RegisterFiles` (&41B40) |
+| :white_check_mark:      | :black_square_button:       | `ResourceFS_DeregisterFiles` (&41B41) |
 
 
 ### Services
@@ -72,9 +73,9 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Service_ResourceFSDying` |
-| :black_square_button:      | :black_square_button:       | `Service_ResourceFSStarted` |
-| :black_square_button:      | :black_square_button:       | `Service_ResourceFSStarting` |
+| :white_check_mark:      | :black_square_button:       | `Service_ResourceFSDying` |
+| :white_check_mark:      | :black_square_button:       | `Service_ResourceFSStarted` |
+| :white_check_mark:      | :black_square_button:       | `Service_ResourceFSStarting` |
 
 
 ### Vectors

@@ -63,7 +63,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [FileSwitch](Module_FileSwitch)                | Asm   |           |           |
 | [Squash](Module_Squash)                    | Asm/C |           |           |
 | [ResourceFS](Module_ResourceFS)                | Asm   | Stub      | Stub      |
-| ResourceFiler             | Asm   |           |           |
+| [ResourceFiler](Module_ResourceFiler)             | Asm   |           |           |
 | Messages                  | Asm   |           |           |
 | [MessageTrans](Module_MessageTrans)              | Asm   | Functional<sup><a name="footnotereturn-9"></a>[note 13](#foodnote-messagetrans)</sup>  | Functional<sup><a name="footnotereturn-10"></a>[note 13](#foodnote-messagetrans)</sup>  |
 | [FSLock](Module_FSLock)                    | Asm   |           |           |
@@ -116,7 +116,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [SpriteExtend](Module_SpriteExtend)              | Asm/C |           |           |
 | [ColourMap](Module_ColourMap)                 | C     | -         |           |
 | [BlendTable](Module_BlendTable)                | C     | -         | Built     |
-| InverseTable              | Asm   |           |           |
+| [InverseTable](Module_InverseTable)              | Asm   |           |           |
 | [DrawFile](Module_DrawFile)                  | C     | -         | Built<sup><a name="footnotereturn-14"></a>[note 15](#foodnote-drawfile)</sup>  |
 | [FontMap](Module_FontMap)                   | C     | -         |           |
 | [ZLib](Module_ZLib)                      | C     | -         | Built     |
@@ -160,19 +160,19 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [Desktop](Module_Desktop)                   | Asm   |           |           |
 | [IconBorderBeveled](Module_IconBorderBeveled)         | C     | -         | Built     |
 | [IconBorderFob](Module_IconBorderFob)             | C     | -         | Built     |
-| IconBorderCross           | C     | -         | Built     |
+| [IconBorderCrossy](Module_IconBorderCrossy)          | C     | -         | Built     |
 | [IconBorderLoop](Module_IconBorderLoop)            | C     | -         | Built     |
-| IconBorderPopping         | C     | -         | Built     |
+| [IconBorderPlainPopping](Module_IconBorderPlainPopping)    | C     | -         | Built     |
 | [IconBorderPlain](Module_IconBorderPlain)           | C     | -         | Built     |
 | [IconBorderRound](Module_IconBorderRound)           | C     | -         |           |
-| TaskManager               | Asm   |           |           |
+| [TaskManager](Module_TaskManager)               | Asm   |           |           |
 | [ShellCLI](Module_ShellCLI)                  | Asm   |           |           |
 | DisplayManager            | Asm   |           |           |
 | [DragASprite](Module_DragASprite)               | Asm   |           |           |
 | [DragAnObject](Module_DragAnObject)              | Asm   |           |           |
 | [Filer](Module_Filer)                     | Asm/C |           |           |
 | [FilerSWIs](Module_FilerSWIs)                 | Asm   |           |           |
-| Filer_Action              | C     | -         |           |
+| [Filer_Action](Module_Filer_Action)              | C     | -         |           |
 | [Free](Module_Free)                      | Asm   |           |           |
 | [Pinboard](Module_Pinboard)                  | Asm   |           |           |
 | [ClipboardHolder](Module_ClipboardHolder)           | C     | -         |           |
