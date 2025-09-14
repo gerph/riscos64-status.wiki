@@ -1,0 +1,106 @@
+# Module: RedrawManager
+
+## Discovered features
+
+
+* Has kernel collusion
+* Has services
+* Has services fast
+* Has swis
+* Is c
+* Uses dynamic area
+
+---
+
+## Provides
+
+### Functionality
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | Desktop filter redraw |
+
+### Commands
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `*RedrawList` |
+
+
+### SWIs
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `Redraw_AddCallBack` (&82C80) |
+| :white_check_mark:      | :black_square_button:       | `Redraw_RemoveCallBack` (&82C81) |
+
+
+### Services
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `Service_FilterManagerDying` |
+| :white_check_mark:      | :black_square_button:       | `Service_FilterManagerInstalled` |
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+---
+
+## Issues calls to
+
+### Services
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :black_square_button:       | `Service_RedrawManagerDying` |
+| :white_check_mark:      | :black_square_button:       | `Service_RedrawManagerInstalled` |
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+### Modules
+
+
+* `Filter`
+* `MessageTrans`
+* `SharedCLibrary`
+* `Wimp`
+
+

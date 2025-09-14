@@ -64,7 +64,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [Squash](Module_Squash)                    | Asm/C |           |           |
 | [ResourceFS](Module_ResourceFS)                | Asm   | Stub      | Stub      |
 | [ResourceFiler](Module_ResourceFiler)             | Asm   |           |           |
-| Messages                  | Asm   |           |           |
+| [Messages](Module_Messages)                  | Asm   |           |           |
 | [MessageTrans](Module_MessageTrans)              | Asm   | Functional<sup><a name="footnotereturn-9"></a>[note 13](#foodnote-messagetrans)</sup>  | Functional<sup><a name="footnotereturn-10"></a>[note 13](#foodnote-messagetrans)</sup>  |
 | [FSLock](Module_FSLock)                    | Asm   |           |           |
 | [TerritoryManager](Module_TerritoryManager)          | Asm   |           |           |
@@ -156,7 +156,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | RemotePrinterMessages     | Asm   |           |           |
 | [WindowManager](Module_WindowManager)             | Asm/C |           |           |
 | [FilterManager](Module_FilterManager)             | Asm   |           |           |
-| RedrawManager             | Asm   |           |           |
+| [RedrawManager](Module_RedrawManager)             | Asm   |           |           |
 | [Desktop](Module_Desktop)                   | Asm   |           |           |
 | [IconBorderBeveled](Module_IconBorderBeveled)         | C     | -         | Built     |
 | [IconBorderFob](Module_IconBorderFob)             | C     | -         | Built     |
@@ -167,7 +167,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [IconBorderRound](Module_IconBorderRound)           | C     | -         |           |
 | [TaskManager](Module_TaskManager)               | Asm   |           |           |
 | [ShellCLI](Module_ShellCLI)                  | Asm   |           |           |
-| DisplayManager            | Asm   |           |           |
+| [DisplayManager](Module_DisplayManager)            | Asm   |           |           |
 | [DragASprite](Module_DragASprite)               | Asm   |           |           |
 | [DragAnObject](Module_DragAnObject)              | Asm   |           |           |
 | [Filer](Module_Filer)                     | Asm/C |           |           |
@@ -242,7 +242,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
  Name                      | C-state   | 64-state  |
 |---------------------------|-----------|-----------|
-| SystemVarsDefaults        | Functional     | Functional     |
+| [SystemVarsDefaults](Module_SystemVarsDefaults)        | Functional     | Functional     |
 
 
 ### System modules
@@ -362,9 +362,9 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | FileCoreCheck | Absolute  | C         | -         | <sup><a name="footnotereturn-26"></a>[note 19](#foodnote-csystem)</sup>  |
 | FreePool      | Utility   | Asm       |           |           |
 | HWScan        | Absolute  | C         | -         | Built     |
-| LibraryHlp    | Module    | C         | -         | Functional     |
+| [LibraryHelp](Module_LibraryHelp)   | Module    | C         | -         | Functional     |
 | MemFix        | Module    | Asm       |           |           |
-| PatchApp      | Module    | C         | -         |           |
+| [AppPatcher](Module_AppPatcher)    | Module    | C         | -         |           |
 | SetChoices    | Obey      | Script    |           |           |
 | ShrinkRMA     | Utility   | Asm       |           |           |
 | Softload      | Absolute  | C         | -         |           |
