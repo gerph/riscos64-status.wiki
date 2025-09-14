@@ -41,12 +41,12 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [DiagnosticDump](Module_DiagnosticDump)            | C     | -             |               |
 | [CFrontDemangler](Module_CFrontDemangler)           | C     | -             |               |
 | [ReadLine](Module_ReadLine)                  | Asm   | Functional    | Internals<sup><a name="footnotereturn-0"></a>[note 1](#foodnote-1)</sup>  |
-| [CLIV](Module_CLIV)                      | Asm   |               |           |
-| [VideoTTX](Module_VideoTTX)                  | C     | -             |           |
+| [CLIV](Module_CLIV)                      | Asm   |               |               |
+| [VideoTTX](Module_VideoTTX)                  | C     | -             | Built         |
 | [VideoSW](Module_VideoSW)                   | Asm   |               |           |
 | [VideoHWVIDC](Module_VideoHWVIDC)               | Asm   |               |           |
 | VideoHWVF                 | Asm   |               |           |
-| [VideoGuard](Module_VideoGuard)                | Asm   |               |           |
+| [VideoGuard](Module_VideoGuard)                | C     | Built         | Built     |
 | [OSCommands](Module_OSCommands)                | Asm   | Stub          | Stub      |
 | [FSCommands](Module_FSCommands)                | Asm   |               |           |
 | [ModuleCommands](Module_ModuleCommands)            | Asm   | Functional<sup><a name="footnotereturn-1"></a>[note 2](#foodnote-cmungehelp)</sup>  | Functional<sup><a name="footnotereturn-2"></a>[note 2](#foodnote-cmungehelp)</sup>  |
@@ -188,7 +188,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [Internet](Module_Internet)                  | C     | -         |           |
 | [InetServices](Module_InetServices)              | C     | -         |           |
 | [Resolver](Module_Resolver)                  | C     | -         |           |
-| [MimeMap](Module_MimeMap)                   | C     | -         |           |
+| [MimeMap](Module_MimeMap)                   | C     | Built     | Built     |
 | [InternetTime](Module_InternetTime)              | C     | -         |           |
 | [InetConfigure](Module_InetConfigure)             | C     | -         |           |
 | [DHCPClient](Module_DHCPClient)                | C     | -         |           |

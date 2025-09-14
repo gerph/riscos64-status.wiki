@@ -15,6 +15,9 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
+| :white_check_mark:      | :white_check_mark:       | Detects configured display present on startup |
+| :white_check_mark:      | :white_check_mark:       | Selects another display if configured display is not available |
+| :white_check_mark:      | :white_check_mark:       | Input forces a display reselection if not present |
 
 *None found*
 
@@ -35,9 +38,9 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | `Service_DisplayChanged` |
-| :white_check_mark:      | :black_square_button:       | `Service_DisplayStatus` |
-| :white_check_mark:      | :black_square_button:       | `Service_ErrorStarting` |
+| :white_check_mark:      | :white_check_mark:       | `Service_DisplayChanged` |
+| :white_check_mark:      | :white_check_mark:       | `Service_DisplayStatus` |
+| :white_check_mark:      | :white_check_mark:       | `Service_ErrorStarting` |
 
 
 ### Vectors
@@ -45,8 +48,8 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | `ByteV` |
-| :white_check_mark:      | :black_square_button:       | `RdchV` |
+| :white_check_mark:      | :white_check_mark:       | `ByteV` |
+| :white_check_mark:      | :white_check_mark:       | `RdchV` |
 
 
 ### Events

@@ -19,16 +19,27 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-
-*None found*
+| :white_check_mark:      | :black_square_button:       | Creates code variable |
+| :white_check_mark:      | :white_check_mark:       | Reads MimeMap file |
+| :white_check_mark:      | :white_check_mark:       | Reloads MimeMap file automatically if changed |
+| :white_check_mark:      | :white_check_mark:       | Resets `Inet$MimeMappings` to default if empty when `InetDBase` changes |
+| :white_check_mark:      | :white_check_mark:       | Translates from DOS types |
+| :white_check_mark:      | :white_check_mark:       | Translates from RISC OS types |
+| :white_check_mark:      | :white_check_mark:       | Translates from media types |
+| :white_check_mark:      | :white_check_mark:       | Translates from Mac types |
+| :white_check_mark:      | :white_check_mark:       | Translates to DOS types |
+| :white_check_mark:      | :white_check_mark:       | Translates to RISC OS types |
+| :white_check_mark:      | :white_check_mark:       | Translates to media types |
+| :white_check_mark:      | :white_check_mark:       | Translates to Mac types |
+| :white_check_mark:      | :white_check_mark:       | Supports wildcards in MimeMap |
 
 ### Commands
 
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | `*MimeMap` |
-| :white_check_mark:      | :black_square_button:       | `*ReadMimeMap` |
+| :white_check_mark:      | :white_check_mark:       | `*MimeMap` |
+| :white_check_mark:      | :white_check_mark:       | `*ReadMimeMap` |
 
 
 ### SWIs
@@ -36,8 +47,8 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | `MimeMap_Translate` (&50B00) |
-| :white_check_mark:      | :black_square_button:       | `MimeMap_Configure` (&50B01) |
+| :white_check_mark:      | :white_check_mark:       | `MimeMap_Translate` (&50B00) |
+| :white_check_mark:      | :white_check_mark:       | `MimeMap_Configure` (&50B01) |
 
 
 ### Services
@@ -45,7 +56,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | `Service_InternetVars` |
+| :white_check_mark:      | :white_check_mark:       | `Service_InternetVars` |
 
 
 ### Vectors
