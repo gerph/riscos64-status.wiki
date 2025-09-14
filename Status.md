@@ -23,7 +23,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
  Name                      | Lang  | C-state       | 64-state      |
 |---------------------------|-------|---------------|---------------|
-| UtilityModule             | Asm   |               |               |
+| [UtilityModule](Module_UtilityModule)             | Asm   |               |               |
 | [IRQ](Module_IRQ)                       | Asm   |               |               |
 | [TimerManager](Module_TimerManager)              | Asm   |               |               |
 | [Podule](Module_Podule)                    | Asm   |               |               |

@@ -20,8 +20,13 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | Notice on how to return to desktop |
+| :black_square_button:      | :black_square_button:       | Command line prompt shown with `CLI$Prompt` |
+| :black_square_button:      | :black_square_button:       | Errors are reported |
+| :black_square_button:      | :black_square_button:       | Exits are trapped |
+| :black_square_button:      | :black_square_button:       | Errors are trapped |
+| :black_square_button:      | :black_square_button:       | Aborts are trapped |
 
-*None found*
 
 ### Commands
 

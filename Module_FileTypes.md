@@ -14,6 +14,10 @@
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :white_check_mark:      | :white_check_mark:       | Configures variables from file |
+| :white_check_mark:      | :white_check_mark:       | Sets `File$Type_` types for `T` registrations |
+| :white_check_mark:      | :white_check_mark:       | Sets `Alias$@RunType_` types for `R` registrations |
+| :white_check_mark:      | :white_check_mark:       | Sets `Alias$@LoadType_` types for `L` registrations |
+| :white_check_mark:      | :white_check_mark:       | Sets `Alias$@PrintType_` types for `P` registrations |
 
 ### Commands
 
