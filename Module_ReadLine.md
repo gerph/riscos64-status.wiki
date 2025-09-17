@@ -14,7 +14,7 @@
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :white_check_mark:      | :black_square_button:       | Console line input |
-| :black_square_button:      | :black_square_button:       | Os swis |
+| :white_check_mark:      | :black_square_button:       | OS swis |
 
 ### Commands
 
