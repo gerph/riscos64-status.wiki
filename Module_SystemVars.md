@@ -26,7 +26,7 @@ These functions should be split into a separate component.
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | String variables |
+| :white_check_mark:      | :white_check_mark:       | String variables |
 | :black_square_button:      | :black_square_button:       | Macro variables |
 | :black_square_button:      | :black_square_button:       | Code variables |
 | :black_square_button:      | :black_square_button:       | Code variables with workspace (introduced in Select) |
