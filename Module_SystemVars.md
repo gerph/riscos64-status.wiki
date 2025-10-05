@@ -29,7 +29,11 @@ These functions should be split into a separate component.
 | :white_check_mark:      | :black_square_button:       | String variables |
 | :white_check_mark:      | :black_square_button:       | Number variables |
 | :white_check_mark:      | :black_square_button:       | Evaulated variables |
-| :black_square_button:      | :black_square_button:       | Macro variables |
+| :white_check_mark:      | :black_square_button:       | Macro variables |
+| :white_check_mark:      | :black_square_button:       | Creating variables |
+| :white_check_mark:      | :black_square_button:       | Reading variables |
+| :white_check_mark:      | :black_square_button:       | Updating variables |
+| :white_check_mark:      | :black_square_button:       | Deleting variables |
 | :black_square_button:      | :black_square_button:       | Code variables |
 | :black_square_button:      | :black_square_button:       | Code variables with workspace (introduced in Select) |
 
