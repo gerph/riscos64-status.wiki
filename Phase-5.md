@@ -162,7 +162,7 @@ The marked sections indicate completed functionality of components.
 gantt
     title Phase 5: Hardware wiring / Printer / advancing functionality
     dateFormat YYYY
-    axisFormat
+    axisFormat  
     tickInterval 12month
 
     section Components / Status

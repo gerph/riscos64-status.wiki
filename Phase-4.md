@@ -156,7 +156,7 @@ The marked sections indicate completed functionality of components.
 gantt
     title Phase 4: Desktop / Networking / advancing functionality
     dateFormat YYYY
-    axisFormat
+    axisFormat  
     tickInterval 12month
 
     section Components / Status

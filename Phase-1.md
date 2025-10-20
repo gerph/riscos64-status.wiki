@@ -123,7 +123,7 @@ The marked sections indicate completed functionality of components.
 gantt
     title Phase 1: Simple modules and stubs
     dateFormat YYYY
-    axisFormat
+    axisFormat  
     tickInterval 12month
 
     section Components / Status

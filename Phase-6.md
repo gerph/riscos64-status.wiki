@@ -121,7 +121,7 @@ The marked sections indicate completed functionality of components.
 gantt
     title Phase 6: Applications / advancing functionality
     dateFormat YYYY
-    axisFormat
+    axisFormat  
     tickInterval 12month
 
     section Components / Status

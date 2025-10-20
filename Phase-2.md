@@ -154,7 +154,7 @@ The marked sections indicate completed functionality of components.
 gantt
     title Phase 2: Stub implemented / advancing functionality
     dateFormat YYYY
-    axisFormat
+    axisFormat  
     tickInterval 12month
 
     section Components / Status
