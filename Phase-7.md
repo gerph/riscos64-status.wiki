@@ -10,7 +10,7 @@ at lower levels, and to introduce new modules needed by the system.
 
 | Name                      | Stack          | Functionality |
 |---------------------------|----------------|---------------|
-| AppPatcher                | Compatibility  | Functional |
+| [AppPatcher](Module_AppPatcher)                | Compatibility  | Functional |
 
 <!-- Charts go here -->
 
@@ -79,7 +79,7 @@ The marked sections indicate completed functionality of components.
 gantt
     title Phase 7: Compatibility and future proofing
     dateFormat YYYY
-    axisFormat  
+    axisFormat
     tickInterval 12month
 
     section Components / Status
@@ -101,4 +101,3 @@ gantt
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 ```
-

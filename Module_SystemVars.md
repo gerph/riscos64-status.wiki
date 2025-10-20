@@ -8,7 +8,7 @@ In RISC OS Select it also handled:
 * `OS_GSTrans`, `OS_GSRead`, `OS_GSInit`
 * Setting of the default variables.
 
-These functions should be split into a separate component.
+These functions might be split into a separate component.
 
 ## Discovered features
 
@@ -28,13 +28,13 @@ These functions should be split into a separate component.
 |----------|-----------|-----------|
 | :white_check_mark:      | :black_square_button:       | String variables |
 | :white_check_mark:      | :black_square_button:       | Number variables |
-| :white_check_mark:      | :black_square_button:       | Evaulated variables |
+| :white_check_mark:      | :black_square_button:       | Evaluated variables |
 | :white_check_mark:      | :black_square_button:       | Macro variables |
 | :white_check_mark:      | :black_square_button:       | Creating variables |
 | :white_check_mark:      | :black_square_button:       | Reading variables |
 | :white_check_mark:      | :black_square_button:       | Updating variables |
 | :white_check_mark:      | :black_square_button:       | Deleting variables |
-| :black_square_button:      | :black_square_button:       | Code variables |
+| :white_check_mark:      | :white_check_mark:       | Code variables |
 | :black_square_button:      | :black_square_button:       | Code variables with workspace (introduced in Select) |
 
 ### Commands

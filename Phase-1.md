@@ -20,41 +20,41 @@ creating the higher level implementations.
 
 | Name                      | Stack          | Functionality |
 |---------------------------|----------------|---------------|
-| UtilityModule             | Kernel         | Functional |
-| SystemVars                | Kernel         | Internals |
-| FileTypes                 | Kernel         | Functional |
-| OSCommands                | Kernel         | Functional |
-| FSCommands                | Kernel         | Functional |
-| ModuleCommands            | Kernel         | Functional |
-| Conversions               | Kernel         | Stub |
-| EvaluateExpression        | Kernel         | Stub |
-| CLIV                      | Core           | Functional |
-| ARM                       | Core           | Stub |
-| Debugger                  | Core           | Functional |
-| LibraryHelp               | Core           | Functional |
-| PathUtils                 | Core           | Functional |
-| BootCommands              | Core           | Internals |
-| TimerManager              | HW             | Internals |
-| IIC                       | HW             | Stub |
-| NVRAMHW                   | HW             | Prototype |
-| Portable                  | HW             | Prototype |
-| ReadLine                  | I/O            | Functional |
-| BufferManager             | I/O            | Functional |
-| SystemBell                | I/O            | Functional |
-| PrinterBuffer             | I/O            | Functional |
-| VideoTTX                  | Graphics       | Functional |
-| VideoSW                   | Graphics       | Stub |
-| VideoGuard                | Graphics       | Stub |
-| OSPointer                 | Graphics       | Stub |
-| Hourglass                 | Graphics       | Functional |
-| ScreenBlanker             | Graphics       | Stub |
-| SpriteUtils               | Graphics       | Stub |
-| ResourceFS                | FS             | Internals |
-| MessageTrans              | I18N           | Functional |
-| RemotePrinterSupport      | Printing       | Stub |
+| [UtilityModule](Module_UtilityModule)             | Kernel         | Functional |
+| [SystemVars](Module_SystemVars)                | Kernel         | Internals |
+| [FileTypes](Module_FileTypes)                 | Kernel         | Functional |
+| [OSCommands](Module_OSCommands)                | Kernel         | Functional |
+| [FSCommands](Module_FSCommands)                | Kernel         | Functional |
+| [ModuleCommands](Module_ModuleCommands)            | Kernel         | Functional |
+| [Conversions](Module_Conversions)               | Kernel         | Stub |
+| [EvaluateExpression](Module_EvaluateExpression)        | Kernel         | Stub |
+| [CLIV](Module_CLIV)                      | Core           | Functional |
+| [ARM](Module_ARM)                       | Core           | Stub |
+| [Debugger](Module_Debugger)                  | Core           | Functional |
+| [LibraryHelp](Module_LibraryHelp)               | Core           | Functional |
+| [PathUtils](Module_PathUtils)                 | Core           | Functional |
+| [BootCommands](Module_BootCommands)              | Core           | Internals |
+| [TimerManager](Module_TimerManager)              | HW             | Internals |
+| [IIC](Module_IIC)                       | HW             | Stub |
+| [NVRAMHW](Module_NVRAMHW)                   | HW             | Prototype |
+| [Portable](Module_Portable)                  | HW             | Prototype |
+| [ReadLine](Module_ReadLine)                  | I/O            | Functional |
+| [BufferManager](Module_BufferManager)             | I/O            | Functional |
+| [SystemBell](Module_SystemBell)                | I/O            | Functional |
+| [PrinterBuffer](Module_PrinterBuffer)             | I/O            | Functional |
+| [VideoTTX](Module_VideoTTX)                  | Graphics       | Functional |
+| [VideoSW](Module_VideoSW)                   | Graphics       | Stub |
+| [VideoGuard](Module_VideoGuard)                | Graphics       | Stub |
+| [OSPointer](Module_OSPointer)                 | Graphics       | Stub |
+| [Hourglass](Module_Hourglass)                 | Graphics       | Functional |
+| [ScreenBlanker](Module_ScreenBlanker)             | Graphics       | Stub |
+| [SpriteUtils](Module_SpriteUtils)               | Graphics       | Stub |
+| [ResourceFS](Module_ResourceFS)                | FS             | Internals |
+| [MessageTrans](Module_MessageTrans)              | I18N           | Functional |
+| [RemotePrinterSupport](Module_RemotePrinterSupport)      | Printing       | Stub |
 | Wimp:Templates            | Desktop        | Internals |
-| ErrorLog                  | Reporting      | Functional |
-| RTC                       | Time           | Stub |
+| [ErrorLog](Module_ErrorLog)                  | Reporting      | Functional |
+| [RTC](Module_RTC)                       | Time           | Stub |
 
 <!-- Charts go here -->
 
@@ -123,7 +123,7 @@ The marked sections indicate completed functionality of components.
 gantt
     title Phase 1: Simple modules and stubs
     dateFormat YYYY
-    axisFormat  
+    axisFormat
     tickInterval 12month
 
     section Components / Status
@@ -309,9 +309,9 @@ gantt
     section ResourceFS
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
 
     section ScreenBlanker
     ✔      : investigate       , 1901, 1y
@@ -376,4 +376,3 @@ gantt
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
 ```
-

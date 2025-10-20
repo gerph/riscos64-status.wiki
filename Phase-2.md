@@ -31,61 +31,61 @@ whether they need to be perpetuated.
 | Kernel:Vectors            | Kernel         | Internals |
 | Kernel:Modules            | Kernel         | Internals |
 | Kernel:SWIs               | Kernel         | Internals |
-| Conversions               | Kernel         | Functional |
-| EvaluateExpression        | Kernel         | Functional |
-| OSSWIs                    | Kernel         | Stub |
-| SystemVars                | Kernel         | Functional |
-| BASIC                     | Core           | Functional |
-| Obey                      | Core           | Functional |
-| DDEUtils                  | Core           | Functional |
-| OwnerBanner               | Core           | Stub |
-| FileSwitch                | FS             | Stub | (split out components?)
+| [Conversions](Module_Conversions)               | Kernel         | Functional |
+| [EvaluateExpression](Module_EvaluateExpression)        | Kernel         | Functional |
+| [OSSWIs](Module_OSSWIs)                    | Kernel         | Stub |
+| [SystemVars](Module_SystemVars)                | Kernel         | Functional |
+| [BASIC](Module_BASIC)                     | Core           | Functional |
+| [Obey](Module_Obey)                      | Core           | Functional |
+| [DDEUtils](Module_DDEUtils)                  | Core           | Functional |
+| [OwnerBanner](Module_OwnerBanner)               | Core           | Stub |
+| [FileSwitch](Module_FileSwitch)                | FS             | Stub | (split out components?)
 | CDFSResources             | FS             | Stub |
-| CDFS                      | FS             | Internals |
-| MimeMap                   | FS             | Functional |
+| [CDFS](Module_CDFS)                      | FS             | Internals |
+| [MimeMap](Module_MimeMap)                   | FS             | Functional |
 | BlockDevices              | FS             | Functional |
-| SystemDevices             | FS             | Internals |
-| Joystick                  | I/O            | Prototype |
-| Messages                  | I18N           | Stub |
+| [SystemDevices](Module_SystemDevices)             | FS             | Internals |
+| [Joystick](Module_Joystick)                  | I/O            | Prototype |
+| [Messages](Module_Messages)                  | I18N           | Stub |
 | RemotePrinterMessages     | Printing       | Stub |
-| AUNMsgs                   | Network        | Stub |
-| TerritoryManager          | L12N           | Stub |
-| UK                        | L12N           | Prototype |
-| International             | L12N           | Stub |
+| [AUNMsgs](Module_AUNMsgs)                   | Network        | Stub |
+| [TerritoryManager](Module_TerritoryManager)          | L12N           | Stub |
+| [UK](Module_UK)                        | L12N           | Prototype |
+| [International](Module_International)             | L12N           | Stub |
 | ROMFonts                  | Graphics       | Stub |
-| GameModes                 | Graphics       | Functional |
-| ScreenModes               | Graphics       | Investigate |
-| ColourTrans               | Graphics       | Stub |
-| Draw                      | Graphics       | Stub |
-| DrawFile                  | Graphics       | Stub |
-| VideoSW                   | Graphics       | Functional |
+| [GameModes](Module_GameModes)                 | Graphics       | Functional |
+| [ScreenModes](Module_ScreenModes)               | Graphics       | Investigate |
+| [ColourTrans](Module_ColourTrans)               | Graphics       | Stub |
+| [Draw](Module_Draw)                      | Graphics       | Stub |
+| [DrawFile](Module_DrawFile)                  | Graphics       | Stub |
+| [VideoSW](Module_VideoSW)                   | Graphics       | Functional |
 | Kernel:Mode               | Graphics       | Stub |
 | Kernel:Sprites            | Graphics       | Stub |
 | SpriteExtend:Scaling      | Graphics       | Stub |
 | SpriteExtend:Transforms   | Graphics       | Stub |
 | SpriteExtend:JPEG         | Graphics       | Stub |
-| FontManager               | Graphics       | Stub |
-| SoundDMA                  | Audio          | Stub |
-| SoundChannels             | Audio          | Internals |
-| WaveSynth                 | Audio          | Investigate |
-| StringLib                 | Audio          | Investigate |
-| Percussion                | Audio          | Investigate |
-| SoundScheduler            | Audio          | Stub |
-| SharedSound               | Audio          | Stub |
+| [FontManager](Module_FontManager)               | Graphics       | Stub |
+| [SoundDMA](Module_SoundDMA)                  | Audio          | Stub |
+| [SoundChannels](Module_SoundChannels)             | Audio          | Internals |
+| [WaveSynth](Module_WaveSynth)                 | Audio          | Investigate |
+| [StringLib](Module_StringLib)                 | Audio          | Investigate |
+| [Percussion](Module_Percussion)                | Audio          | Investigate |
+| [SoundScheduler](Module_SoundScheduler)            | Audio          | Stub |
+| [SharedSound](Module_SharedSound)               | Audio          | Stub |
 | Wimp:SWIs                 | Desktop        | Stub |
 | Wimp:TextRender           | Desktop        | Stub |
 | Wimp:Introspection        | Desktop        | Stub |
-| TaskManager               | Desktop        | Internals |
-| DisplayManager            | Desktop        | Internals |
-| DragASprite               | Desktop        | Internals |
-| Free                      | Desktop        | Stub |
-| Desktop                   | Desktop        | Internals |
-| Econet                    | Network        | Stub |
-| NetI                      | Network        | Investigate |
-| NetStatus                 | Network        | Functional |
-| Freeway                   | Network        | Functional |
-| FreewayHosts              | Network        | Functional |
-| BootNet                   | Network        | Investigate |
+| [TaskManager](Module_TaskManager)               | Desktop        | Internals |
+| [DisplayManager](Module_DisplayManager)            | Desktop        | Internals |
+| [DragASprite](Module_DragASprite)               | Desktop        | Internals |
+| [Free](Module_Free)                      | Desktop        | Stub |
+| [Desktop](Module_Desktop)                   | Desktop        | Internals |
+| [Econet](Module_Econet)                    | Network        | Stub |
+| [NetI](Module_NetI)                      | Network        | Investigate |
+| [NetStatus](Module_NetStatus)                 | Network        | Functional |
+| [Freeway](Module_Freeway)                   | Network        | Functional |
+| [FreewayHosts](Module_FreewayHosts)              | Network        | Functional |
+| [BootNet](Module_BootNet)                   | Network        | Investigate |
 
 <!-- Charts go here -->
 
@@ -154,7 +154,7 @@ The marked sections indicate completed functionality of components.
 gantt
     title Phase 2: Stub implemented / advancing functionality
     dateFormat YYYY
-    axisFormat  
+    axisFormat
     tickInterval 12month
 
     section Components / Status
@@ -489,4 +489,3 @@ gantt
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
 ```
-

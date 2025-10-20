@@ -43,40 +43,40 @@ in C.
 | Kernel:Vectors            | Kernel         | Functional |
 | Kernel:Heap               | Kernel         | Functional |
 | Kernel:VDU                | Kernel         | Stub |
-| OSSWIs                    | Kernel         | Functional |
-| TimerManager              | HW             | Functional |
-| BootCommands              | Core           | Functional |
-| Squash                    | Core           | Functional |
+| [OSSWIs](Module_OSSWIs)                    | Kernel         | Functional |
+| [TimerManager](Module_TimerManager)              | HW             | Functional |
+| [BootCommands](Module_BootCommands)              | Core           | Functional |
+| [Squash](Module_Squash)                    | Core           | Functional |
 | InternationalKeyboard     | I/O            | Stub |
-| KeyInput                  | I/O            | Functional |
-| International             | L12N           | Internals |
-| FSLock                    | FS             | Functional |
-| FileCore                  | FS             | Investigate |
-| RamFS                     | FS             | Functional |
-| CDFS                      | FS             | Functional |
-| PipeFS                    | FS             | Internals |
-| DeviceFS                  | FS             | Internals |
-| ResourceFS                | FS             | Functional |
-| AIF                       | FS             | Functional |
-| TransientUtility          | FS             | Functional |
-| DOSFS                     | FS             | Functional |
-| NetFS                     | FS             | Internals |
-| CDFSdriver                | FS             | Stub |
-| SystemDevices             | FS             | Functional |
+| [KeyInput](Module_KeyInput)                  | I/O            | Functional |
+| [International](Module_International)             | L12N           | Internals |
+| [FSLock](Module_FSLock)                    | FS             | Functional |
+| [FileCore](Module_FileCore)                  | FS             | Investigate |
+| [RamFS](Module_RamFS)                     | FS             | Functional |
+| [CDFS](Module_CDFS)                      | FS             | Functional |
+| [PipeFS](Module_PipeFS)                    | FS             | Internals |
+| [DeviceFS](Module_DeviceFS)                  | FS             | Internals |
+| [ResourceFS](Module_ResourceFS)                | FS             | Functional |
+| [AIF](Module_AIF)                       | FS             | Functional |
+| [TransientUtility](Module_TransientUtility)          | FS             | Functional |
+| [DOSFS](Module_DOSFS)                     | FS             | Functional |
+| [NetFS](Module_NetFS)                     | FS             | Internals |
+| [CDFSdriver](Module_CDFSdriver)                | FS             | Stub |
+| [SystemDevices](Module_SystemDevices)             | FS             | Functional |
 | SpriteExtend:Scaling      | Graphics       | Functional |
-| ColourTrans               | Graphics       | Internals |
-| FontManager               | Graphics       | Functional |
-| Draw                      | Graphics       | Functional |
-| DrawFile                  | Graphics       | Functional |
-| ScreenBlanker             | Graphics       | Functional |
-| Messages                  | I18N           | Functional |
-| AUNMsgs                   | Network        | Functional |
-| SoundChannels             | Audio          | Functional |
-| SoundDMA                  | Audio          | Internals |
-| SoundScheduler            | Audio          | Functional |
-| Free                      | Desktop        | Internals |
-| Filer                     | Desktop        | Internals |
-| FilerSWIs                 | Desktop        | Functional |
+| [ColourTrans](Module_ColourTrans)               | Graphics       | Internals |
+| [FontManager](Module_FontManager)               | Graphics       | Functional |
+| [Draw](Module_Draw)                      | Graphics       | Functional |
+| [DrawFile](Module_DrawFile)                  | Graphics       | Functional |
+| [ScreenBlanker](Module_ScreenBlanker)             | Graphics       | Functional |
+| [Messages](Module_Messages)                  | I18N           | Functional |
+| [AUNMsgs](Module_AUNMsgs)                   | Network        | Functional |
+| [SoundChannels](Module_SoundChannels)             | Audio          | Functional |
+| [SoundDMA](Module_SoundDMA)                  | Audio          | Internals |
+| [SoundScheduler](Module_SoundScheduler)            | Audio          | Functional |
+| [Free](Module_Free)                      | Desktop        | Internals |
+| [Filer](Module_Filer)                     | Desktop        | Internals |
+| [FilerSWIs](Module_FilerSWIs)                 | Desktop        | Functional |
 | Wimp:IconRender           | Desktop        | Internals |
 | Wimp:SpriteRender         | Desktop        | Internals |
 | Wimp:SpritePools          | Desktop        | Internals |
@@ -86,7 +86,7 @@ in C.
 | Wimp:TextRender           | Desktop        | Functional |
 | Wimp:Tiling               | Desktop        | Internals |
 | Wimp:Memory               | Desktop        | Internals |
-| RTC                       | Time           | Functional |
+| [RTC](Module_RTC)                       | Time           | Functional |
 
 
 <!-- Charts go here -->
@@ -156,7 +156,7 @@ The marked sections indicate completed functionality of components.
 gantt
     title Phase 3: Stack wiring / advancing functionality
     dateFormat YYYY
-    axisFormat  
+    axisFormat
     tickInterval 12month
 
     section Components / Status
@@ -404,9 +404,9 @@ gantt
     section ResourceFS
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section ScreenBlanker
@@ -544,4 +544,3 @@ gantt
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
 ```
-

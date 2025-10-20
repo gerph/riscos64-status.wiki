@@ -12,45 +12,45 @@ as most of the Toolbox comprises C components.
 
 | Name                      | Stack          | Functionality |
 |---------------------------|----------------|---------------|
-| ZLib                      | Core           | Functional |
-| Zipper                    | Core           | Functional |
-| PNG                       | Graphics       | Functional |
-| ImageFileConvert          | Graphics       | Functional |
-| CompressJPEG              | Graphics       | Functional |
-| ConvertPNG                | Graphics       | Functional |
-| ConvertBMP                | Graphics       | Functional |
-| ConvertGIF                | Graphics       | Functional |
-| ConvertICO                | Graphics       | Functional |
-| ConvertPNM                | Graphics       | Functional |
-| ConvertSprite             | Graphics       | Functional |
-| ConvertSun                | Graphics       | Functional |
-| ConvertXBM                | Graphics       | Functional |
-| ConvertPCX                | Graphics       | Functional |
-| ConvertClear              | Graphics       | Functional |
-| ImageFileRender           | Graphics       | Functional |
+| [ZLib](Module_ZLib)                      | Core           | Functional |
+| [Zipper](Module_Zipper)                    | Core           | Functional |
+| [PNG](Module_PNG)                       | Graphics       | Functional |
+| [ImageFileConvert](Module_ImageFileConvert)          | Graphics       | Functional |
+| [CompressJPEG](Module_CompressJPEG)              | Graphics       | Functional |
+| [ConvertPNG](Module_ConvertPNG)                | Graphics       | Functional |
+| [ConvertBMP](Module_ConvertBMP)                | Graphics       | Functional |
+| [ConvertGIF](Module_ConvertGIF)                | Graphics       | Functional |
+| [ConvertICO](Module_ConvertICO)                | Graphics       | Functional |
+| [ConvertPNM](Module_ConvertPNM)                | Graphics       | Functional |
+| [ConvertSprite](Module_ConvertSprite)             | Graphics       | Functional |
+| [ConvertSun](Module_ConvertSun)                | Graphics       | Functional |
+| [ConvertXBM](Module_ConvertXBM)                | Graphics       | Functional |
+| [ConvertPCX](Module_ConvertPCX)                | Graphics       | Functional |
+| [ConvertClear](Module_ConvertClear)              | Graphics       | Functional |
+| [ImageFileRender](Module_ImageFileRender)           | Graphics       | Functional |
 | SpriteExtend:JPEG         | Graphics       | Functional |
-| DragASprite               | Desktop        | Functional |
-| DragAnObject              | Desktop        | Functional |
-| ScrSaver                  | Desktop        | Functional |
-| RedrawManager             | Desktop        | Functional |
-| IconBorderPlain           | Desktop        | Functional |
-| IconBorderRound           | Desktop        | Functional |
-| Toolbox                   | Toolbox        | Functional |
-| Window                    | Toolbox        | Functional |
-| Menu                      | Toolbox        | Functional |
-| Iconbar                   | Toolbox        | Functional |
-| ColourDbox                | Toolbox        | Functional |
-| ColourMenu                | Toolbox        | Functional |
-| DCS                       | Toolbox        | Functional |
-| FileInfo                  | Toolbox        | Functional |
-| FontDbox                  | Toolbox        | Functional |
-| FontMenu                  | Toolbox        | Functional |
-| PrintDbox                 | Toolbox        | Functional |
-| ProgInfo                  | Toolbox        | Functional |
-| SaveAs                    | Toolbox        | Functional |
-| Scale                     | Toolbox        | Functional |
+| [DragASprite](Module_DragASprite)               | Desktop        | Functional |
+| [DragAnObject](Module_DragAnObject)              | Desktop        | Functional |
+| [ScrSaver](Module_ScrSaver)                  | Desktop        | Functional |
+| [RedrawManager](Module_RedrawManager)             | Desktop        | Functional |
+| [IconBorderPlain](Module_IconBorderPlain)           | Desktop        | Functional |
+| [IconBorderRound](Module_IconBorderRound)           | Desktop        | Functional |
+| [Toolbox](Module_Toolbox)                   | Toolbox        | Functional |
+| [Window](Module_Window)                    | Toolbox        | Functional |
+| [Menu](Module_Menu)                      | Toolbox        | Functional |
+| [Iconbar](Module_Iconbar)                   | Toolbox        | Functional |
+| [ColourDbox](Module_ColourDbox)                | Toolbox        | Functional |
+| [ColourMenu](Module_ColourMenu)                | Toolbox        | Functional |
+| [DCS](Module_DCS)                       | Toolbox        | Functional |
+| [FileInfo](Module_FileInfo)                  | Toolbox        | Functional |
+| [FontDbox](Module_FontDbox)                  | Toolbox        | Functional |
+| [FontMenu](Module_FontMenu)                  | Toolbox        | Functional |
+| [PrintDbox](Module_PrintDbox)                 | Toolbox        | Functional |
+| [ProgInfo](Module_ProgInfo)                  | Toolbox        | Functional |
+| [SaveAs](Module_SaveAs)                    | Toolbox        | Functional |
+| [Scale](Module_Scale)                     | Toolbox        | Functional |
 | GDivider                  | Toolbox        | Functional |
-| ToolAction                | Toolbox        | Functional |
+| [ToolAction](Module_ToolAction)                | Toolbox        | Functional |
 | TextGadgets               | Toolbox        | Functional |
 | ImageFileGadget           | Toolbox        | Functional |
 
@@ -121,7 +121,7 @@ The marked sections indicate completed functionality of components.
 gantt
     title Phase 6: Applications / advancing functionality
     dateFormat YYYY
-    axisFormat  
+    axisFormat
     tickInterval 12month
 
     section Components / Status
@@ -463,4 +463,3 @@ gantt
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 ```
-

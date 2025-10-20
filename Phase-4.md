@@ -38,20 +38,20 @@ implementation (if any should even be produced).
 | Kernel:ProgEnv            | Kernel         | Functional |
 | Kernel:Time               | Kernel         | Functional |
 | Kernel:Input              | Kernel         | Functional |
-| OwnerBanner               | Core           | Functional |
-| ShareFS                   | FS             | Functional |
+| [OwnerBanner](Module_OwnerBanner)               | Core           | Functional |
+| [ShareFS](Module_ShareFS)                   | FS             | Functional |
 | LanManFS                  | FS             | Functional |
-| NetFS                     | FS             | Functional |
-| PipeFS                    | FS             | Functional |
+| [NetFS](Module_NetFS)                     | FS             | Functional |
+| [PipeFS](Module_PipeFS)                    | FS             | Functional |
 | Kernel:Mode               | Graphics       | Functional |
-| ColourTrans               | Graphics       | Functional |
-| SpriteUtils               | Graphics       | Functional |
+| [ColourTrans](Module_ColourTrans)               | Graphics       | Functional |
+| [SpriteUtils](Module_SpriteUtils)               | Graphics       | Functional |
 | ROMFonts                  | Graphics       | Functional |
 | InternationalKeyboard     | I/O            | Functional |
-| International             | L12N           | Functional |
-| TerritoryManager          | L12N           | Functional |
-| UK                        | L12N           | Functional |
-| SharedSound               | Audio          | Functional |
+| [International](Module_International)             | L12N           | Functional |
+| [TerritoryManager](Module_TerritoryManager)          | L12N           | Functional |
+| [UK](Module_UK)                        | L12N           | Functional |
+| [SharedSound](Module_SharedSound)               | Audio          | Functional |
 | Wimp:Templates            | Desktop        | Functional |
 | Wimp:WindowManagement     | Desktop        | Functional |
 | Wimp:WindowRender         | Desktop        | Functional |
@@ -73,21 +73,21 @@ implementation (if any should even be produced).
 | Wimp:SpriteRender         | Desktop        | Functional |
 | Wimp:TaskManagement       | Desktop        | Functional |
 | Wimp:SpritePools          | Desktop        | Functional |
-| FilterManager             | Desktop        | Functional |
-| Desktop                   | Desktop        | Functional |
+| [FilterManager](Module_FilterManager)             | Desktop        | Functional |
+| [Desktop](Module_Desktop)                   | Desktop        | Functional |
 | OmniDisc                  | Desktop        | Functional |
-| TaskManager               | Desktop        | Functional |
-| ShellCLI                  | Desktop        | Functional |
-| DragAnObject              | Desktop        | Stub |
-| Pinboard                  | Desktop        | Investigate |
-| Econet                    | Network        | Prototype |
-| MbufManager               | Network        | Investigate |
-| Internet                  | Network        | Functional |
-| InetServices              | Network        | Functional |
-| Resolver                  | Network        | Functional |
+| [TaskManager](Module_TaskManager)               | Desktop        | Functional |
+| [ShellCLI](Module_ShellCLI)                  | Desktop        | Functional |
+| [DragAnObject](Module_DragAnObject)              | Desktop        | Stub |
+| [Pinboard](Module_Pinboard)                  | Desktop        | Investigate |
+| [Econet](Module_Econet)                    | Network        | Prototype |
+| [MbufManager](Module_MbufManager)               | Network        | Investigate |
+| [Internet](Module_Internet)                  | Network        | Functional |
+| [InetServices](Module_InetServices)              | Network        | Functional |
+| [Resolver](Module_Resolver)                  | Network        | Functional |
 | RemotePrinterMessages     | Network        | Functional |
-| RemotePrinterSupport      | Network        | Functional |
-| SysLog                    | Reporting      | Complete |
+| [RemotePrinterSupport](Module_RemotePrinterSupport)      | Network        | Functional |
+| [SysLog](Module_SysLog)                    | Reporting      | Complete |
 
 <!-- Charts go here -->
 
@@ -156,7 +156,7 @@ The marked sections indicate completed functionality of components.
 gantt
     title Phase 4: Desktop / Networking / advancing functionality
     dateFormat YYYY
-    axisFormat  
+    axisFormat
     tickInterval 12month
 
     section Components / Status
@@ -634,4 +634,3 @@ gantt
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 ```
-

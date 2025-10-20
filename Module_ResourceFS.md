@@ -22,7 +22,9 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/resourcefs.html)
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | Filesystem |
-| :black_square_button:      | :black_square_button:       | Can list files |
+| :white_check_mark:      | :black_square_button:       | Can list files |
+| :white_check_mark:      | :black_square_button:       | Can export files |
+
 
 ### Commands
 

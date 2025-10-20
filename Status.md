@@ -21,7 +21,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 ### ROM modules
 
- Name                      | Lang  | C-state       | 64-state      |
+| Name                      | Lang  | C-state       | 64-state      |
 |---------------------------|-------|---------------|---------------|
 | [UtilityModule](Module_UtilityModule)             | Asm   |               |               |
 | [IRQ](Module_IRQ)                       | Asm   |               |               |
@@ -32,7 +32,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [Conversions](Module_Conversions)               | Asm   | Complete      | Complete      |
 | [OSSWIs](Module_OSSWIs)                    | Asm   |               |               |
 | [EvaluateExpression](Module_EvaluateExpression)        | Asm   |               |               |
-| [SystemVars](Module_SystemVars)                | Asm   | Stub          | Stub          |
+| [SystemVars](Module_SystemVars)                | Asm   | Internals     | Stub          |
 | [FileTypes](Module_FileTypes)                 | Asm   | Complete      | Complete      |
 | [FPEmulator](Module_FPEmulator)                | Asm   |               |               |
 | [SharedCLibrary](Module_SharedCLibrary)            | C     | -             |               |
@@ -62,7 +62,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [Portable](Module_Portable)                  | Asm   | Prototype | Prototype |
 | [FileSwitch](Module_FileSwitch)                | Asm   |           |           |
 | [Squash](Module_Squash)                    | Asm/C |           |           |
-| [ResourceFS](Module_ResourceFS)                | Asm   | Stub      | Stub      |
+| [ResourceFS](Module_ResourceFS)                | Asm   | Internals | Internals |
 | [ResourceFiler](Module_ResourceFiler)             | Asm   |           |           |
 | [Messages](Module_Messages)                  | Asm   |           |           |
 | [MessageTrans](Module_MessageTrans)              | Asm   | Functional<sup><a name="footnotereturn-9"></a>[note 13](#foodnote-messagetrans)</sup>  | Functional<sup><a name="footnotereturn-10"></a>[note 13](#foodnote-messagetrans)</sup>  |
@@ -240,14 +240,14 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 ### New ROM modules
 
- Name                      | C-state   | 64-state  |
+| Name                      | C-state   | 64-state  |
 |---------------------------|-----------|-----------|
 | [SystemVarsDefaults](Module_SystemVarsDefaults)        | Functional     | Functional     |
 
 
 ### System modules
 
- Name                      | Lang  | C-state   | 64-state  |
+| Name                      | Lang  | C-state   | 64-state  |
 |---------------------------|-------|-----------|-----------|
 | [RateTracker](Module_RateTracker)               | C     | -         | Built     |
 
@@ -256,7 +256,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 ### Additional modules
 
- Name                      | Lang  | C-state   | 64-state  |
+| Name                      | Lang  | C-state   | 64-state  |
 |---------------------------|-------|-----------|-----------|
 | [IconBorderBeveled](Module_IconBorderBeveled)         | C     | -         | Built     |
 | [IconBorderCrossy](Module_IconBorderCrossy)          | C     | -         | Built     |
@@ -300,7 +300,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 ### ROM resources
 
- Name          | Filetype  | Lang      | C-state   | 64-state  |
+| Name          | Filetype  | Lang      | C-state   | 64-state  |
 |---------------|-----------|-----------|-----------|-----------|
 | BootMenu      | Absolute  | C         | -         | Functional<sup><a name="footnotereturn-19"></a>[note 16](#foodnote-network)</sup> <sup><a name="footnotereturn-20"></a>[note 17](#foodnote-link)</sup>  |
 | Repeat        | Absolute  | C         | -         |           |
@@ -313,7 +313,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 ### Library files
 
- Name          | Filetype  | Lang      | C-state   | 64-state  |
+| Name          | Filetype  | Lang      | C-state   | 64-state  |
 |---------------|-----------|-----------|-----------|-----------|
 | ForHooks      | Absolute  | C         | -         | Built     |
 | ImgConvert    | Absolute  | C         | -         | Built     |
@@ -347,7 +347,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 ### Boot utilities
 
- Name          | Filetype  | Lang      | C-state   | 64-state  |
+| Name          | Filetype  | Lang      | C-state   | 64-state  |
 |---------------|-----------|-----------|-----------|-----------|
 | AddToRMA      | Utility   | Asm       |           |           |
 | BandLimit     | Absolute  | C         | -         | Built     |
@@ -357,7 +357,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | CheckMouse    | Absolute  | C         | -         | Built     |
 | DeskCheck     | BASIC     | Script    |           |           |
 | DeskRun       | Obey      | Script    |           |           |
-| Desktop       | Desktop   | Script    |           |           |
+| [Desktop](Module_Desktop)       | Desktop   | Script    |           |           |
 | [ErrorLog](Module_ErrorLog)      | Module    | C         | -         | Built     |
 | FileCoreCheck | Absolute  | C         | -         | <sup><a name="footnotereturn-26"></a>[note 19](#foodnote-csystem)</sup>  |
 | FreePool      | Utility   | Asm       |           |           |
@@ -376,7 +376,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 Libraries have a slightly different lifecycle, as they don't produce a tool or module themselves which is usable, but are used by others. As such, the `Built` state indicates that the library has been exported and is available for use - but that it hasn't been validated that it works properly.
 
- Name          | Lang      | C-state   | 64-state  |
+| Name          | Lang      | C-state   | 64-state  |
 |---------------|-----------|-----------|-----------|
 | C library     | C/Asm     | -         | Functional<sup><a name="footnotereturn-27"></a>[note 20](#foodnote-clib)</sup>  |
 | OSLib         | DSL/Asm   |           | Complete<sup><a name="footnotereturn-28"></a>[note 21](#foodnote-oslib)</sup>  |
@@ -466,7 +466,7 @@ The table below shows information about various tools and their support:
 
 ### Primary toolchain
 
- Tool          | Name                   | Lang      | C-state   | 64-state       | Linux                    | Mac                  | Windows        |
+| Tool          | Name                   | Lang      | C-state   | 64-state       | Linux                    | Mac                  | Windows        |
 |---------------|------------------------|-----------|-----------|----------------|--------------------------|----------------------|----------------|
 | C Compiler    | cc (Norcroft)          | C         | -         | N/A<sup><a name="footnotereturn-40"></a>[note 27](#foodnote-norcroft)</sup>  | N/A                      | N/A                  | N/A            |
 | C Compiler    | gcc (GCC)              | C         |           | N/A<sup><a name="footnotereturn-41"></a>[note 33](#foodnote-gcc)</sup>       | Functional<sup><a name="footnotereturn-42"></a>[note 40](#foodnote-riscos64-cc)</sup>  | Via Docker           | Via WSL?       |
@@ -494,7 +494,7 @@ The table below shows information about various tools and their support:
 
 ### Additional tools
 
- Tool         | Name                   | Lang      | C-state   | 64-state       | Linux                    | Mac                  | Windows        |
+| Tool         | Name                   | Lang      | C-state   | 64-state       | Linux                    | Mac                  | Windows        |
 |--------------|------------------------|-----------|-----------|----------------|--------------------------|----------------------|----------------|
 | Perl         | perl (5.001)           | C         | -         | Functional<sup><a name="footnotereturn-73"></a>[note 44](#foodnote-perl)</sup>  |                       |                      |                |
 | Detokeniser  | basicdetokenise        | C         | -         |                |                          |                      |                |

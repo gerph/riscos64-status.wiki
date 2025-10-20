@@ -34,66 +34,66 @@ RISC OS 64 design and implementations.
 |---------------------------|----------------|---------------|
 | Kernel:IRQs               | Kernel         | Functional |
 | Kernel:Timers             | Kernel         | Functional |
-| IRQ                       | HW             | Functional |
-| Podule                    | HW             | Investigate |
-| DMAManager                | HW             | Functional |
-| IIC                       | HW             | Functional |
-| RTCHW                     | HW             | Functional |
-| NVRAMHW                   | HW             | Functional |
-| Portable                  | HW             | Functional |
-| SerialDeviceDriver        | HW             | Functional |
-| ParallelDeviceDriver      | HW             | Functional |
-| Mouse                     | HW             | Investigate |
-| SerialMouse               | HW             | Investigate |
-| PS2Driver                 | HW             | Investigate |
-| SoundDMA                  | HW             | Functional |
-| CDFSSoftATAPI             | HW             | Investigate |
+| [IRQ](Module_IRQ)                       | HW             | Functional |
+| [Podule](Module_Podule)                    | HW             | Investigate |
+| [DMAManager](Module_DMAManager)                | HW             | Functional |
+| [IIC](Module_IIC)                       | HW             | Functional |
+| [RTCHW](Module_RTCHW)                     | HW             | Functional |
+| [NVRAMHW](Module_NVRAMHW)                   | HW             | Functional |
+| [Portable](Module_Portable)                  | HW             | Functional |
+| [SerialDeviceDriver](Module_SerialDeviceDriver)        | HW             | Functional |
+| [ParallelDeviceDriver](Module_ParallelDeviceDriver)      | HW             | Functional |
+| [Mouse](Module_Mouse)                     | HW             | Investigate |
+| [SerialMouse](Module_SerialMouse)               | HW             | Investigate |
+| [PS2Driver](Module_PS2Driver)                 | HW             | Investigate |
+| [SoundDMA](Module_SoundDMA)                  | HW             | Functional |
+| [CDFSSoftATAPI](Module_CDFSSoftATAPI)             | HW             | Investigate |
 | CDFSSoftChinonEESOX       | HW             | Investigate |
 | CDFSSoftHitachiEESOX      | HW             | Investigate |
 | CDFSSoftPhilipsEESOX      | HW             | Investigate |
 | CDFSSoftSonyEESOX         | HW             | Investigate |
 | CDFSSoftToshibaEESOX      | HW             | Investigate |
 | CDFSSoftSCSI              | HW             | Investigate |
-| ARM                       | Core           | Functional |
-| Joystick                  | I/O            | Functional |
-| SerialDeviceSupport       | FS             | Functional |
-| ColourMap                 | Graphics       | Functional |
-| FontMap                   | Graphics       | Functional |
-| BlendTable                | Graphics       | Functional |
-| InverseTable              | Graphics       | Functional |
-| VideoGuard                | Graphics       | Functional |
-| OSPointer                 | Graphics       | Functional |
+| [ARM](Module_ARM)                       | Core           | Functional |
+| [Joystick](Module_Joystick)                  | I/O            | Functional |
+| [SerialDeviceSupport](Module_SerialDeviceSupport)       | FS             | Functional |
+| [ColourMap](Module_ColourMap)                 | Graphics       | Functional |
+| [FontMap](Module_FontMap)                   | Graphics       | Functional |
+| [BlendTable](Module_BlendTable)                | Graphics       | Functional |
+| [InverseTable](Module_InverseTable)              | Graphics       | Functional |
+| [VideoGuard](Module_VideoGuard)                | Graphics       | Functional |
+| [OSPointer](Module_OSPointer)                 | Graphics       | Functional |
 | SpriteExtend:Transforms   | Graphics       | Functional |
-| Free                      | Desktop        | Functional |
-| DisplayManager            | Desktop        | Functional |
-| ColourPicker              | Desktop        | Functional |
-| Filer                     | Desktop        | Functional |
-| FilerSWIs                 | Desktop        | Functional |
-| Filer_Action              | Desktop        | Functional |
-| WindowScroll              | Desktop        | Functional |
-| ClipboardHolder           | Desktop        | Functional |
+| [Free](Module_Free)                      | Desktop        | Functional |
+| [DisplayManager](Module_DisplayManager)            | Desktop        | Functional |
+| [ColourPicker](Module_ColourPicker)              | Desktop        | Functional |
+| [Filer](Module_Filer)                     | Desktop        | Functional |
+| [FilerSWIs](Module_FilerSWIs)                 | Desktop        | Functional |
+| [Filer_Action](Module_Filer_Action)              | Desktop        | Functional |
+| [WindowScroll](Module_WindowScroll)              | Desktop        | Functional |
+| [ClipboardHolder](Module_ClipboardHolder)           | Desktop        | Functional |
 | Wimp:IconBorders          | Desktop        | Functional |
-| PDriver                   | Printing       | Functional |
-| PDriverDP                 | Printing       | Investigate |
+| [PDriver](Module_PDriver)                   | Printing       | Functional |
+| [PDriverDP](Module_PDriverDP)                 | Printing       | Investigate |
 | PDumper24                 | Printing       | Investigate |
 | PDumperCX                 | Printing       | Investigate |
 | PDumperDM                 | Printing       | Investigate |
 | PDumperE2                 | Printing       | Investigate |
 | PDumperIW                 | Printing       | Investigate |
 | PDumperLJ                 | Printing       | Investigate |
-| PDriverPS                 | Printing       | Investigate |
-| PDumperSupport            | Printing       | Investigate |
-| MakePSFont                | Printing       | Functional |
-| NetPrint                  | Printing       | Functional |
-| InetConfigure             | Network        | Functional |
-| DHCPClient                | Network        | Functional |
-| ZeroConf                  | Network        | Functional |
-| RouterDiscovery           | Network        | Functional |
-| LegacyBBC                 | Compatibility  | Functional |
-| LegacyScreen              | Compatibility  | Functional |
-| BBCEconet                 | Compatibility  | Functional |
-| RTCAdjust                 | Time           | Investigate |
-| InternetTime              | Time           | Functional |
+| [PDriverPS](Module_PDriverPS)                 | Printing       | Investigate |
+| [PDumperSupport](Module_PDumperSupport)            | Printing       | Investigate |
+| [MakePSFont](Module_MakePSFont)                | Printing       | Functional |
+| [NetPrint](Module_NetPrint)                  | Printing       | Functional |
+| [InetConfigure](Module_InetConfigure)             | Network        | Functional |
+| [DHCPClient](Module_DHCPClient)                | Network        | Functional |
+| [ZeroConf](Module_ZeroConf)                  | Network        | Functional |
+| [RouterDiscovery](Module_RouterDiscovery)           | Network        | Functional |
+| [LegacyBBC](Module_LegacyBBC)                 | Compatibility  | Functional |
+| [LegacyScreen](Module_LegacyScreen)              | Compatibility  | Functional |
+| [BBCEconet](Module_BBCEconet)                 | Compatibility  | Functional |
+| [RTCAdjust](Module_RTCAdjust)                 | Time           | Investigate |
+| [InternetTime](Module_InternetTime)              | Time           | Functional |
 
 <!-- Charts go here -->
 
@@ -162,7 +162,7 @@ The marked sections indicate completed functionality of components.
 gantt
     title Phase 5: Hardware wiring / Printer / advancing functionality
     dateFormat YYYY
-    axisFormat  
+    axisFormat
     tickInterval 12month
 
     section Components / Status
@@ -567,4 +567,3 @@ gantt
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 ```
-
