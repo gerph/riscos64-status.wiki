@@ -52,7 +52,7 @@ creating the higher level implementations.
 | [ResourceFS](Module_ResourceFS)                | FS             | Internals |
 | [MessageTrans](Module_MessageTrans)              | I18N           | Functional |
 | [RemotePrinterSupport](Module_RemotePrinterSupport)      | Printing       | Stub |
-| Wimp:Templates            | Desktop        | Internals |
+| [Wimp:Templates](Module_WindowManager_Templates)            | Desktop        | Internals |
 | [ErrorLog](Module_ErrorLog)                  | Reporting      | Functional |
 | [RTC](Module_RTC)                       | Time           | Stub |
 

@@ -52,7 +52,7 @@ implementation (if any should even be produced).
 | [TerritoryManager](Module_TerritoryManager)          | L12N           | Functional |
 | [UK](Module_UK)                        | L12N           | Functional |
 | [SharedSound](Module_SharedSound)               | Audio          | Functional |
-| Wimp:Templates            | Desktop        | Functional |
+| [Wimp:Templates](Module_WindowManager_Templates)            | Desktop        | Functional |
 | Wimp:WindowManagement     | Desktop        | Functional |
 | Wimp:WindowRender         | Desktop        | Functional |
 | Wimp:WindowStacking       | Desktop        | Functional |
