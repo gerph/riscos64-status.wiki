@@ -42,7 +42,7 @@ in C.
 | Kernel:Modules            | Kernel         | Functional |
 | [Kernel:Vectors](Module_Kernel_Vectors)            | Kernel         | Functional |
 | Kernel:Heap               | Kernel         | Functional |
-| Kernel:VDU                | Kernel         | Stub |
+| [Kernel:VDU](Module_Kernel_VDU)                | Kernel         | Stub |
 | [OSSWIs](Module_OSSWIs)                    | Kernel         | Functional |
 | [TimerManager](Module_TimerManager)              | HW             | Functional |
 | [BootCommands](Module_BootCommands)              | Core           | Functional |
@@ -77,7 +77,7 @@ in C.
 | [Free](Module_Free)                      | Desktop        | Internals |
 | [Filer](Module_Filer)                     | Desktop        | Internals |
 | [FilerSWIs](Module_FilerSWIs)                 | Desktop        | Functional |
-| Wimp:IconRender           | Desktop        | Internals |
+| [Wimp:IconRender](Module_WindowManager_IconRender)           | Desktop        | Internals |
 | Wimp:SpriteRender         | Desktop        | Internals |
 | Wimp:SpritePools          | Desktop        | Internals |
 | Wimp:Fonts                | Desktop        | Internals |

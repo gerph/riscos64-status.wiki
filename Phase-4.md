@@ -31,7 +31,7 @@ implementation (if any should even be produced).
 | Kernel:SystemInit         | Kernel         | Functional |
 | Kernel:MemManagement      | Kernel         | Functional |
 | Kernel:DAs                | Kernel         | Functional |
-| Kernel:VDU                | Kernel         | Functional |
+| [Kernel:VDU](Module_Kernel_VDU)                | Kernel         | Functional |
 | Kernel:Graphics           | Kernel         | Functional |
 | Kernel:Sprites            | Kernel         | Functional |
 | Kernel:Exceptions         | Kernel         | Functional |
@@ -58,13 +58,13 @@ implementation (if any should even be produced).
 | Wimp:WindowStacking       | Desktop        | Functional |
 | Wimp:Polling              | Desktop        | Functional |
 | Wimp:Interaction          | Desktop        | Functional |
-| Wimp:IconRender           | Desktop        | Functional |
+| [Wimp:IconRender](Module_WindowManager_IconRender)           | Desktop        | Functional |
 | Wimp:Memory               | Desktop        | Functional |
 | Wimp:ErrorBox             | Desktop        | Functional |
 | Wimp:Pointer              | Desktop        | Functional |
 | Wimp:Tiling               | Desktop        | Functional |
 | Wimp:CommandWindow        | Desktop        | Functional |
-| Wimp:Introspection        | Desktop        | Functional |
+| [Wimp:Introspection](Module_WindowManager_Introspection)        | Desktop        | Functional |
 | Wimp:Startup              | Desktop        | Functional |
 | Wimp:SWIs                 | Desktop        | Functional |
 | Wimp:Fonts                | Desktop        | Functional |

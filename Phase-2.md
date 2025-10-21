@@ -74,7 +74,7 @@ whether they need to be perpetuated.
 | [SharedSound](Module_SharedSound)               | Audio          | Stub |
 | Wimp:SWIs                 | Desktop        | Stub |
 | [Wimp:TextRender](Module_WindowManager_TextRender)           | Desktop        | Stub |
-| Wimp:Introspection        | Desktop        | Stub |
+| [Wimp:Introspection](Module_WindowManager_Introspection)        | Desktop        | Stub |
 | [TaskManager](Module_TaskManager)               | Desktop        | Internals |
 | [DisplayManager](Module_DisplayManager)            | Desktop        | Internals |
 | [DragASprite](Module_DragASprite)               | Desktop        | Internals |
