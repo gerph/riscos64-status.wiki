@@ -27,8 +27,8 @@ whether they need to be perpetuated.
 
 | Name                      | Stack          | Functionality |
 |---------------------------|----------------|---------------|
-| Kernel:Introspection      | Kernel         | Stub |
-| Kernel:Vectors            | Kernel         | Internals |
+| [Kernel:Introspection](Module_Kernel_Introspection)      | Kernel         | Stub |
+| [Kernel:Vectors](Module_Kernel_Vectors)            | Kernel         | Internals |
 | Kernel:Modules            | Kernel         | Internals |
 | Kernel:SWIs               | Kernel         | Internals |
 | [Conversions](Module_Conversions)               | Kernel         | Functional |
@@ -73,7 +73,7 @@ whether they need to be perpetuated.
 | [SoundScheduler](Module_SoundScheduler)            | Audio          | Stub |
 | [SharedSound](Module_SharedSound)               | Audio          | Stub |
 | Wimp:SWIs                 | Desktop        | Stub |
-| Wimp:TextRender           | Desktop        | Stub |
+| [Wimp:TextRender](Module_WindowManager_TextRender)           | Desktop        | Stub |
 | Wimp:Introspection        | Desktop        | Stub |
 | [TaskManager](Module_TaskManager)               | Desktop        | Internals |
 | [DisplayManager](Module_DisplayManager)            | Desktop        | Internals |

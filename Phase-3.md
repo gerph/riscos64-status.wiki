@@ -40,7 +40,7 @@ in C.
 | Kernel:OSWord             | Kernel         | Functional |
 | Kernel:DAs                | Kernel         | Internals |
 | Kernel:Modules            | Kernel         | Functional |
-| Kernel:Vectors            | Kernel         | Functional |
+| [Kernel:Vectors](Module_Kernel_Vectors)            | Kernel         | Functional |
 | Kernel:Heap               | Kernel         | Functional |
 | Kernel:VDU                | Kernel         | Stub |
 | [OSSWIs](Module_OSSWIs)                    | Kernel         | Functional |
@@ -83,7 +83,7 @@ in C.
 | Wimp:Fonts                | Desktop        | Internals |
 | Wimp:WindowRender         | Desktop        | Internals |
 | Wimp:TaskManagement       | Desktop        | Internals |
-| Wimp:TextRender           | Desktop        | Functional |
+| [Wimp:TextRender](Module_WindowManager_TextRender)           | Desktop        | Functional |
 | Wimp:Tiling               | Desktop        | Internals |
 | Wimp:Memory               | Desktop        | Internals |
 | [RTC](Module_RTC)                       | Time           | Functional |
