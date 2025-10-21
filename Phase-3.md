@@ -36,8 +36,8 @@ in C.
 
 | Name                      | Stack          | Functionality |
 |---------------------------|----------------|---------------|
-| Kernel:OSByte             | Kernel         | Functional |
-| Kernel:OSWord             | Kernel         | Functional |
+| [Kernel:OSByte](Module_Kernel_OSByte)             | Kernel         | Functional |
+| [Kernel:OSWord](Module_Kernel_OSWord)             | Kernel         | Functional |
 | Kernel:DAs                | Kernel         | Internals |
 | Kernel:Modules            | Kernel         | Functional |
 | [Kernel:Vectors](Module_Kernel_Vectors)            | Kernel         | Functional |
