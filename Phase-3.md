@@ -39,7 +39,7 @@ in C.
 | [Kernel:OSByte](Module_Kernel_OSByte)             | Kernel         | Functional |
 | [Kernel:OSWord](Module_Kernel_OSWord)             | Kernel         | Functional |
 | Kernel:DAs                | Kernel         | Internals |
-| Kernel:Modules            | Kernel         | Functional |
+| [Kernel:Modules](Module_Kernel_Modules)            | Kernel         | Functional |
 | [Kernel:Vectors](Module_Kernel_Vectors)            | Kernel         | Functional |
 | Kernel:Heap               | Kernel         | Functional |
 | [Kernel:VDU](Module_Kernel_VDU)                | Kernel         | Stub |

@@ -29,7 +29,7 @@ whether they need to be perpetuated.
 |---------------------------|----------------|---------------|
 | [Kernel:Introspection](Module_Kernel_Introspection)      | Kernel         | Stub |
 | [Kernel:Vectors](Module_Kernel_Vectors)            | Kernel         | Internals |
-| Kernel:Modules            | Kernel         | Internals |
+| [Kernel:Modules](Module_Kernel_Modules)            | Kernel         | Internals |
 | Kernel:SWIs               | Kernel         | Internals |
 | [Conversions](Module_Conversions)               | Kernel         | Functional |
 | [EvaluateExpression](Module_EvaluateExpression)        | Kernel         | Functional |
