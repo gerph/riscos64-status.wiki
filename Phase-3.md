@@ -77,10 +77,11 @@ in C.
 | [Free](Module_Free)                      | Desktop        | Internals |
 | [Filer](Module_Filer)                     | Desktop        | Internals |
 | [FilerSWIs](Module_FilerSWIs)                 | Desktop        | Functional |
+| Wimp:CommandWindow        | Desktop        | Internals |
 | [Wimp:IconRender](Module_WindowManager_IconRender)           | Desktop        | Internals |
 | Wimp:SpriteRender         | Desktop        | Internals |
 | Wimp:SpritePools          | Desktop        | Internals |
-| Wimp:Fonts                | Desktop        | Internals |
+| [Wimp:Fonts](Module_WindowManager_Fonts)                | Desktop        | Internals |
 | Wimp:WindowRender         | Desktop        | Internals |
 | Wimp:TaskManagement       | Desktop        | Internals |
 | [Wimp:TextRender](Module_WindowManager_TextRender)           | Desktop        | Functional |
@@ -488,6 +489,13 @@ gantt
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
+
+    section Wimp:CommandWindow
+    ...    : investigate_none  , 1901, 1y
+    ...    : stub_none         , 1902, 1y
+    ...    : prototype_none    , 1903, 1y
+    ...    : built_none        , 1904, 1y
+    ...    : internals_none    , 1905, 1y
 
     section Wimp:Fonts
     ...    : investigate_none  , 1901, 1y

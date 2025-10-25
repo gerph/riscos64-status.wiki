@@ -349,6 +349,7 @@ gantt
     Functional   : functional, 1904, 1y
 
     section Wimp:CommandWindow
+    Internals    : internals, 1903, 1y
     Functional   : functional, 1904, 1y
 
     section Wimp:ErrorBox

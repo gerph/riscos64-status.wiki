@@ -67,7 +67,7 @@ implementation (if any should even be produced).
 | [Wimp:Introspection](Module_WindowManager_Introspection)        | Desktop        | Functional |
 | Wimp:Startup              | Desktop        | Functional |
 | [Wimp:SWIs](Module_WindowManager_SWIs)                 | Desktop        | Functional |
-| Wimp:Fonts                | Desktop        | Functional |
+| [Wimp:Fonts](Module_WindowManager_Fonts)                | Desktop        | Functional |
 | Wimp:Menus                | Desktop        | Functional |
 | Wimp:Messages             | Desktop        | Functional |
 | Wimp:SpriteRender         | Desktop        | Functional |
@@ -476,11 +476,11 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Wimp:CommandWindow
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
+    ...    : investigate_expected, 1901, 1y
+    ...    : stub_expected     , 1902, 1y
+    ...    : prototype_expected, 1903, 1y
+    ...    : built_expected    , 1904, 1y
+    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:ErrorBox

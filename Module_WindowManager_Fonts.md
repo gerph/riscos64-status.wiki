@@ -1,0 +1,113 @@
+# Module: WindowManager (Fonts)
+
+## Summary
+
+The Fonts in the Window Manager are handled in a special way because of the use
+of system fonts or antialiased fonts, and the use of the C1 control code range
+for window furniture. The implementation here will lead into the work towards
+the TextRender subcomponent.
+
+## Documentation
+
+URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
+
+---
+
+## Provides
+
+### Functionality
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | System font character definition |
+| :black_square_button:      | :black_square_button:       | NVRAM configuration of font |
+| :black_square_button:      | :black_square_button:       | Wimp$Font system variable |
+| :black_square_button:      | :black_square_button:       | Wimp$FontSize system variable |
+| :black_square_button:      | :black_square_button:       | Wimp$FontWidth system variable |
+| :black_square_button:      | :black_square_button:       | System font use |
+| :black_square_button:      | :black_square_button:       | Antialiased font use |
+| :black_square_button:      | :black_square_button:       | Symbol substitution |
+
+
+### Commands
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `*Configure WimpFont` |
+
+
+### SWIs
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `Wimp_ReadSysInfo` (&400F2) |
+| :black_square_button:      | :black_square_button:       | `Wimp_SetFontColours` (&400F3) |
+| :black_square_button:      | :black_square_button:       | `Wimp_SetColourMapping` (&400F8) |
+
+
+### Services
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `Service_ModeChange` |
+| :black_square_button:      | :black_square_button:       | `Service_SwitchingOutputToSprite` |
+
+
+### Vectors
+
+
+*None*
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+---
+
+## Issues calls to
+
+### Services
+
+
+*None*
+
+
+### Vectors
+
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `?` |
+
+
+### Events
+
+
+*None*
+
+
+### UpCalls
+
+
+*None*
+
+
+### Modules
+
+
+* `ColourTrans`
+* `Font`
+
+

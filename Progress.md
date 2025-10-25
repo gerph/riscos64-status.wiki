@@ -1142,6 +1142,13 @@ gantt
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
+    section Wimp:CommandWindow
+    ...    : investigate_none  , 1901, 1y
+    ...    : stub_none         , 1902, 1y
+    ...    : prototype_none    , 1903, 1y
+    ...    : built_none        , 1904, 1y
+    ...    : internals_none    , 1905, 1y
+
     section Wimp:Fonts
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
@@ -1589,11 +1596,11 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Wimp:CommandWindow
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
+    ...    : investigate_expected, 1901, 1y
+    ...    : stub_expected     , 1902, 1y
+    ...    : prototype_expected, 1903, 1y
+    ...    : built_expected    , 1904, 1y
+    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:ErrorBox

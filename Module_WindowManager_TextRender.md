@@ -27,7 +27,6 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 | :black_square_button:      | :black_square_button:       | Wimp$Font* honoured |
 | :black_square_button:      | :black_square_button:       | System font rendering |
 | :black_square_button:      | :black_square_button:       | Default font from NVRAM |
-| :black_square_button:      | :black_square_button:       | Symbol substitution |
 | :black_square_button:      | :black_square_button:       | Truncate with ellipsis |
 | :black_square_button:      | :black_square_button:       | Read split point |
 
