@@ -347,6 +347,9 @@ gantt
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
     ✔      : functional        , 1906, 1y
+    ✔      : complete          , 1907, 1y
+    ✔      : tested            , 1908, 1y
+    ✔      : automated         , 1909, 1y
 
     section TimerManager
     ...    : investigate_none  , 1901, 1y
