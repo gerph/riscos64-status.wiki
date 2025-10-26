@@ -343,9 +343,10 @@ gantt
     section SystemVars
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
+    ✔      : functional        , 1906, 1y
 
     section TimerManager
     ...    : investigate_none  , 1901, 1y

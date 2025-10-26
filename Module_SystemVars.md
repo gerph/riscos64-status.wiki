@@ -26,16 +26,16 @@ These functions might be split into a separate component.
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | String variables |
-| :white_check_mark:      | :black_square_button:       | Number variables |
-| :white_check_mark:      | :black_square_button:       | Evaluated variables |
-| :white_check_mark:      | :black_square_button:       | Macro variables |
-| :white_check_mark:      | :black_square_button:       | Creating variables |
-| :white_check_mark:      | :black_square_button:       | Reading variables |
-| :white_check_mark:      | :black_square_button:       | Updating variables |
-| :white_check_mark:      | :black_square_button:       | Deleting variables |
+| :white_check_mark:      | :white_check_mark:       | String variables |
+| :white_check_mark:      | :white_check_mark:       | Number variables |
+| :white_check_mark:      | :white_check_mark:       | Evaluated variables |
+| :white_check_mark:      | :white_check_mark:       | Macro variables |
+| :white_check_mark:      | :white_check_mark:       | Creating variables |
+| :white_check_mark:      | :white_check_mark:       | Reading variables |
+| :white_check_mark:      | :white_check_mark:       | Updating variables |
+| :white_check_mark:      | :white_check_mark:       | Deleting variables |
 | :white_check_mark:      | :white_check_mark:       | Code variables |
-| :black_square_button:      | :black_square_button:       | Code variables with workspace (introduced in Select) |
+| :white_check_mark:      | :white_check_mark:       | Code variables with workspace (introduced in Select) |
 
 ### Commands
 
@@ -51,8 +51,8 @@ These functions might be split into a separate component.
 | :black_square_button:      | :black_square_button:       | `OS_GSInit` (not sure this should be here) |
 | :black_square_button:      | :black_square_button:       | `OS_GSRead` (not sure this should be here) |
 | :black_square_button:      | :black_square_button:       | `OS_GSTrans` (not sure this should be here) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadVarVal` |
-| :black_square_button:      | :black_square_button:       | `OS_SetVarVal` |
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadVarVal` |
+| :white_check_mark:      | :white_check_mark:       | `OS_SetVarVal` |
 
 
 ### Services

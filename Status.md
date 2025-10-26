@@ -32,7 +32,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [Conversions](Module_Conversions)               | Asm   | Complete      | Complete      |
 | [OSSWIs](Module_OSSWIs)                    | Asm   |               |               |
 | [EvaluateExpression](Module_EvaluateExpression)        | Asm   |               |               |
-| [SystemVars](Module_SystemVars)                | Asm   | Internals     | Stub          |
+| [SystemVars](Module_SystemVars)                | Asm   | Functional    | Functional    |
 | [FileTypes](Module_FileTypes)                 | Asm   | Complete      | Complete      |
 | [FPEmulator](Module_FPEmulator)                | Asm   |               |               |
 | [SharedCLibrary](Module_SharedCLibrary)            | C     | -             |               |
