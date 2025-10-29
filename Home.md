@@ -2,7 +2,7 @@
 
 * [Terminology and definitions](Terminology)
 * [Planned work](Planning)
-    * [Phase 1: Simple modules and stubs](Phase-1) [![Progress of phase 1](https://gist.githubusercontent.com/gerph/c26e8457269506554ec1f7533d2f9aed/raw/ffa42a7f746d38a46a71daf5bb16ce001b790427/Progress-1.svg)](https://github.com/gerph/riscos64-status/wiki/Phase-1)
+    * [Phase 1: Simple modules and stubs](Phase-1) [![Progress of phase 1](https://gist.githubusercontent.com/gerph/c26e8457269506554ec1f7533d2f9aed/raw/Progress-1.svg)](https://github.com/gerph/riscos64-status/wiki/Phase-1)
     * [Phase 2: Stub implemented / advancing functionality](Phase-2) [![Progress of phase 2](https://gist.githubusercontent.com/gerph/c26e8457269506554ec1f7533d2f9aed/raw/Progress-2.svg)](https://github.com/gerph/riscos64-status/wiki/Phase-2)
     * [Phase 3: Stack wiring / advancing functionality](Phase-3) [![Progress of phase 3](https://gist.githubusercontent.com/gerph/c26e8457269506554ec1f7533d2f9aed/raw/Progress-3.svg)](https://github.com/gerph/riscos64-status/wiki/Phase-3)
     * [Phase 4: Desktop / Networking / advancing functionality](Phase-4) [![Progress of phase 4](https://gist.githubusercontent.com/gerph/c26e8457269506554ec1f7533d2f9aed/raw/Progress-4.svg)](https://github.com/gerph/riscos64-status/wiki/Phase-4)
