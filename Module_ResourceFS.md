@@ -100,7 +100,7 @@ gantt
     ✔      : internals         , 1905, 1y
 
     section Phase #3
-    ...    : functional_none   , 1906, 1y
+    ...    : functional_expected   , 1906, 1y
 
 ```
 

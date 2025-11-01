@@ -96,9 +96,9 @@ gantt
     ✔      : prototype         , 1903, 1y
 
     section Phase #5
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
-    ...    : functional_none   , 1906, 1y
+    ...    : built_expected        , 1904, 1y
+    ...    : internals_expected    , 1905, 1y
+    ...    : functional_expected   , 1906, 1y
 
 ```
 

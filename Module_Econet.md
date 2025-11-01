@@ -88,11 +88,11 @@ gantt
     section Current status
 
     section Phase #2
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
+    ...    : investigate_expected  , 1901, 1y
+    ...    : stub_expected         , 1902, 1y
 
     section Phase #4
-    ...    : prototype_none    , 1903, 1y
+    ...    : prototype_expected    , 1903, 1y
 
 ```
 
