@@ -112,7 +112,6 @@ gantt
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
 
     section BufferManager
     ✔      : investigate       , 1901, 1y
@@ -133,11 +132,6 @@ gantt
     section Conversions
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
-    ✔      : complete          , 1907, 1y
 
     section Debugger
     ✔      : investigate       , 1901, 1y
@@ -174,7 +168,6 @@ gantt
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
     ✔      : functional        , 1906, 1y
-    ✔      : complete          , 1907, 1y
 
     section Hourglass
     ...    : investigate_none  , 1901, 1y
@@ -253,9 +246,6 @@ gantt
     section RTC
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
 
     section ReadLine
     ✔      : investigate       , 1901, 1y
@@ -268,8 +258,6 @@ gantt
     section RemotePrinterSupport
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
 
     section ResourceFS
     ✔      : investigate       , 1901, 1y
@@ -300,10 +288,6 @@ gantt
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
-    ✔      : complete          , 1907, 1y
-    ✔      : tested            , 1908, 1y
-    ✔      : automated         , 1909, 1y
 
     section TimerManager
     ...    : investigate_none  , 1901, 1y
@@ -323,8 +307,6 @@ gantt
     section VideoGuard
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
 
     section VideoSW
     ...    : investigate_none  , 1901, 1y
@@ -472,13 +454,10 @@ gantt
     ...    : stub_none         , 1902, 1y
 
     section Conversions
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
     ✔      : functional        , 1906, 1y
-    ✔      : complete          , 1907, 1y
 
     section DDEUtils
     ...    : investigate_none  , 1901, 1y
@@ -516,16 +495,12 @@ gantt
     section DrawFile
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
 
     section Econet
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
 
     section EvaluateExpression
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -647,10 +622,6 @@ gantt
     section OwnerBanner
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
 
     section Percussion
     ...    : investigate_none  , 1901, 1y
@@ -708,15 +679,7 @@ gantt
     ...    : internals_none    , 1905, 1y
 
     section SystemVars
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
     ✔      : functional        , 1906, 1y
-    ✔      : complete          , 1907, 1y
-    ✔      : tested            , 1908, 1y
-    ✔      : automated         , 1909, 1y
 
     section TaskManager
     ...    : investigate_none  , 1901, 1y
@@ -735,8 +698,6 @@ gantt
     ...    : prototype_none    , 1903, 1y
 
     section VideoSW
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -854,27 +815,15 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section AUNMsgs
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section BootCommands
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
     ✔      : functional        , 1906, 1y
 
     section CDFS
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section CDFSdriver
@@ -882,8 +831,6 @@ gantt
     ...    : stub_none         , 1902, 1y
 
     section ColourTrans
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -904,16 +851,12 @@ gantt
     ...    : internals_none    , 1905, 1y
 
     section Draw
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section DrawFile
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -946,23 +889,17 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section FontManager
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Free
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
 
     section International
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -987,11 +924,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Kernel:Modules
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Kernel:OSByte
@@ -1015,11 +947,6 @@ gantt
     ...    : stub_none         , 1902, 1y
 
     section Kernel:Vectors
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section KeyInput
@@ -1031,8 +958,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Messages
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -1046,8 +971,6 @@ gantt
     ...    : internals_none    , 1905, 1y
 
     section OSSWIs
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -1061,8 +984,6 @@ gantt
     ...    : internals_none    , 1905, 1y
 
     section RTC
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
@@ -1077,47 +998,29 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section ResourceFS
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section ScreenBlanker
-    ✔      : investigate       , 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section SoundChannels
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section SoundDMA
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
 
     section SoundScheduler
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section SpriteExtend:Scaling
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -1132,19 +1035,9 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section SystemDevices
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section TimerManager
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section TransientUtility
@@ -1205,8 +1098,6 @@ gantt
     ...    : internals_none    , 1905, 1y
 
     section Wimp:TextRender
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -1315,19 +1206,9 @@ gantt
 
 
     section ColourTrans
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Desktop
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section DragAnObject
@@ -1335,8 +1216,6 @@ gantt
     ...    : stub_none         , 1902, 1y
 
     section Econet
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
 
     section FilterManager
@@ -1356,16 +1235,9 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section International
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section InternationalKeyboard
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -1380,11 +1252,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Kernel:DAs
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Kernel:Exceptions
@@ -1420,8 +1287,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Kernel:Mode
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -1436,8 +1301,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Kernel:Sprites
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -1460,8 +1323,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Kernel:VDU
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -1479,11 +1340,6 @@ gantt
     ...    : investigate_none  , 1901, 1y
 
     section NetFS
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section OmniDisc
@@ -1495,8 +1351,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section OwnerBanner
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
@@ -1506,32 +1360,21 @@ gantt
     ...    : investigate_none  , 1901, 1y
 
     section PipeFS
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section ROMFonts
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section RemotePrinterMessages
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section RemotePrinterSupport
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -1554,8 +1397,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section SharedSound
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -1570,8 +1411,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section SpriteUtils
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -1587,35 +1426,20 @@ gantt
     ...    : complete_none     , 1907, 1y
 
     section TaskManager
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section TerritoryManager
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section UK
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:CommandWindow
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:ErrorBox
@@ -1627,19 +1451,9 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Fonts
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:IconRender
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Interaction
@@ -1651,19 +1465,12 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Introspection
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Memory
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Menus
@@ -1699,27 +1506,15 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Wimp:SWIs
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:SpritePools
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:SpriteRender
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Startup
@@ -1731,27 +1526,12 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Wimp:TaskManagement
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Templates
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Tiling
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:WindowManagement
@@ -1763,11 +1543,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Wimp:WindowRender
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:WindowStacking
@@ -1867,8 +1642,6 @@ gantt
 
 
     section ARM
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -1952,28 +1725,12 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section DisplayManager
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Filer
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section FilerSWIs
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
-    ...    : functional_expected, 1906, 1y
 
     section Filer_Action
     ...    : investigate_none  , 1901, 1y
@@ -1992,16 +1749,9 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Free
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section IIC
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -2040,9 +1790,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Joystick
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
@@ -2091,9 +1838,6 @@ gantt
     ...    : investigate_none  , 1901, 1y
 
     section NVRAMHW
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
@@ -2107,8 +1851,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section OSPointer
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -2164,9 +1906,6 @@ gantt
     ...    : investigate_none  , 1901, 1y
 
     section Portable
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
@@ -2210,24 +1949,15 @@ gantt
     ...    : investigate_none  , 1901, 1y
 
     section SoundDMA
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section SpriteExtend:Transforms
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section VideoGuard
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -2458,16 +2188,9 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section DragASprite
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section DragAnObject
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -2618,8 +2341,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section SpriteExtend:JPEG
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y

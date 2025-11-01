@@ -220,13 +220,10 @@ gantt
     ...    : stub_none         , 1902, 1y
 
     section Conversions
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
     ✔      : functional        , 1906, 1y
-    ✔      : complete          , 1907, 1y
 
     section DDEUtils
     ...    : investigate_none  , 1901, 1y
@@ -264,16 +261,12 @@ gantt
     section DrawFile
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
 
     section Econet
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
 
     section EvaluateExpression
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -395,10 +388,6 @@ gantt
     section OwnerBanner
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
 
     section Percussion
     ...    : investigate_none  , 1901, 1y
@@ -456,15 +445,7 @@ gantt
     ...    : internals_none    , 1905, 1y
 
     section SystemVars
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
     ✔      : functional        , 1906, 1y
-    ✔      : complete          , 1907, 1y
-    ✔      : tested            , 1908, 1y
-    ✔      : automated         , 1909, 1y
 
     section TaskManager
     ...    : investigate_none  , 1901, 1y
@@ -483,8 +464,6 @@ gantt
     ...    : prototype_none    , 1903, 1y
 
     section VideoSW
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y

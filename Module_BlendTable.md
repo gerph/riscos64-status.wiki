@@ -92,12 +92,12 @@ gantt
     ✔      : built             , 1904, 1y
 
     section Phase #5
-    ✔      : investigate_expected       , 1901, 1y
-    ✔      : stub_expected              , 1902, 1y
-    ✔      : prototype_expected         , 1903, 1y
-    ✔      : built_expected             , 1904, 1y
-    ...    : internals_expected    , 1905, 1y
-    ...    : functional_expected   , 1906, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ...    : internals_none    , 1905, 1y
+    ...    : functional_none   , 1906, 1y
 
 ```
 

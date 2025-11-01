@@ -88,7 +88,7 @@ gantt
     section Current status
 
     section Phase #3
-    ...    : investigate_expected  , 1901, 1y
+    ...    : investigate_none  , 1901, 1y
 
 ```
 

@@ -190,8 +190,6 @@ gantt
 
 
     section ARM
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -275,28 +273,12 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section DisplayManager
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Filer
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section FilerSWIs
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
-    ...    : functional_expected, 1906, 1y
 
     section Filer_Action
     ...    : investigate_none  , 1901, 1y
@@ -315,16 +297,9 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Free
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section IIC
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -363,9 +338,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Joystick
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
@@ -414,9 +386,6 @@ gantt
     ...    : investigate_none  , 1901, 1y
 
     section NVRAMHW
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
@@ -430,8 +399,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section OSPointer
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -487,9 +454,6 @@ gantt
     ...    : investigate_none  , 1901, 1y
 
     section Portable
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
@@ -533,24 +497,15 @@ gantt
     ...    : investigate_none  , 1901, 1y
 
     section SoundDMA
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section SpriteExtend:Transforms
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section VideoGuard
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ...    : internals_none    , 1905, 1y

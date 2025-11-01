@@ -160,7 +160,6 @@ gantt
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
 
     section BufferManager
     ✔      : investigate       , 1901, 1y
@@ -181,11 +180,6 @@ gantt
     section Conversions
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
-    ✔      : complete          , 1907, 1y
 
     section Debugger
     ✔      : investigate       , 1901, 1y
@@ -222,7 +216,6 @@ gantt
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
     ✔      : functional        , 1906, 1y
-    ✔      : complete          , 1907, 1y
 
     section Hourglass
     ...    : investigate_none  , 1901, 1y
@@ -301,9 +294,6 @@ gantt
     section RTC
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
-    ✔      : internals         , 1905, 1y
 
     section ReadLine
     ✔      : investigate       , 1901, 1y
@@ -316,8 +306,6 @@ gantt
     section RemotePrinterSupport
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
 
     section ResourceFS
     ✔      : investigate       , 1901, 1y
@@ -348,10 +336,6 @@ gantt
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
-    ✔      : functional        , 1906, 1y
-    ✔      : complete          , 1907, 1y
-    ✔      : tested            , 1908, 1y
-    ✔      : automated         , 1909, 1y
 
     section TimerManager
     ...    : investigate_none  , 1901, 1y
@@ -371,8 +355,6 @@ gantt
     section VideoGuard
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ✔      : prototype         , 1903, 1y
-    ✔      : built             , 1904, 1y
 
     section VideoSW
     ...    : investigate_none  , 1901, 1y

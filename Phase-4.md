@@ -184,19 +184,9 @@ gantt
 
 
     section ColourTrans
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Desktop
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section DragAnObject
@@ -204,8 +194,6 @@ gantt
     ...    : stub_none         , 1902, 1y
 
     section Econet
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
 
     section FilterManager
@@ -225,16 +213,9 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section International
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section InternationalKeyboard
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -249,11 +230,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Kernel:DAs
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Kernel:Exceptions
@@ -289,8 +265,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Kernel:Mode
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -305,8 +279,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Kernel:Sprites
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -329,8 +301,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Kernel:VDU
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -348,11 +318,6 @@ gantt
     ...    : investigate_none  , 1901, 1y
 
     section NetFS
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section OmniDisc
@@ -364,8 +329,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section OwnerBanner
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
@@ -375,32 +338,21 @@ gantt
     ...    : investigate_none  , 1901, 1y
 
     section PipeFS
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section ROMFonts
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section RemotePrinterMessages
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section RemotePrinterSupport
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -423,8 +375,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section SharedSound
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -439,8 +389,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section SpriteUtils
-    ✔      : investigate       , 1901, 1y
-    ✔      : stub              , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
@@ -456,35 +404,20 @@ gantt
     ...    : complete_none     , 1907, 1y
 
     section TaskManager
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section TerritoryManager
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section UK
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:CommandWindow
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:ErrorBox
@@ -496,19 +429,9 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Fonts
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:IconRender
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Interaction
@@ -520,19 +443,12 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Introspection
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Memory
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Menus
@@ -568,27 +484,15 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Wimp:SWIs
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:SpritePools
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:SpriteRender
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Startup
@@ -600,27 +504,12 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Wimp:TaskManagement
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Templates
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Tiling
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:WindowManagement
@@ -632,11 +521,6 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Wimp:WindowRender
-    ...    : investigate_expected, 1901, 1y
-    ...    : stub_expected     , 1902, 1y
-    ...    : prototype_expected, 1903, 1y
-    ...    : built_expected    , 1904, 1y
-    ...    : internals_expected, 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section Wimp:WindowStacking
