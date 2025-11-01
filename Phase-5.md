@@ -169,6 +169,7 @@ The marked sections indicate completed functionality of components.
             leftPadding: 150
             topAxis: true  #false
             numberSectionStyles: 2
+
 ---
 gantt
     title Phase 5: Hardware wiring / Printer / advancing functionality
@@ -186,6 +187,7 @@ gantt
     Complete            : complete,         1907, 1y
     Tested              : tested,           1908, 1y
     Automated           : automated,        1909, 1y
+
 
     section ARM
     ✔      : investigate       , 1901, 1y

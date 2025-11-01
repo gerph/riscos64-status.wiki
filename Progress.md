@@ -82,6 +82,7 @@ This document is automatically generated.
             leftPadding: 150
             topAxis: true  #false
             numberSectionStyles: 2
+
 ---
 gantt
     title Phase 1: Simple modules and stubs
@@ -99,6 +100,7 @@ gantt
     Complete            : complete,         1907, 1y
     Tested              : tested,           1908, 1y
     Automated           : automated,        1909, 1y
+
 
     section ARM
     ✔      : investigate       , 1901, 1y
@@ -411,6 +413,7 @@ gantt
             leftPadding: 150
             topAxis: true  #false
             numberSectionStyles: 2
+
 ---
 gantt
     title Phase 2: Stub implemented / advancing functionality
@@ -428,6 +431,7 @@ gantt
     Complete            : complete,         1907, 1y
     Tested              : tested,           1908, 1y
     Automated           : automated,        1909, 1y
+
 
     section AUNMsgs
     ...    : investigate_none  , 1901, 1y
@@ -821,6 +825,7 @@ gantt
             leftPadding: 150
             topAxis: true  #false
             numberSectionStyles: 2
+
 ---
 gantt
     title Phase 3: Stack wiring / advancing functionality
@@ -838,6 +843,7 @@ gantt
     Complete            : complete,         1907, 1y
     Tested              : tested,           1908, 1y
     Automated           : automated,        1909, 1y
+
 
     section AIF
     ...    : investigate_none  , 1901, 1y
@@ -1288,6 +1294,7 @@ gantt
             leftPadding: 150
             topAxis: true  #false
             numberSectionStyles: 2
+
 ---
 gantt
     title Phase 4: Desktop / Networking / advancing functionality
@@ -1305,6 +1312,7 @@ gantt
     Complete            : complete,         1907, 1y
     Tested              : tested,           1908, 1y
     Automated           : automated,        1909, 1y
+
 
     section ColourTrans
     ...    : investigate_expected, 1901, 1y
@@ -1838,6 +1846,7 @@ gantt
             leftPadding: 150
             topAxis: true  #false
             numberSectionStyles: 2
+
 ---
 gantt
     title Phase 5: Hardware wiring / Printer / advancing functionality
@@ -1855,6 +1864,7 @@ gantt
     Complete            : complete,         1907, 1y
     Tested              : tested,           1908, 1y
     Automated           : automated,        1909, 1y
+
 
     section ARM
     ✔      : investigate       , 1901, 1y
@@ -2315,6 +2325,7 @@ gantt
             leftPadding: 150
             topAxis: true  #false
             numberSectionStyles: 2
+
 ---
 gantt
     title Phase 6: Applications / advancing functionality
@@ -2332,6 +2343,7 @@ gantt
     Complete            : complete,         1907, 1y
     Tested              : tested,           1908, 1y
     Automated           : automated,        1909, 1y
+
 
     section ColourDbox
     ...    : investigate_none  , 1901, 1y
@@ -2729,6 +2741,7 @@ gantt
             leftPadding: 150
             topAxis: true  #false
             numberSectionStyles: 2
+
 ---
 gantt
     title Phase 7: Compatibility and future proofing
@@ -2746,6 +2759,7 @@ gantt
     Complete            : complete,         1907, 1y
     Tested              : tested,           1908, 1y
     Automated           : automated,        1909, 1y
+
 
     section AppPatcher
     ...    : investigate_none  , 1901, 1y

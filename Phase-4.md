@@ -163,6 +163,7 @@ The marked sections indicate completed functionality of components.
             leftPadding: 150
             topAxis: true  #false
             numberSectionStyles: 2
+
 ---
 gantt
     title Phase 4: Desktop / Networking / advancing functionality
@@ -180,6 +181,7 @@ gantt
     Complete            : complete,         1907, 1y
     Tested              : tested,           1908, 1y
     Automated           : automated,        1909, 1y
+
 
     section ColourTrans
     ...    : investigate_expected, 1901, 1y
