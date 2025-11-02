@@ -120,9 +120,9 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | System font character definition |
 | :black_square_button:      | :black_square_button:       | NVRAM configuration of font |
-| :black_square_button:      | :black_square_button:       | Wimp$Font system variable |
-| :black_square_button:      | :black_square_button:       | Wimp$FontSize system variable |
-| :black_square_button:      | :black_square_button:       | Wimp$FontWidth system variable |
+| :black_square_button:      | :black_square_button:       | `Wimp$Font` system variable |
+| :black_square_button:      | :black_square_button:       | `Wimp$FontSize` system variable |
+| :black_square_button:      | :black_square_button:       | `Wimp$FontWidth` system variable |
 | :black_square_button:      | :black_square_button:       | System font use |
 | :black_square_button:      | :black_square_button:       | Antialiased font use |
 | :black_square_button:      | :black_square_button:       | Symbol substitution |
@@ -185,10 +185,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 
 ### Vectors
 
-
-| In 32bit | In 64 bit | Interface |
-|----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `?` |
+*None*
 
 
 ### Events
