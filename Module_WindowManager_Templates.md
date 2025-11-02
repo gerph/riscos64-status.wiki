@@ -118,7 +118,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Open/Close template file |
+| :white_check_mark:      | :white_check_mark:       | Open/Close template file |
 | :black_square_button:      | :black_square_button:       | Handle wildcards for templates |
 | :black_square_button:      | :black_square_button:       | Read template from template file |
 | :black_square_button:      | :black_square_button:       | Size template from template file |
