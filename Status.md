@@ -490,8 +490,6 @@ The table below shows information about various tools and their support:
 | Code compress | squeeze (Norcroft)     | C         | -         | N/A<sup><a name="footnotereturn-69"></a>[note 27](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-70"></a>[note 31](#foodnote-squeeze)</sup>  | N/A            | N/A                  | N/A            |
 | Code compress | modsqz (Norcroft)      | C         | -         | N/A<sup><a name="footnotereturn-71"></a>[note 27](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-72"></a>[note 30](#foodnote-modsqz)</sup>  | N/A             | N/A                  | N/A            |
 
-
-
 ### Additional tools
 
 | Tool         | Name                   | Lang      | C-state   | 64-state       | Linux                    | Mac                  | Windows        |
@@ -511,6 +509,8 @@ The table below shows information about various tools and their support:
 | Binary includes | binaof              | C         | -         | N/A<sup><a name="footnotereturn-83"></a>[note 27](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-84"></a>[note 53](#foodnote-binaof)</sup>  | N/A             | N/A                  | N/A            |
 | Resource mods | modgen                | C         | -         | Functional<sup><a name="footnotereturn-85"></a>[note 54](#foodnote-modgen)</sup>  | N/A                 | N/A                  | N/A            |
 | Resource includes | resgen            | C         | -         | N/A<sup><a name="footnotereturn-86"></a>[note 27](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-87"></a>[note 55](#foodnote-resgen)</sup>  | N/A             | N/A                  | N/A            |
+
+See also [Languages](https://github.com/gerph/riscos64-status/wiki/Languages)
 
 
 <sup><a name="foodnote-norcroft"></a>note 27</sup>: The Norcroft toolchain only builds 32-bit binaries, so it is not useful to port this to RISC OS 64. As other compilers exist for AArch64 code, it is more sensible to use them instead of updating the aging Norcroft toolchain. [⏎](#footnotereturn-40) [⏎](#footnotereturn-45) [⏎](#footnotereturn-47) [⏎](#footnotereturn-50) [⏎](#footnotereturn-55) [⏎](#footnotereturn-59) [⏎](#footnotereturn-62) [⏎](#footnotereturn-66) [⏎](#footnotereturn-67) [⏎](#footnotereturn-68) [⏎](#footnotereturn-69) [⏎](#footnotereturn-71) [⏎](#footnotereturn-83) [⏎](#footnotereturn-86)
