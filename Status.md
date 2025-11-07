@@ -155,6 +155,29 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [RemotePrinterSupport](Module_RemotePrinterSupport)      | C     | -         | Built     |
 | RemotePrinterMessages     | Asm   |           |           |
 | [WindowManager](Module_WindowManager)             | Asm/C |           |           |
+| Wimp:CommandWindow        | Asm/C |           |           |
+| Wimp:ErrorBox             | Asm/C |           |           |
+| [Wimp:Fonts](Module_WindowManager_Fonts)                | Asm/C |           |           |
+| Wimp:IconBorders          | Asm/C |           |           |
+| [Wimp:IconRender](Module_WindowManager_IconRender)           | Asm/C |           |           |
+| Wimp:Interaction          | Asm/C |           |           |
+| [Wimp:Introspection](Module_WindowManager_Introspection)        | Asm/C |           |           |
+| Wimp:Memory               | Asm/C |           |           |
+| Wimp:Menus                | Asm/C |           |           |
+| Wimp:Messages             | Asm/C |           |           |
+| Wimp:Pointer              | Asm/C |           |           |
+| Wimp:Polling              | Asm/C |           |           |
+| [Wimp:SWIs](Module_WindowManager_SWIs)                 | Asm/C |           |           |
+| Wimp:SpritePools          | Asm/C |           |           |
+| Wimp:SpriteRender         | Asm/C |           |           |
+| Wimp:Startup              | Asm/C |           |           |
+| Wimp:TaskManagement       | Asm/C |           |           |
+| [Wimp:Templates](Module_WindowManager_Templates)            | Asm/C | Stub      | Stub      |
+| [Wimp:TextRender](Module_WindowManager_TextRender)           | Asm/C |           |           |
+| Wimp:Tiling               | Asm/C |           |           |
+| Wimp:WindowManagement     | Asm/C |           |           |
+| Wimp:WindowRender         | Asm/C |           |           |
+| Wimp:WindowStacking       | Asm/C |           |           |
 | [FilterManager](Module_FilterManager)             | Asm   |           |           |
 | [RedrawManager](Module_RedrawManager)             | Asm   |           |           |
 | [Desktop](Module_Desktop)                   | Asm   |           |           |

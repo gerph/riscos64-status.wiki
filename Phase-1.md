@@ -369,8 +369,8 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Templates
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y

@@ -2,8 +2,8 @@
 
 | Name | No work | Investigate | Stub | Prototype | Built | Internals | Functional | Complete | Tested | Automated | Total |
 |----|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 32bit | 112 |  | 5 | 2 | 2 | 1 | 8 | 83 |  | 1 | 214 |
-| 64bit | 169 | 1 | 4 | 1 | 23 | 3 | 10 | 2 |  | 1 | 214 |
+| 32bit | 112 |  | 6 | 2 | 2 | 1 | 8 | 105 |  | 1 | 237 |
+| 64bit | 191 | 1 | 5 | 1 | 23 | 3 | 10 | 2 |  | 1 | 237 |
 
 ## New ROM modules
 
