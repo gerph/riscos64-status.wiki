@@ -58,6 +58,6 @@
 
 | Name | No work | Investigate | Stub | Prototype | Built | Internals | Functional | Complete | Tested | Automated | Total |
 |----|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 32bit | 3 |  |  |  |  |  |  | 12 |  |  | 15 |
-| 64bit | 5 |  |  |  | 3 |  | 5 |  |  |  | 13 |
+| 32bit | 3 |  |  |  |  |  |  | 13 |  |  | 16 |
+| 64bit | 6 |  |  |  | 3 |  | 5 |  |  |  | 14 |
 
