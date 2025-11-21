@@ -86,10 +86,12 @@ gantt
 
 
     section Current status
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #2
-    ...    : investigate_expected  , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
     ...    : prototype_expected    , 1903, 1y
     ...    : built_expected        , 1904, 1y
     ...    : internals_expected    , 1905, 1y
