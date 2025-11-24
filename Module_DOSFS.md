@@ -97,6 +97,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | Commands | SWIs | Services | TOTAL |
+| --- | --- | --- | --- | --- |
+|  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/dosfsnew.html)

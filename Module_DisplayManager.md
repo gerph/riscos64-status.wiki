@@ -99,6 +99,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | Commands | Services | Uses Vectors | TOTAL |
+| --- | --- | --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+
+
+
 ## Discovered features
 
 

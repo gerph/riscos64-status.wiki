@@ -97,6 +97,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Commands | SWIs | Services | Vectors | Uses Services | Uses Events | Uses UpCalls | TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/internet.html)

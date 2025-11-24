@@ -103,6 +103,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| SWIs | Services | Vectors | TOTAL |
+| --- | --- | --- | --- |
+|  50.00% |  50.00% |  50.00% |  50.00% |
+
+
+
 ## Discovered features
 
 

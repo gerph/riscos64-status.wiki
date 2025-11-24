@@ -108,6 +108,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | SWIs | TOTAL |
+| --- | --- | --- |
+| 100.00% |  40.00% |  80.00% |
+
+
+
 ## Overview
 
 SystemVars handles the environment variables registration and reading.

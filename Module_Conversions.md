@@ -106,6 +106,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | SWIs | TOTAL |
+| --- | --- | --- |
+| 100.00% | 100.00% | 100.00% |
+
+
+
 ## Discovered features
 
 

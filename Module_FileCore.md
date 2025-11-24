@@ -92,6 +92,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | Commands | SWIs | Services | Vectors | Uses Services | Uses UpCalls | TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/filecorenew.html)

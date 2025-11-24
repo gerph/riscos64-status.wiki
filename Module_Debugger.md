@@ -103,6 +103,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | Commands | SWIs | Services | TOTAL |
+| --- | --- | --- | --- | --- |
+|  19.64% |  77.27% |  50.00% |   0.00% |  36.96% |
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/debugger.html)

@@ -97,6 +97,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Commands | Services | Vectors | Uses Services | TOTAL |
+| --- | --- | --- | --- | --- |
+|  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
+
+
+
 ## Discovered features
 
 

@@ -99,6 +99,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | Commands | SWIs | TOTAL |
+| --- | --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |   0.00% |
+
+
+
 ## Summary
 
 The EvaluateExpression module provides the interface for expression processing,

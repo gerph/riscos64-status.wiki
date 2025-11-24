@@ -101,6 +101,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | Commands | Vectors | TOTAL |
+| --- | --- | --- | --- |
+|   0.00% | 100.00% |   0.00% |  88.24% |
+
+
+
 ## Discovered features
 
 

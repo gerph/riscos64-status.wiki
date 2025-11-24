@@ -97,6 +97,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | SWIs | Vectors | Uses Vectors | TOTAL |
+| --- | --- | --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+
+
+
 ## Overview
 
 The Kernel is being worked on in parts, to allow it to have delineated

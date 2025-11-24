@@ -92,6 +92,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| SWIs | Uses Services | TOTAL |
+| --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |
+
+
+
 ## Discovered features
 
 

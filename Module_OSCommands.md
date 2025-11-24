@@ -99,6 +99,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Commands | Uses Services | TOTAL |
+| --- | --- | --- |
+|  50.00% |   0.00% |  42.42% |
+
+
+
 ## Discovered features
 
 

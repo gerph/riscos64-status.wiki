@@ -99,6 +99,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | Commands | SWIs | Services | Uses Services | Uses UpCalls | TOTAL |
+| --- | --- | --- | --- | --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+
+
+
 ## Discovered features
 
 

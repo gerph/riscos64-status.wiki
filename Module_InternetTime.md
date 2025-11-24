@@ -97,6 +97,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | SWIs | Services | Vectors | Events | TOTAL |
+| --- | --- | --- | --- | --- | --- |
+|  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
+
+
+
 ## Discovered features
 
 

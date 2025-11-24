@@ -99,6 +99,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | Commands | SWIs | Services | TOTAL |
+| --- | --- | --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+
+
+
 ## Summary
 
 The Fonts in the Window Manager are handled in a special way because of the use

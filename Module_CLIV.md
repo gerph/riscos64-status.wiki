@@ -97,6 +97,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | Services | Vectors | Uses Services | TOTAL |
+| --- | --- | --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+
+
+
 ## Summary
 
 The command line interpreter provides an interface for the execution of commands

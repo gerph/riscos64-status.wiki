@@ -99,6 +99,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | SWIs | TOTAL |
+| --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |
+
+
+
 ## Summary
 
 The SWI calls for the WindowManager can be implemented as a simple set of

@@ -101,6 +101,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | SWIs | Uses Services | TOTAL |
+| --- | --- | --- | --- |
+|   5.00% |   0.00% |   0.00% |   2.99% |
+
+
+
 ## Overview
 
 The Kernel is being worked on in parts, to allow it to have delineated
@@ -118,9 +128,10 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Module header parsing |
+| :white_check_mark:      | :white_check_mark:       | Module header parsing |
 | :black_square_button:      | :black_square_button:       | Module architecture flag |
-| :black_square_button:      | :black_square_button:       | Reject invalid header/architecture |
+| :white_check_mark:      | :white_check_mark:       | Reject invalid header |
+| :black_square_button:      | :black_square_button:       | Reject invalid architecture |
 | :black_square_button:      | :black_square_button:       | Initialisation entry |
 | :black_square_button:      | :black_square_button:       | Initialisation with hardware address |
 | :black_square_button:      | :black_square_button:       | Start entry |
@@ -147,6 +158,8 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/)
 | :black_square_button:      | :black_square_button:       | Service_ModuleStatus preferred instance |
 | :black_square_button:      | :black_square_button:       | Module allocations DA |
 | :black_square_button:      | :black_square_button:       | Module area DA |
+| :black_square_button:      | :black_square_button:       | Module allocation for module |
+| :black_square_button:      | :black_square_button:       | Module allocation for module zeroinit |
 | :black_square_button:      | :black_square_button:       | Podule chunk enumeration |
 | :black_square_button:      | :black_square_button:       | ROM modules list |
 | :black_square_button:      | :black_square_button:       | Initialisation of only latest ROM resident versions |

@@ -98,6 +98,16 @@ gantt
 ```
 
 
+
+### Completeness
+
+| Functionality | SWIs | Services | Uses Services | TOTAL |
+| --- | --- | --- | --- | --- |
+|  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
+
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/compressjpeg.html)

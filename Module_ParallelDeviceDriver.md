@@ -97,6 +97,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | SWIs | Services | Vectors | Uses UpCalls | TOTAL |
+| --- | --- | --- | --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+
+
+
 ## Discovered features
 
 

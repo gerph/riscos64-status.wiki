@@ -97,6 +97,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | Commands | Services | TOTAL |
+| --- | --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |   0.00% |
+
+
+
 ## Summary
 
 The UtilityModule only provides a single function - that of the 'supervisor'

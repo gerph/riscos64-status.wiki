@@ -103,6 +103,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | Commands | SWIs | Services | Uses Services | TOTAL |
+| --- | --- | --- | --- | --- | --- |
+|  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/drawfile.html)

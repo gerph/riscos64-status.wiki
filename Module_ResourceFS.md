@@ -104,6 +104,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | Commands | SWIs | Services | Uses Services | Uses UpCalls | TOTAL |
+| --- | --- | --- | --- | --- | --- | --- |
+|  33.33% |   0.00% |  50.00% |   0.00% |  50.00% |   0.00% |  29.17% |
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/resourcefs.html)

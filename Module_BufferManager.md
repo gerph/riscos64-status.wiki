@@ -100,6 +100,16 @@ gantt
 ```
 
 
+
+### Completeness
+
+| SWIs | Services | Vectors | Others | Uses Services | Uses Vectors | Uses Events | Uses UpCalls | TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  95.00% |   0.00% |  50.00% |  80.00% | 100.00% | 100.00% | 100.00% | 100.00% |  82.86% |
+
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/bufferman.html)

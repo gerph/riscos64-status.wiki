@@ -101,6 +101,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | SWIs | TOTAL |
+| --- | --- | --- |
+|  50.00% |   0.00% |  36.36% |
+
+
+
 ## Summary
 
 The WindowManager can load template files. The operations to open, close, load templates into window blocks and read details about them are not specific to the WindowManager itself. They can be implemented without any reference to the rest of the WindowManager.

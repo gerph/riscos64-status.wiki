@@ -102,6 +102,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | SWIs | Vectors | Uses Vectors | TOTAL |
+| --- | --- | --- | --- | --- |
+|  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
+
+
+
 ## Discovered features
 
 * Uses console input

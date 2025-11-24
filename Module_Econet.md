@@ -96,6 +96,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Commands | SWIs | Vectors | Events | Uses Services | Uses Vectors | Uses Events | TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/medeco.html)

@@ -101,6 +101,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Commands | SWIs | TOTAL |
+| --- | --- | --- |
+|  50.00% |  50.00% |  50.00% |
+
+
+
 ## Discovered features
 
 

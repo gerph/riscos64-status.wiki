@@ -97,6 +97,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Commands | SWIs | Services | Vectors | TOTAL |
+| --- | --- | --- | --- | --- |
+|  50.00% |  50.00% |   0.00% |   0.00% |  40.91% |
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/hourglass.html)

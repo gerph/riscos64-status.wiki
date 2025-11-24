@@ -99,6 +99,16 @@ gantt
 
 ```
 
+
+
+### Completeness
+
+| Functionality | SWIs | TOTAL |
+| --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |
+
+
+
 ## Summary
 
 The text rendering within the WindowManager is a big part of how icons
