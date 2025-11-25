@@ -107,7 +107,7 @@ gantt
 
 | Functionality | SWIs | Uses Services | TOTAL |
 | --- | --- | --- | --- |
-|   5.00% |   0.00% |   0.00% |   2.99% |
+|   7.50% |   0.00% |   0.00% |   4.48% |
 
 
 
@@ -156,18 +156,18 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/)
 | :black_square_button:      | :black_square_button:       | Service_ModuleStatus initialised |
 | :black_square_button:      | :black_square_button:       | Service_ModuleStatus finalised |
 | :black_square_button:      | :black_square_button:       | Service_ModuleStatus preferred instance |
-| :black_square_button:      | :black_square_button:       | Module allocations DA |
-| :black_square_button:      | :black_square_button:       | Module area DA |
+| :white_check_mark:      | :white_check_mark:       | Module allocations DA |
+| :arrow_forward:      | :arrow_forward:       | Module area DA |
 | :black_square_button:      | :black_square_button:       | Module allocation for module |
 | :black_square_button:      | :black_square_button:       | Module allocation for module zeroinit |
 | :black_square_button:      | :black_square_button:       | Podule chunk enumeration |
 | :black_square_button:      | :black_square_button:       | ROM modules list |
 | :black_square_button:      | :black_square_button:       | Initialisation of only latest ROM resident versions |
 | :black_square_button:      | :black_square_button:       | Compressed modules |
-| :black_square_button:      | :black_square_button:       | Heap: describe |
-| :black_square_button:      | :black_square_button:       | Heap: claim |
-| :black_square_button:      | :black_square_button:       | Heap: free |
-| :black_square_button:      | :black_square_button:       | Heap: extend |
+| :arrow_forward:      | :arrow_forward:       | Heap: describe |
+| :arrow_forward:      | :arrow_forward:       | Heap: claim |
+| :arrow_forward:      | :arrow_forward:       | Heap: free |
+| :arrow_forward:      | :arrow_forward:       | Heap: extend |
 
 
 Note: There are many other features that should be handled.
