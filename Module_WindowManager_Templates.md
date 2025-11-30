@@ -137,7 +137,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 | :white_check_mark:      | :white_check_mark:       | Enumerate templates |
 | :white_check_mark:      | :white_check_mark:       | Read non-template data from template file |
 | :white_check_mark:      | :white_check_mark:       | Handle indirected text |
-| :black_square_button:      | :black_square_button:       | Handle fonts |
+| :arrow_forward:      | :arrow_forward:       | Handle fonts |
 
 ### Commands
 
