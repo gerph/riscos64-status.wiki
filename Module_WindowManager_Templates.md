@@ -107,7 +107,7 @@ gantt
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|  62.50% |   0.00% |  45.45% |
+|  87.50% |  50.00% |  71.43% |
 
 
 
@@ -133,9 +133,9 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 | :white_check_mark:      | :white_check_mark:       | Open/Close template file |
 | :white_check_mark:      | :white_check_mark:       | Handle wildcards for templates |
 | :white_check_mark:      | :white_check_mark:       | Read template from template file |
-| :black_square_button:      | :black_square_button:       | Size template from template file |
+| :white_check_mark:      | :white_check_mark:       | Size template from template file |
 | :white_check_mark:      | :white_check_mark:       | Enumerate templates |
-| :black_square_button:      | :black_square_button:       | Read non-template data from template file |
+| :white_check_mark:      | :white_check_mark:       | Read non-template data from template file |
 | :white_check_mark:      | :white_check_mark:       | Handle indirected text |
 | :black_square_button:      | :black_square_button:       | Handle fonts |
 
@@ -152,6 +152,9 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 | :black_square_button:      | :black_square_button:       | `Wimp_OpenTemplate` (&400D9) |
 | :black_square_button:      | :black_square_button:       | `Wimp_CloseTemplate` (&400DA) |
 | :black_square_button:      | :black_square_button:       | `Wimp_LoadTemplate` (&400DB) |
+| :white_check_mark:      | :white_check_mark:       | Testing `WimpTemplates_OpenTemplate` |
+| :white_check_mark:      | :white_check_mark:       | Testing `WimpTemplates_CloseTemplate` |
+| :white_check_mark:      | :white_check_mark:       | Testing `WimpTemplates_LoadTemplate` |
 
 
 ### Services
