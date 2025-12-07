@@ -1047,6 +1047,7 @@ gantt
 
     section Kernel:Introspection
     Stub         : stub, 1902, 1y
+    Functional   : functional, 1904, 1y
 
     section Kernel:MemManagement
     Functional   : functional, 1904, 1y

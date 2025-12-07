@@ -30,6 +30,7 @@ implementation (if any should even be produced).
 
 | Name                      | Stack          | Functionality |
 |---------------------------|----------------|---------------|
+| [Kernel:Introspection](Module_Kernel_Introspection)      | Kernel         | Functional |
 | Kernel:SystemInit         | Kernel         | Functional |
 | Kernel:MemManagement      | Kernel         | Functional |
 | Kernel:DAs                | Kernel         | Functional |
@@ -251,6 +252,12 @@ gantt
     section Kernel:Input
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
+    ...    : prototype_none    , 1903, 1y
+    ...    : built_none        , 1904, 1y
+    ...    : internals_none    , 1905, 1y
+    ...    : functional_none   , 1906, 1y
+
+    section Kernel:Introspection
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y

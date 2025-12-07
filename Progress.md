@@ -1278,6 +1278,12 @@ gantt
     ...    : internals_none    , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
+    section Kernel:Introspection
+    ...    : prototype_none    , 1903, 1y
+    ...    : built_none        , 1904, 1y
+    ...    : internals_none    , 1905, 1y
+    ...    : functional_none   , 1906, 1y
+
     section Kernel:MemManagement
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
