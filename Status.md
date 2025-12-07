@@ -545,26 +545,27 @@ The table below shows information about various tools and their support:
 |--------------|------------------------|-----------|-----------|----------------|--------------------------|----------------------|----------------|
 | Perl         | perl (5.001)           | C         | -         | Functional<sup><a name="footnotereturn-73"></a>[note 44](#foodnote-perl)</sup>  |                       |                      |                |
 | Fortran      | GNU Fortran            | C         | -         |                | Functional<sup><a name="footnotereturn-74"></a>[note 45](#foodnote-riscos64-fortran)</sup>  |                 |                |
-| Rust         | Rust                   | C         | -         |                | Prototype<sup><a name="footnotereturn-75"></a>[note 46](#foodnote-rust)</sup>          |                 |                |
+| Pascal       | P2C (Gillespie)        | C         | -         |                | Functional<sup><a name="footnotereturn-75"></a>[note 46](#foodnote-riscos64-pascal)</sup>  | Functional<sup><a name="footnotereturn-76"></a>[note 46](#foodnote-riscos64-pascal)</sup>  |                |
+| Rust         | Rust                   | C         | -         |                | Prototype<sup><a name="footnotereturn-77"></a>[note 47](#foodnote-rust)</sup>          |                 |                |
 | Detokeniser  | basicdetokenise        | C         | -         |                |                          |                      |                |
 | Tokeniser    | basictokenise          | Perl      |           |                | Functional               | Functional           |                |
-| Parser gen   | bison                  | C         | -         | Built<sup><a name="footnotereturn-76"></a>[note 47](#foodnote-bison)</sup>   |                          |                      |                |
-| OSLib gen    | defmod                 | C         | -         |                | N/A<sup><a name="footnotereturn-77"></a>[note 49](#foodnote-defmod)</sup>              |                      |                |
-| OSLib gen    | oslib parser           | Python    |           |                | Functional<sup><a name="footnotereturn-78"></a>[note 49](#foodnote-defmod)</sup>       | Works<sup><a name="footnotereturn-79"></a>[note 49](#foodnote-defmod)</sup>        |                |
-| Lex analyser | flex                   | C         | -         | Built<sup><a name="footnotereturn-80"></a>[note 48](#foodnote-flex)</sup>    |                          |                      |                |
+| Parser gen   | bison                  | C         | -         | Built<sup><a name="footnotereturn-78"></a>[note 48](#foodnote-bison)</sup>   |                          |                      |                |
+| OSLib gen    | defmod                 | C         | -         |                | N/A<sup><a name="footnotereturn-79"></a>[note 50](#foodnote-defmod)</sup>              |                      |                |
+| OSLib gen    | oslib parser           | Python    |           |                | Functional<sup><a name="footnotereturn-80"></a>[note 50](#foodnote-defmod)</sup>       | Works<sup><a name="footnotereturn-81"></a>[note 50](#foodnote-defmod)</sup>        |                |
+| Lex analyser | flex                   | C         | -         | Built<sup><a name="footnotereturn-82"></a>[note 49](#foodnote-flex)</sup>    |                          |                      |                |
 | Header maker | hdrtoh                 | Perl      |           |                |                          |                      |                |
-| Cat file     | kitten                 | C         | -         | Functional<sup><a name="footnotereturn-81"></a>[note 51](#foodnote-kitten)</sup>  |                     |                      |                |
-| Mod decoder  | modservices            | C         | -         | Functional<sup><a name="footnotereturn-82"></a>[note 52](#foodnote-modservices)</sup>  |                |                      |                |
-| Stream edit  | sed                    | C         | -         | Built<sup><a name="footnotereturn-83"></a>[note 53](#foodnote-sed)</sup>     |                          |                      |                |
-| Version Trans | vtranslate            | C         | -         | Functional<sup><a name="footnotereturn-84"></a>[note 54](#foodnote-vtranslate)</sup> |                  |                      |                |
-| Binary includes | binaof              | C         | -         | N/A<sup><a name="footnotereturn-85"></a>[note 27](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-86"></a>[note 55](#foodnote-binaof)</sup>  | N/A             | N/A                  | N/A            |
-| Resource mods | modgen                | C         | -         | Functional<sup><a name="footnotereturn-87"></a>[note 56](#foodnote-modgen)</sup>  | N/A                 | N/A                  | N/A            |
-| Resource includes | resgen            | C         | -         | N/A<sup><a name="footnotereturn-88"></a>[note 27](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-89"></a>[note 57](#foodnote-resgen)</sup>  | N/A             | N/A                  | N/A            |
+| Cat file     | kitten                 | C         | -         | Functional<sup><a name="footnotereturn-83"></a>[note 52](#foodnote-kitten)</sup>  |                     |                      |                |
+| Mod decoder  | modservices            | C         | -         | Functional<sup><a name="footnotereturn-84"></a>[note 53](#foodnote-modservices)</sup>  |                |                      |                |
+| Stream edit  | sed                    | C         | -         | Built<sup><a name="footnotereturn-85"></a>[note 54](#foodnote-sed)</sup>     |                          |                      |                |
+| Version Trans | vtranslate            | C         | -         | Functional<sup><a name="footnotereturn-86"></a>[note 55](#foodnote-vtranslate)</sup> |                  |                      |                |
+| Binary includes | binaof              | C         | -         | N/A<sup><a name="footnotereturn-87"></a>[note 27](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-88"></a>[note 56](#foodnote-binaof)</sup>  | N/A             | N/A                  | N/A            |
+| Resource mods | modgen                | C         | -         | Functional<sup><a name="footnotereturn-89"></a>[note 57](#foodnote-modgen)</sup>  | N/A                 | N/A                  | N/A            |
+| Resource includes | resgen            | C         | -         | N/A<sup><a name="footnotereturn-90"></a>[note 27](#foodnote-norcroft)</sup> <sup><a name="footnotereturn-91"></a>[note 58](#foodnote-resgen)</sup>  | N/A             | N/A                  | N/A            |
 
 See also [Languages](https://github.com/gerph/riscos64-status/wiki/Languages)
 
 
-<sup><a name="foodnote-norcroft"></a>note 27</sup>: The Norcroft toolchain only builds 32-bit binaries, so it is not useful to port this to RISC OS 64. As other compilers exist for AArch64 code, it is more sensible to use them instead of updating the aging Norcroft toolchain. [⏎](#footnotereturn-40) [⏎](#footnotereturn-45) [⏎](#footnotereturn-47) [⏎](#footnotereturn-50) [⏎](#footnotereturn-55) [⏎](#footnotereturn-59) [⏎](#footnotereturn-62) [⏎](#footnotereturn-66) [⏎](#footnotereturn-67) [⏎](#footnotereturn-68) [⏎](#footnotereturn-69) [⏎](#footnotereturn-71) [⏎](#footnotereturn-85) [⏎](#footnotereturn-88)
+<sup><a name="foodnote-norcroft"></a>note 27</sup>: The Norcroft toolchain only builds 32-bit binaries, so it is not useful to port this to RISC OS 64. As other compilers exist for AArch64 code, it is more sensible to use them instead of updating the aging Norcroft toolchain. [⏎](#footnotereturn-40) [⏎](#footnotereturn-45) [⏎](#footnotereturn-47) [⏎](#footnotereturn-50) [⏎](#footnotereturn-55) [⏎](#footnotereturn-59) [⏎](#footnotereturn-62) [⏎](#footnotereturn-66) [⏎](#footnotereturn-67) [⏎](#footnotereturn-68) [⏎](#footnotereturn-69) [⏎](#footnotereturn-71) [⏎](#footnotereturn-87) [⏎](#footnotereturn-90)
 
 <sup><a name="foodnote-cfront"></a>note 28</sup>: CFront hasn't even been attempted, as it is ancient and doesn't really support modern C++. It also doesn't built itself with C++ compilers. [⏎](#footnotereturn-46)
 
@@ -602,29 +603,31 @@ See also [Languages](https://github.com/gerph/riscos64-status/wiki/Languages)
 
 <sup><a name="foodnote-riscos64-fortran"></a>note 45</sup>: GNU Fortran has not been ported to RISC OS 64. The Linux version can be used to build Fortran binaries to run on RISC OS 64. [⏎](#footnotereturn-74)
 
-<sup><a name="foodnote-rust"></a>note 46</sup>: Prototype code has been built into a RISC OS AIF file from within Rust, and run on RISC OS 64. [⏎](#footnotereturn-75)
+<sup><a name="foodnote-riscos64-pascal"></a>note 46</sup>: P2C can be used to convert Pascal to C, which is then compiled by either the Norcroft or GNU compiler to create runnable code. Module code has been made work in the past but has not been tested. [⏎](#footnotereturn-75) [⏎](#footnotereturn-76)
 
-<sup><a name="foodnote-bison"></a>note 47</sup>: Bison has been built but not tested in its built form. [⏎](#footnotereturn-76)
+<sup><a name="foodnote-rust"></a>note 47</sup>: Prototype code has been built into a RISC OS AIF file from within Rust, and run on RISC OS 64. [⏎](#footnotereturn-77)
 
-<sup><a name="foodnote-flex"></a>note 48</sup>: Flex has been built but not tested in its built form. [⏎](#footnotereturn-80)
+<sup><a name="foodnote-bison"></a>note 48</sup>: Bison has been built but not tested in its built form. [⏎](#footnotereturn-78)
 
-<sup><a name="foodnote-defmod"></a>note 49</sup>: Defmod relies on AArch32 output, so is not useful for AArch64. [⏎](#footnotereturn-77) [⏎](#footnotereturn-78) [⏎](#footnotereturn-79)
+<sup><a name="foodnote-flex"></a>note 49</sup>: Flex has been built but not tested in its built form. [⏎](#footnotereturn-82)
 
-<sup><a name="foodnote-oslib-parser"></a>note 50</sup>: The Python OSLib Parser can generate AArch64 code from OSLib def files.
+<sup><a name="foodnote-defmod"></a>note 50</sup>: Defmod relies on AArch32 output, so is not useful for AArch64. [⏎](#footnotereturn-79) [⏎](#footnotereturn-80) [⏎](#footnotereturn-81)
 
-<sup><a name="foodnote-kitten"></a>note 51</sup>: A small version of cat. [⏎](#footnotereturn-81)
+<sup><a name="foodnote-oslib-parser"></a>note 51</sup>: The Python OSLib Parser can generate AArch64 code from OSLib def files.
 
-<sup><a name="foodnote-modservices"></a>note 52</sup>: Lists services used by modules. For AArch64 this is only dispatched through a table, so is trivial to decode. [⏎](#footnotereturn-82)
+<sup><a name="foodnote-kitten"></a>note 52</sup>: A small version of cat. [⏎](#footnotereturn-83)
 
-<sup><a name="foodnote-sed"></a>note 53</sup>: SEd has been built but not tested in its built form. [⏎](#footnotereturn-83)
+<sup><a name="foodnote-modservices"></a>note 53</sup>: Lists services used by modules. For AArch64 this is only dispatched through a table, so is trivial to decode. [⏎](#footnotereturn-84)
 
-<sup><a name="foodnote-vtranslate"></a>note 54</sup>: Version number translator has been built and works. [⏎](#footnotereturn-84)
+<sup><a name="foodnote-sed"></a>note 54</sup>: SEd has been built but not tested in its built form. [⏎](#footnotereturn-85)
 
-<sup><a name="foodnote-binaof"></a>note 55</sup>: BinAOF creates AOF files directly, so isn't useful for non-32bit systems. Similar tools like `bin2c` might be a suitable alternative in the future. [⏎](#footnotereturn-86)
+<sup><a name="foodnote-vtranslate"></a>note 55</sup>: Version number translator has been built and works. [⏎](#footnotereturn-86)
 
-<sup><a name="foodnote-modgen"></a>note 56</sup>: ModGen creates a module which just contains resources (like the Messages module). [⏎](#footnotereturn-87)
+<sup><a name="foodnote-binaof"></a>note 56</sup>: BinAOF creates AOF files directly, so isn't useful for non-32bit systems. Similar tools like `bin2c` might be a suitable alternative in the future. [⏎](#footnotereturn-88)
 
-<sup><a name="foodnote-resgen"></a>note 57</sup>: ResGen builds resource contents that we can register, but as an AOF file. It would be handy to replace this with a tool that created ELF as well. [⏎](#footnotereturn-89)
+<sup><a name="foodnote-modgen"></a>note 57</sup>: ModGen creates a module which just contains resources (like the Messages module). [⏎](#footnotereturn-89)
+
+<sup><a name="foodnote-resgen"></a>note 58</sup>: ResGen builds resource contents that we can register, but as an AOF file. It would be handy to replace this with a tool that created ELF as well. [⏎](#footnotereturn-91)
 
 The Docker build environment provides the build tooling for 32bit and 64bit systems.
 The environment is functional as a tooling environment for building applications, utilities and modules.
