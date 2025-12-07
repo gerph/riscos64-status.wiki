@@ -88,16 +88,20 @@ gantt
     section Current status
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
+    ✔      : functional        , 1906, 1y
 
     section Phase #1
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ...    : prototype_expected    , 1903, 1y
-    ...    : built_expected        , 1904, 1y
-    ...    : internals_expected    , 1905, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
 
     section Phase #4
-    ...    : functional_expected   , 1906, 1y
+    ✔      : functional        , 1906, 1y
 
 ```
 
@@ -107,7 +111,7 @@ gantt
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|  87.50% |  50.00% |  71.43% |
+| 100.00% | 100.00% | 100.00% |
 
 
 
@@ -116,6 +120,8 @@ gantt
 The WindowManager can load template files. The operations to open, close, load templates into window blocks and read details about them are not specific to the WindowManager itself. They can be implemented without any reference to the rest of the WindowManager.
 
 This subcomponent implements that functionality independant of any other Wimp functions. This means that it can be provided well in advance of the rest of the system.
+
+The expectation is that there will be both command line versions of the implementation that can be used for testing, and a fake module which implements the equivalent of the WindowManager SWI calls. This should mean that the subsequent integration to create the WindowManager itself just has to hook the defined SWIs into the existing module.
 
 ## Documentation
 
@@ -137,7 +143,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 | :white_check_mark:      | :white_check_mark:       | Enumerate templates |
 | :white_check_mark:      | :white_check_mark:       | Read non-template data from template file |
 | :white_check_mark:      | :white_check_mark:       | Handle indirected text |
-| :arrow_forward:      | :arrow_forward:       | Handle fonts |
+| :white_check_mark:      | :white_check_mark:       | Handle fonts |
 
 ### Commands
 
@@ -149,12 +155,9 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Wimp_OpenTemplate` (&400D9) |
-| :black_square_button:      | :black_square_button:       | `Wimp_CloseTemplate` (&400DA) |
-| :black_square_button:      | :black_square_button:       | `Wimp_LoadTemplate` (&400DB) |
-| :white_check_mark:      | :white_check_mark:       | Testing `WimpTemplates_OpenTemplate` |
-| :white_check_mark:      | :white_check_mark:       | Testing `WimpTemplates_CloseTemplate` |
-| :white_check_mark:      | :white_check_mark:       | Testing `WimpTemplates_LoadTemplate` |
+| :white_check_mark:      | :white_check_mark:       | Implementation of `Wimp_OpenTemplate` interface in fake module |
+| :white_check_mark:      | :white_check_mark:       | Implementation of `Wimp_CloseTemplate` interface in fake module |
+| :white_check_mark:      | :white_check_mark:       | Implementation of `Wimp_LoadTemplate` interface in fake module |
 
 
 ### Services

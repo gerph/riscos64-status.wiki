@@ -507,7 +507,7 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section Wimp:Templates
-    ...    : functional_none   , 1906, 1y
+    ✔      : functional        , 1906, 1y
 
     section Wimp:Tiling
     ...    : functional_none   , 1906, 1y
