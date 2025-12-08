@@ -150,8 +150,8 @@ gantt
     ...    : functional_none   , 1906, 1y
 
     section EvaluateExpression
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section FSCommands
     ...    : investigate_none  , 1901, 1y

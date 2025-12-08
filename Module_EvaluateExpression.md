@@ -86,10 +86,12 @@ gantt
 
 
     section Current status
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #1
-    ...    : investigate_expected  , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #2
     ...    : prototype_expected    , 1903, 1y
@@ -105,7 +107,7 @@ gantt
 
 | Functionality | Commands | SWIs | TOTAL |
 | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |
+|   0.00% | 100.00% | 100.00% |   5.00% |
 
 
 
@@ -113,6 +115,10 @@ gantt
 
 The EvaluateExpression module provides the interface for expression processing,
 used by `OS_EvaluateExpression`.
+
+The expectation is that there will be both command line versions of the
+implementation that can be used for testing, and a module which
+implements the equivalent of the `OS_EvaluateExpression` SWI calls.
 
 ## Discovered features
 
@@ -174,7 +180,7 @@ used by `OS_EvaluateExpression`.
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `*Eval` |
+| :white_check_mark:      | :white_check_mark:       | `*Eval` |
 
 
 ### SWIs
@@ -182,7 +188,7 @@ used by `OS_EvaluateExpression`.
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `OS_EvaluateExpression` |
+| :white_check_mark:      | :white_check_mark:       | `OS_EvaluateExpression` |
 
 
 ### Services
