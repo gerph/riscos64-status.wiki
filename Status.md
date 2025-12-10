@@ -53,7 +53,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [IRQ](Module_IRQ)                       | Asm   |               |               |
 | [TimerManager](Module_TimerManager)              | Asm   |               |               |
 | [Podule](Module_Podule)                    | Asm   |               |               |
-| [IIC](Module_IIC)                       | Asm   |               |               |
+| [IIC](Module_IIC)                       | Asm   | Stub          | Stub          |
 | [NVRAMHW](Module_NVRAMHW)                   | Asm   |               |               |
 | [Conversions](Module_Conversions)               | Asm   | Complete      | Complete      |
 | [OSSWIs](Module_OSSWIs)                    | Asm   |               |               |

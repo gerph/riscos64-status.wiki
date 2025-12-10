@@ -86,10 +86,12 @@ gantt
 
 
     section Current status
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #1
-    ...    : investigate_expected  , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #5
     ...    : prototype_expected    , 1903, 1y
@@ -103,9 +105,9 @@ gantt
 
 ### Completeness
 
-| SWIs | TOTAL |
-| --- | --- |
-|   0.00% |   0.00% |
+| Functionality | SWIs | TOTAL |
+| --- | --- | --- |
+| 100.00% | 100.00% | 100.00% |
 
 
 
@@ -124,8 +126,8 @@ gantt
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
+| :white_check_mark:      | :white_check_mark:       | Rejects invalid addresses |
 
-*None found*
 
 ### Commands
 
@@ -138,7 +140,7 @@ gantt
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `IIC_Control` (&240) |
+| :white_check_mark:      | :white_check_mark:       | `IIC_Control` (&240) |
 
 
 ### Services
