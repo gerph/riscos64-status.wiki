@@ -86,14 +86,20 @@ gantt
 
 
     section Current status
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
+    ✔      : functional        , 1906, 1y
 
     section Phase #1
-    ...    : investigate_expected  , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
-    ...    : prototype_expected    , 1903, 1y
-    ...    : built_expected        , 1904, 1y
-    ...    : internals_expected    , 1905, 1y
-    ...    : functional_expected   , 1906, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
+    ✔      : functional        , 1906, 1y
 
 ```
 
@@ -101,9 +107,9 @@ gantt
 
 ### Completeness
 
-| Commands | SWIs | Services | Vectors | TOTAL |
+| Functionality | Commands | SWIs | Services | TOTAL |
 | --- | --- | --- | --- | --- |
-|  50.00% |  50.00% |   0.00% |   0.00% |  40.91% |
+|  76.92% | 100.00% |  71.43% |   0.00% |  73.91% |
 
 
 
@@ -128,6 +134,19 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/hourglass.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
+| :white_check_mark:      | :white_check_mark:       | Can be turned on (default delay) |
+| :white_check_mark:      | :white_check_mark:       | Can be turned on (user delay) |
+| :white_check_mark:      | :white_check_mark:       | Can be turned off |
+| :white_check_mark:      | :white_check_mark:       | Can be smashed to destroy |
+| :white_check_mark:      | :white_check_mark:       | Can show percentage values |
+| :white_check_mark:      | :white_check_mark:       | Animates |
+| :white_check_mark:      | :white_check_mark:       | Restores prior colours |
+| :white_check_mark:      | :white_check_mark:       | Restores prior pointer state |
+| :white_check_mark:      | :white_check_mark:       | Restores prior colours and state on finalisation |
+| :white_check_mark:      | :white_check_mark:       | Uses own colours |
+| :black_square_button:      | :black_square_button:       | Can shows 2 LEDs |
+| :black_square_button:      | :black_square_button:       | Can shows 4 LEDs |
+| :black_square_button:      | :black_square_button:       | Can change its colours |
 
 *None found*
 
@@ -136,8 +155,8 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/hourglass.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | `*HOff` |
-| :white_check_mark:      | :black_square_button:       | `*HOn` |
+| :white_check_mark:      | :white_check_mark:       | `*HOff` |
+| :white_check_mark:      | :white_check_mark:       | `*HOn` |
 
 
 ### SWIs
@@ -145,13 +164,13 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/hourglass.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | `Hourglass_On` (&406C0) |
-| :white_check_mark:      | :black_square_button:       | `Hourglass_Off` (&406C1) |
-| :white_check_mark:      | :black_square_button:       | `Hourglass_Smash` (&406C2) |
-| :white_check_mark:      | :black_square_button:       | `Hourglass_Start` (&406C3) |
-| :white_check_mark:      | :black_square_button:       | `Hourglass_Percentage` (&406C4) |
-| :white_check_mark:      | :black_square_button:       | `Hourglass_LEDs` (&406C5) |
-| :white_check_mark:      | :black_square_button:       | `Hourglass_Colours` (&406C6) |
+| :white_check_mark:      | :white_check_mark:       | `Hourglass_On` (&406C0) |
+| :white_check_mark:      | :white_check_mark:       | `Hourglass_Off` (&406C1) |
+| :white_check_mark:      | :white_check_mark:       | `Hourglass_Smash` (&406C2) |
+| :white_check_mark:      | :white_check_mark:       | `Hourglass_Start` (&406C3) |
+| :white_check_mark:      | :white_check_mark:       | `Hourglass_Percentage` (&406C4) |
+| :black_square_button:      | :black_square_button:       | `Hourglass_LEDs` (&406C5) |
+| :black_square_button:      | :black_square_button:       | `Hourglass_Colours` (&406C6) |
 
 
 ### Services
@@ -165,9 +184,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/hourglass.html)
 ### Vectors
 
 
-| In 32bit | In 64 bit | Interface |
-|----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `TickerV` |
+*None*
 
 
 ### Events
