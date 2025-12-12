@@ -103,9 +103,9 @@ gantt
 
 ### Completeness
 
-| Functionality | TOTAL |
-| --- | --- |
-|   0.00% |   0.00% |
+| Functionality | SWIs | TOTAL |
+| --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |
 
 
 
@@ -124,7 +124,35 @@ gantt
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Os swis |
+| :black_square_button:      | :black_square_button:       | `OS_Confirm` handles keyboard |
+| :black_square_button:      | :black_square_button:       | `OS_Confirm` handles mouse |
+| :black_square_button:      | :black_square_button:       | `OS_Confirm` uses pointer |
+| :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles cardinals |
+| :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles integers |
+| :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles cardinal pointers |
+| :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles integer pointers |
+| :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles strings insensitively |
+| :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles strings sensitively |
+| :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles arbitrary comparison functions |
+| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` wraps text |
+| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` handles hard space |
+| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` uses current window width |
+| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` handles parameter string |
+| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` handles user dictionaries |
+| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` uses MOS dictionary |
+| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` can read MOS dictionary |
+| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` can read MOS dictionary |
+| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` handles named switches |
+| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` A flag (always supplied) |
+| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` K flag (keyword must be given) |
+| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` E flag (evaluate expression) |
+| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` S flag (boolean switch) |
+| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` G flag (GSTrans) |
+| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` handles quoted strings |
+| :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs` handles `%<number>` |
+| :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs` handles `%*<number>` |
+| :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs` appended unused arguments |
+| :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs` handles quoted strings |
 
 ### Commands
 
@@ -135,7 +163,17 @@ gantt
 ### SWIs
 
 
-*None*
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `OS_Confirm` |
+| :black_square_button:      | :black_square_button:       | `OS_CRC` |
+| :black_square_button:      | :black_square_button:       | `OS_HeapSort` |
+| :black_square_button:      | :black_square_button:       | `OS_HeapSort32` |
+| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` |
+| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` |
+| :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs` |
+| :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs32` |
+| :black_square_button:      | :black_square_button:       | `OS_ReadRAMFSLimits` |
 
 
 ### Services
