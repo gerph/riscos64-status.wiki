@@ -110,7 +110,7 @@ gantt
 
 | Functionality | Commands | SWIs | Services | Uses Services | Uses UpCalls | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
-|  33.33% |   0.00% |  50.00% |   0.00% |  50.00% |   0.00% |  29.17% |
+|  15.38% |   0.00% |  50.00% |   0.00% |  50.00% |   0.00% |  20.45% |
 
 
 
@@ -136,8 +136,18 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/resourcefs.html)
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | Filesystem |
+| :white_check_mark:      | :black_square_button:       | Can register file lists |
+| :white_check_mark:      | :black_square_button:       | Can deregister file lists |
 | :white_check_mark:      | :black_square_button:       | Can list files |
 | :white_check_mark:      | :black_square_button:       | Can export files |
+| :black_square_button:      | :black_square_button:       | FS: Can enumerate registered files |
+| :black_square_button:      | :black_square_button:       | FS: Can generate implicit directories |
+| :black_square_button:      | :black_square_button:       | FS: Can open files |
+| :black_square_button:      | :black_square_button:       | FS: Can close files |
+| :black_square_button:      | :black_square_button:       | FS: Can load files |
+| :black_square_button:      | :black_square_button:       | FS: Can read bytes from open files |
+| :black_square_button:      | :black_square_button:       | FS: Can read blocks from open files |
+| :black_square_button:      | :black_square_button:       | FS: Can directory entry |
 
 
 ### Commands

@@ -107,7 +107,7 @@ gantt
 
 | Functionality | Commands | SWIs | TOTAL |
 | --- | --- | --- | --- |
-|   0.00% | 100.00% | 100.00% |   5.00% |
+|   0.00% | 100.00% | 100.00% |   4.76% |
 
 
 
@@ -137,6 +137,8 @@ implements the equivalent of the `OS_EvaluateExpression` SWI calls.
 | :black_square_button:      | :black_square_button:       | Expands variables |
 | :black_square_button:      | :black_square_button:       | Operates on strings |
 | :black_square_button:      | :black_square_button:       | Operates on numbers |
+| :black_square_button:      | :black_square_button:       | Returns strings |
+| :black_square_button:      | :black_square_button:       | Returns numbers |
 | :black_square_button:      | :black_square_button:       | Precedence honoured |
 | :black_square_button:      | :black_square_button:       | `(` expressions |
 | :black_square_button:      | :black_square_button:       | `(` mismatch reported |
