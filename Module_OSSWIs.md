@@ -107,7 +107,7 @@ gantt
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|   3.12% |  11.11% |   4.88% |
+|  22.86% |  22.22% |  22.73% |
 
 
 
@@ -129,13 +129,16 @@ gantt
 | :black_square_button:      | :black_square_button:       | `OS_Confirm` handles keyboard |
 | :black_square_button:      | :black_square_button:       | `OS_Confirm` handles mouse |
 | :black_square_button:      | :black_square_button:       | `OS_Confirm` uses pointer |
-| :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles cardinals |
-| :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles integers |
-| :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles cardinal pointers |
-| :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles integer pointers |
-| :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles strings insensitively |
-| :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles strings sensitively |
+| :white_check_mark:      | :white_check_mark:       | `OS_HeapSort` handles cardinals |
+| :white_check_mark:      | :white_check_mark:       | `OS_HeapSort` handles integers |
+| :white_check_mark:      | :white_check_mark:       | `OS_HeapSort` handles cardinal pointers |
+| :white_check_mark:      | :white_check_mark:       | `OS_HeapSort` handles integer pointers |
+| :white_check_mark:      | :white_check_mark:       | `OS_HeapSort` handles strings insensitively |
+| :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles strings insensitively (using locale) |
+| :white_check_mark:      | :white_check_mark:       | `OS_HeapSort` handles strings sensitively |
 | :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles arbitrary comparison functions |
+| :white_check_mark:      | :white_check_mark:       | `OS_HeapSort` constructs object array |
+| :black_square_button:      | :black_square_button:       | `OS_HeapSort` sorts object array |
 | :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` wraps text |
 | :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` handles hard space |
 | :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` uses current window width |
@@ -172,13 +175,13 @@ gantt
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | `OS_Confirm` |
 | :white_check_mark:      | :white_check_mark:       | `OS_CRC` |
-| :black_square_button:      | :black_square_button:       | `OS_HeapSort` |
+| :arrow_forward:      | :arrow_forward:       | `OS_HeapSort` |
 | :black_square_button:      | :black_square_button:       | `OS_HeapSort32` |
 | :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` |
 | :black_square_button:      | :black_square_button:       | `OS_ReadArgs` |
 | :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs` |
 | :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs32` |
-| :black_square_button:      | :black_square_button:       | `OS_ReadRAMFSLimits` |
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadRAMFSLimits` |
 
 
 ### Services
