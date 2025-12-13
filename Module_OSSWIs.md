@@ -86,10 +86,12 @@ gantt
 
 
     section Current status
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #2
-    ...    : investigate_expected  , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #3
     ...    : prototype_expected    , 1903, 1y
@@ -105,7 +107,7 @@ gantt
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |
+|   3.12% |  11.11% |   4.88% |
 
 
 
@@ -153,6 +155,9 @@ gantt
 | :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs` handles `%*<number>` |
 | :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs` appended unused arguments |
 | :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs` handles quoted strings |
+| :white_check_mark:      | :white_check_mark:       | `OS_CRC` calculates correct checksums compared to Classic |
+| :black_square_button:      | :black_square_button:       | `OS_CRC` handles positive increments other than 1 |
+| :black_square_button:      | :black_square_button:       | `OS_CRC` handles negative increments |
 
 ### Commands
 
@@ -166,7 +171,7 @@ gantt
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | `OS_Confirm` |
-| :black_square_button:      | :black_square_button:       | `OS_CRC` |
+| :white_check_mark:      | :white_check_mark:       | `OS_CRC` |
 | :black_square_button:      | :black_square_button:       | `OS_HeapSort` |
 | :black_square_button:      | :black_square_button:       | `OS_HeapSort32` |
 | :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` |

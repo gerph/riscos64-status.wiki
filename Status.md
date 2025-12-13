@@ -56,7 +56,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [IIC](Module_IIC)                       | Asm   | Stub          | Stub          |
 | [NVRAMHW](Module_NVRAMHW)                   | Asm   |               |               |
 | [Conversions](Module_Conversions)               | Asm   | Complete      | Complete      |
-| [OSSWIs](Module_OSSWIs)                    | Asm   |               |               |
+| [OSSWIs](Module_OSSWIs)                    | Asm   | Stub          | Stub          |
 | [EvaluateExpression](Module_EvaluateExpression)        | Asm   | Stub          | Stub          |
 | [SystemVars](Module_SystemVars)                | Asm   | Automated     | Automated     |
 | [FileTypes](Module_FileTypes)                 | Asm   | Complete      | Complete      |
@@ -181,29 +181,29 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [RemotePrinterSupport](Module_RemotePrinterSupport)      | C     | -         | Built     |
 | RemotePrinterMessages     | Asm   |           |           |
 | [WindowManager](Module_WindowManager)             | Asm/C |           |           |
-| Wimp:CommandWindow        | Asm/C |           |           |
-| Wimp:ErrorBox             | Asm/C |           |           |
-| [Wimp:Fonts](Module_WindowManager_Fonts)                | Asm/C |           |           |
+| Wimp:CommandWindow        | Asm   |           |           |
+| Wimp:ErrorBox             | Asm   |           |           |
+| [Wimp:Fonts](Module_WindowManager_Fonts)                | Asm   |           |           |
 | Wimp:IconBorders          | Asm/C |           |           |
-| [Wimp:IconRender](Module_WindowManager_IconRender)           | Asm/C |           |           |
-| Wimp:Interaction          | Asm/C |           |           |
-| [Wimp:Introspection](Module_WindowManager_Introspection)        | Asm/C |           |           |
-| Wimp:Memory               | Asm/C |           |           |
-| Wimp:Menus                | Asm/C |           |           |
-| Wimp:Messages             | Asm/C |           |           |
-| Wimp:Pointer              | Asm/C |           |           |
-| Wimp:Polling              | Asm/C |           |           |
-| [Wimp:SWIs](Module_WindowManager_SWIs)                 | Asm/C |           |           |
-| Wimp:SpritePools          | Asm/C |           |           |
-| Wimp:SpriteRender         | Asm/C |           |           |
-| Wimp:Startup              | Asm/C |           |           |
-| Wimp:TaskManagement       | Asm/C |           |           |
-| [Wimp:Templates](Module_WindowManager_Templates)            | Asm/C | Functional | Functional |
-| [Wimp:TextRender](Module_WindowManager_TextRender)           | Asm/C |           |           |
+| [Wimp:IconRender](Module_WindowManager_IconRender)           | Asm   |           |           |
+| Wimp:Interaction          | Asm   |           |           |
+| [Wimp:Introspection](Module_WindowManager_Introspection)        | Asm   |           |           |
+| Wimp:Memory               | Asm   |           |           |
+| Wimp:Menus                | Asm   |           |           |
+| Wimp:Messages             | Asm   |           |           |
+| Wimp:Pointer              | Asm   |           |           |
+| Wimp:Polling              | Asm   |           |           |
+| [Wimp:SWIs](Module_WindowManager_SWIs)                 | Asm   |           |           |
+| Wimp:SpritePools          | Asm   |           |           |
+| Wimp:SpriteRender         | Asm   |           |           |
+| Wimp:Startup              | Asm   |           |           |
+| Wimp:TaskManagement       | Asm   |           |           |
+| [Wimp:Templates](Module_WindowManager_Templates)            | Asm   | Functional | Functional |
+| [Wimp:TextRender](Module_WindowManager_TextRender)           | Asm   |           |           |
 | Wimp:Tiling               | Asm/C |           |           |
-| Wimp:WindowManagement     | Asm/C |           |           |
+| Wimp:WindowManagement     | Asm   |           |           |
 | Wimp:WindowRender         | Asm/C |           |           |
-| Wimp:WindowStacking       | Asm/C |           |           |
+| Wimp:WindowStacking       | Asm   |           |           |
 | [FilterManager](Module_FilterManager)             | Asm   |           |           |
 | [RedrawManager](Module_RedrawManager)             | Asm   |           |           |
 | [Desktop](Module_Desktop)                   | Asm   |           |           |
