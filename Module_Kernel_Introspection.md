@@ -86,9 +86,10 @@ gantt
 
 
     section Current status
+    ✔      : investigate       , 1901, 1y
 
     section Phase #2
-    ...    : investigate_expected  , 1901, 1y
+    ✔      : investigate       , 1901, 1y
     ...    : stub_expected         , 1902, 1y
 
     section Phase #4

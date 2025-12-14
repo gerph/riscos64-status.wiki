@@ -552,7 +552,7 @@ gantt
     ...    : prototype_none    , 1903, 1y
 
     section Kernel:Introspection
-    ...    : investigate_none  , 1901, 1y
+    ✔      : investigate       , 1901, 1y
     ...    : stub_none         , 1902, 1y
 
     section Kernel:Mode

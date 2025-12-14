@@ -24,7 +24,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | Name                      | Lang  | C-state       | 64-state      |
 |---------------------------|-------|---------------|---------------|
 | Kernel:SystemInit         | Asm   |               |               |
-| [Kernel:Introspection](Module_Kernel_Introspection)      | Asm   |               |               |
+| [Kernel:Introspection](Module_Kernel_Introspection)      | Asm   | Investigate   | Investigate   |
 | [Kernel:Vectors](Module_Kernel_Vectors)            | Asm   |               |               |
 | [Kernel:Modules](Module_Kernel_Modules)            | Asm   |               |               |
 | Kernel:SWIs               | Asm   |               |               |
