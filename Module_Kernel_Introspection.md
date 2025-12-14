@@ -105,7 +105,7 @@ gantt
 
 | Functionality | SWIs | Vectors | TOTAL |
 | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |
+|   3.45% |  20.00% |  50.00% |   8.33% |
 
 
 
@@ -138,20 +138,20 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `OS_Byte 0` version |
-| :black_square_button:      | :black_square_button:       | `OS_Byte 129, 0, 255` version |
-| :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 0` (Configured Screen Size) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 1` (Configured Mode) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 2` (Chips And UniqueID) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 3` (IO Features) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 4` (Ethernet Address) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 5` (Raw Unique ID) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 6` (Kernel Value) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 7` (Last Abort) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 8` (Platform Class) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 9` (ROM Information) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 10` (OS Version) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 11` (Debug Information) |
+| :white_check_mark:      | :black_square_button:       | `OS_Byte 0` version |
+| :white_check_mark:      | :black_square_button:       | `OS_Byte 129, 0, 255` version |
+| :arrow_forward:      | :arrow_forward:       | `OS_ReadSysInfo 0` (Configured Screen Size) |
+| :arrow_forward:      | :arrow_forward:       | `OS_ReadSysInfo 1` (Configured Mode) |
+| :arrow_forward:      | :arrow_forward:       | `OS_ReadSysInfo 2` (Chips And UniqueID) |
+| :arrow_forward:      | :arrow_forward:       | `OS_ReadSysInfo 3` (IO Features) |
+| :arrow_forward:      | :arrow_forward:       | `OS_ReadSysInfo 4` (Ethernet Address) |
+| :arrow_forward:      | :arrow_forward:       | `OS_ReadSysInfo 5` (Raw Unique ID) |
+| :arrow_forward:      | :arrow_forward:       | `OS_ReadSysInfo 6` (Kernel Value) |
+| :arrow_forward:      | :arrow_forward:       | `OS_ReadSysInfo 7` (Last Abort) |
+| :arrow_forward:      | :arrow_forward:       | `OS_ReadSysInfo 8` (Platform Class) |
+| :arrow_forward:      | :arrow_forward:       | `OS_ReadSysInfo 9` (ROM Information) |
+| :arrow_forward:      | :arrow_forward:       | `OS_ReadSysInfo 10` (OS Version) |
+| :arrow_forward:      | :arrow_forward:       | `OS_ReadSysInfo 11` (Debug Information) |
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 12` (Read Extended MachineId) |
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 13` (Validate Key Handler) |
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 14` (IIC) |
@@ -183,7 +183,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/)
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | `OS_ReadMemMapInfo` (&51) |
 | :black_square_button:      | :black_square_button:       | `OS_ReadMemMapEntries` (&51) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo` (&58) |
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadSysInfo` (&58) |
 | :black_square_button:      | :black_square_button:       | `OS_Memory` (&68) |
 | :black_square_button:      | :black_square_button:       | `OS_PlatformFeatures` (&6d) |
 
@@ -199,8 +199,8 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `ByteV` 0 |
-| :black_square_button:      | :black_square_button:       | `ByteV` 129, 0, 255 |
+| :white_check_mark:      | :black_square_button:       | `ByteV` 0 |
+| :white_check_mark:      | :black_square_button:       | `ByteV` 129, 0, 255 |
 
 
 ### Events

@@ -107,7 +107,7 @@ gantt
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|  22.86% |  22.22% |  22.73% |
+|  22.22% |  22.22% |  22.22% |
 
 
 
@@ -137,8 +137,9 @@ gantt
 | :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles strings insensitively (using locale) |
 | :white_check_mark:      | :white_check_mark:       | `OS_HeapSort` handles strings sensitively |
 | :black_square_button:      | :black_square_button:       | `OS_HeapSort` handles arbitrary comparison functions |
-| :white_check_mark:      | :white_check_mark:       | `OS_HeapSort` constructs object array |
-| :black_square_button:      | :black_square_button:       | `OS_HeapSort` sorts object array |
+| :black_square_button:      | :black_square_button:       | `OS_HeapSort` constructs object array and sorts|
+| :white_check_mark:      | :white_check_mark:       | `OS_HeapSort32` constructs object array |
+| :black_square_button:      | :black_square_button:       | `OS_HeapSort32` sorts object array |
 | :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` wraps text |
 | :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` handles hard space |
 | :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` uses current window width |
@@ -176,7 +177,7 @@ gantt
 | :black_square_button:      | :black_square_button:       | `OS_Confirm` |
 | :white_check_mark:      | :white_check_mark:       | `OS_CRC` |
 | :arrow_forward:      | :arrow_forward:       | `OS_HeapSort` |
-| :black_square_button:      | :black_square_button:       | `OS_HeapSort32` |
+| :arrow_forward:      | :arrow_forward:       | `OS_HeapSort32` |
 | :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` |
 | :black_square_button:      | :black_square_button:       | `OS_ReadArgs` |
 | :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs` |
