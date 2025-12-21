@@ -106,7 +106,7 @@ gantt
 
 | Functionality | SWIs | Vectors | TOTAL |
 | --- | --- | --- | --- |
-|  22.00% |  40.00% |  50.00% |  24.56% |
+|  25.00% | 100.00% |  50.00% |  31.75% |
 
 
 
@@ -173,9 +173,13 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/)
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 14` (IIC) |
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 15` (EnumerateFooterEntries) stub|
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 15` (EnumerateFooterEntries) |
+| :white_check_mark:      | :black_square_button:       | `OS_Memory 6` (Read Physical Table Size) stub |
 | :black_square_button:      | :black_square_button:       | `OS_Memory 6` (Read Physical Table Size) |
+| :white_check_mark:      | :black_square_button:       | `OS_Memory 7` (Read Physical Table) stub |
 | :black_square_button:      | :black_square_button:       | `OS_Memory 7` (Read Physical Table) |
+| :white_check_mark:      | :black_square_button:       | `OS_Memory 8` (Amounts) stub |
 | :black_square_button:      | :black_square_button:       | `OS_Memory 8` (Amounts) |
+| :white_check_mark:      | :black_square_button:       | `OS_Memory 9` (IO Space) stub |
 | :black_square_button:      | :black_square_button:       | `OS_Memory 9` (IO Space) |
 | :white_check_mark:      | :white_check_mark:       | `OS_PlatformFeatures 0` (code features) stub |
 | :black_square_button:      | :black_square_button:       | `OS_PlatformFeatures 0` (code features) |
@@ -187,8 +191,10 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/)
 | :black_square_button:      | :black_square_button:       | `OS_PlatformFeatures 34` (CPU features) |
 | :white_check_mark:      | :white_check_mark:       | `OS_PlatformFeatures 64` (CPU registers) stub |
 | :white_check_mark:      | :white_check_mark:       | `OS_PlatformFeatures 64` (CPU registers) |
-| :black_square_button:      | :black_square_button:       | `OS_MemMapInfo` |
-| :black_square_button:      | :black_square_button:       | `OS_MemMapEntries` |
+| :white_check_mark:      | :black_square_button:       | `OS_ReadMemMapInfo` stub |
+| :black_square_button:      | :black_square_button:       | `OS_ReadMemMapInfo` |
+| :white_check_mark:      | :black_square_button:       | `OS_ReadMemMapEntries` stub |
+| :black_square_button:      | :black_square_button:       | `OS_ReadMemMapEntries` |
 
 
 
@@ -203,10 +209,10 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `OS_ReadMemMapInfo` (&51) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadMemMapEntries` (&51) |
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadMemMapInfo` (&51) |
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadMemMapEntries` (&51) |
 | :white_check_mark:      | :white_check_mark:       | `OS_ReadSysInfo` (&58) |
-| :black_square_button:      | :black_square_button:       | `OS_Memory` (&68) |
+| :white_check_mark:      | :white_check_mark:       | `OS_Memory` (&68) |
 | :white_check_mark:      | :white_check_mark:       | `OS_PlatformFeatures` (&6d) |
 
 
