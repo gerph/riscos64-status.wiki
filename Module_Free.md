@@ -135,6 +135,19 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/freenew.html)
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | Default desktop application |
+| :black_square_button:      | :black_square_button:       | Can register filesystem |
+| :black_square_button:      | :black_square_button:       | Can deregister filesystem |
+| :black_square_button:      | :black_square_button:       | Can show free for filesystem |
+| :black_square_button:      | :black_square_button:       | Can show free for path |
+| :black_square_button:      | :black_square_button:       | Deregister filesystem closes open windows |
+| :black_square_button:      | :black_square_button:       | Internal support for ADFS |
+| :black_square_button:      | :black_square_button:       | Internal support for RamFS |
+| :black_square_button:      | :black_square_button:       | Internal support for SCSIFS |
+| :black_square_button:      | :black_square_button:       | Internal support for NetFS |
+| :black_square_button:      | :black_square_button:       | Internal support for NFS |
+| :black_square_button:      | :black_square_button:       | Internal support for PCCardFS |
+| :black_square_button:      | :black_square_button:       | Traps UpCallV to update windows |
+
 
 ### Commands
 
