@@ -511,11 +511,11 @@ gantt
     ...    : stub_none         , 1902, 1y
 
     section FontManager
-    ...    : investigate_none  , 1901, 1y
+    ✔      : investigate       , 1901, 1y
     ...    : stub_none         , 1902, 1y
 
     section Free
-    ...    : investigate_none  , 1901, 1y
+    ✔      : investigate       , 1901, 1y
     ...    : stub_none         , 1902, 1y
 
     section Freeway

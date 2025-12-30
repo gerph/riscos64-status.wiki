@@ -148,7 +148,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [ZLib](Module_ZLib)                      | C     | -         | Built     |
 | [PNG](Module_PNG)                       | C     | -         |           |
 | ROMFonts                  | Asm   |           |           |
-| [FontManager](Module_FontManager)               | Asm   |           |           |
+| [FontManager](Module_FontManager)               | Asm   | Investigate | Investigate |
 | [SuperSample](Module_SuperSample)               | Asm   |           |           |
 | [ImageFileConvert](Module_ImageFileConvert)          | C     | -         |           |
 | [CompressJPEG](Module_CompressJPEG)              | C     | -         |           |
@@ -222,7 +222,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [Filer](Module_Filer)                     | Asm/C |           |           |
 | [FilerSWIs](Module_FilerSWIs)                 | Asm   |           |           |
 | [Filer_Action](Module_Filer_Action)              | C     | -         |           |
-| [Free](Module_Free)                      | Asm   |           |           |
+| [Free](Module_Free)                      | Asm   | Investigate | Investigate |
 | [Pinboard](Module_Pinboard)                  | Asm   |           |           |
 | [ClipboardHolder](Module_ClipboardHolder)           | C     | -         |           |
 | [WindowScroll](Module_WindowScroll)              | C     | -         |           |
