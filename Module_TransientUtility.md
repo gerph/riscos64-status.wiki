@@ -101,9 +101,9 @@ gantt
 
 ### Completeness
 
-| Commands | Services | Vectors | TOTAL |
-| --- | --- | --- | --- |
-|  50.00% |  50.00% |  50.00% |  50.00% |
+| Functionality | Commands | Services | Vectors | TOTAL |
+| --- | --- | --- | --- | --- |
+|   0.00% |  50.00% |  50.00% |  50.00% |  16.67% |
 
 
 
@@ -125,8 +125,14 @@ gantt
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | Recognises utility header |
+| :black_square_button:      | :black_square_button:       | Rejects unheadered files (64-bit only) |
+| :black_square_button:      | :black_square_button:       | Rejects files for incorrect bitness |
+| :black_square_button:      | :black_square_button:       | Allocates space to run code |
+| :black_square_button:      | :black_square_button:       | Deallocates on code completion |
+| :black_square_button:      | :black_square_button:       | Ensures sufficient stack space |
 
-*None found*
+
 
 ### Commands
 

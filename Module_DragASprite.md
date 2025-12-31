@@ -103,9 +103,9 @@ gantt
 
 ### Completeness
 
-| SWIs | TOTAL |
-| --- | --- |
-|   0.00% |   0.00% |
+| Functionality | SWIs | TOTAL |
+| --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |
 
 
 
@@ -127,8 +127,17 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/dragasprite.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | Capture screen area |
+| :black_square_button:      | :black_square_button:       | Restore on redraw |
+| :black_square_button:      | :black_square_button:       | Draws new sprite over the captured area |
+| :black_square_button:      | :black_square_button:       | Sprite horizontal position honoured |
+| :black_square_button:      | :black_square_button:       | Sprite vertical position honoured |
+| :black_square_button:      | :black_square_button:       | Bounding box region honoured |
+| :black_square_button:      | :black_square_button:       | Bounding box to drag box |
+| :black_square_button:      | :black_square_button:       | Bounding box to pointer |
+| :black_square_button:      | :black_square_button:       | Drop shadow drawn |
+| :black_square_button:      | :black_square_button:       | Translucency |
 
-*None found*
 
 ### Commands
 

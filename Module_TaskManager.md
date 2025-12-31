@@ -130,8 +130,29 @@ gantt
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | Default desktop application |
-| :black_square_button:      | :black_square_button:       | Desktop filer icon |
-| :black_square_button:      | :black_square_button:       | License info |
+| :black_square_button:      | :black_square_button:       | Desktop control icon |
+| :black_square_button:      | :black_square_button:       | License info window |
+| :black_square_button:      | :black_square_button:       | Displays running tasks |
+| :black_square_button:      | :black_square_button:       | Displays memory usage for tasks |
+| :black_square_button:      | :black_square_button:       | Displays module tasks separately |
+| :black_square_button:      | :black_square_button:       | Tracks task initialisation and shutdown |
+| :black_square_button:      | :black_square_button:       | Performs desktop shutdown |
+| :black_square_button:      | :black_square_button:       | Displays next and free memory |
+| :black_square_button:      | :black_square_button:       | Displays dynamic area usage |
+| :black_square_button:      | :black_square_button:       | Tracks dynamic area creation and removal |
+| :black_square_button:      | :black_square_button:       | Tracks dynamic area resizes |
+| :black_square_button:      | :black_square_button:       | Handles TaskWindow hot key |
+| :black_square_button:      | :black_square_button:       | Handles Command prompt hot key |
+| :black_square_button:      | :black_square_button:       | Can quit applications |
+| :black_square_button:      | :black_square_button:       | Confirmation of shutdown is configurable |
+| :black_square_button:      | :black_square_button:       | Reboot option after shutdown |
+| :black_square_button:      | :black_square_button:       | Automated reboot after shutdown is supported |
+| :black_square_button:      | :black_square_button:       | Automated poweroff after shutdown is supported |
+| :black_square_button:      | :black_square_button:       | Displays OS version in info box |
+| :black_square_button:      | :black_square_button:       | Can launch !Configure |
+| :black_square_button:      | :black_square_button:       | Can issue `Wimp_StartTask` queued from outside desktop |
+| :black_square_button:      | :black_square_button:       | Can run commands from menu |
+
 
 ### Commands
 

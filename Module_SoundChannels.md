@@ -103,9 +103,9 @@ gantt
 
 ### Completeness
 
-| Commands | SWIs | Services | Uses Services | TOTAL |
-| --- | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+| Functionality | Commands | SWIs | Services | Uses Services | TOTAL |
+| --- | --- | --- | --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
 
@@ -128,8 +128,18 @@ gantt
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | Supports registration of multiple voices |
+| :black_square_button:      | :black_square_button:       | Supports mapping of voices to channels |
+| :black_square_button:      | :black_square_button:       | Issues service when `Sound_Control` issued |
+| :black_square_button:      | :black_square_button:       | Can enumerate installed voices |
+| :black_square_button:      | :black_square_button:       | Can enumerate channel mappings |
+| :black_square_button:      | :black_square_button:       | Registers with SoundDMA / SharedSound |
+| :black_square_button:      | :black_square_button:       | Calls mapped channel voices on fill |
+| :black_square_button:      | :black_square_button:       | Performs transformation of Log handler to Linear PCM |
+| :black_square_button:      | :black_square_button:       | Provides lookup table for log/linear translation |
+| :black_square_button:      | :black_square_button:       | Re-registers on SoundDMA start |
+| :black_square_button:      | :black_square_button:       | Issues service on start and shutdown |
 
-*None found*
 
 ### Commands
 

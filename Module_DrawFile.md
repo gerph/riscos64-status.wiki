@@ -138,6 +138,14 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/drawfile.html)
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :white_check_mark:      | :black_square_button:       | Image conversion |
+| :white_check_mark:      | :black_square_button:       | Render paths |
+| :white_check_mark:      | :black_square_button:       | Uses font tables |
+| :white_check_mark:      | :black_square_button:       | Render text |
+| :white_check_mark:      | :black_square_button:       | Render text areas |
+| :white_check_mark:      | :black_square_button:       | Render transformed text |
+| :white_check_mark:      | :black_square_button:       | External render unknown objects |
+| :white_check_mark:      | :black_square_button:       | Render object bounding boxes |
+| :white_check_mark:      | :black_square_button:       | Can calculate the bounding box |
 
 ### Commands
 

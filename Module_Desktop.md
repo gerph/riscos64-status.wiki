@@ -103,9 +103,9 @@ gantt
 
 ### Completeness
 
-| Commands | Uses Services | TOTAL |
-| --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |
+| Functionality | Commands | Uses Services | TOTAL |
+| --- | --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |   0.00% |
 
 
 
@@ -132,8 +132,9 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/desktop.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-
-*None found*
+| :black_square_button:      | :black_square_button:       | Draws banner on entry to desktop |
+| :black_square_button:      | :black_square_button:       | Supports compressed sprite area |
+| :black_square_button:      | :black_square_button:       | Launches standard apps by configuration |
 
 ### Commands
 

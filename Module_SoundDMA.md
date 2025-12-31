@@ -132,6 +132,16 @@ gantt
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | Hardware driver |
+| :black_square_button:      | :black_square_button:       | Issues service on start and shutdown |
+| :black_square_button:      | :black_square_button:       | Provides/calls Log handler |
+| :black_square_button:      | :black_square_button:       | Provides/calls Linear handler |
+| :black_square_button:      | :black_square_button:       | Provides/calls scheduler |
+| :black_square_button:      | :black_square_button:       | Enumerates provided sample rates |
+| :black_square_button:      | :black_square_button:       | Allows selection of sample rates |
+| :black_square_button:      | :black_square_button:       | Can disable sound |
+| :black_square_button:      | :black_square_button:       | Can route to speaker or jack |
+
+
 
 ### Commands
 

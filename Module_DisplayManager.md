@@ -127,6 +127,12 @@ gantt
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | Default desktop application |
+| :black_square_button:      | :black_square_button:       | Can select modes by string |
+| :black_square_button:      | :black_square_button:       | Menu of resolutions |
+| :black_square_button:      | :black_square_button:       | Divider between DARs |
+| :black_square_button:      | :black_square_button:       | Menu of depths |
+| :black_square_button:      | :black_square_button:       | Menu of refresh rates |
+| :black_square_button:      | :black_square_button:       | Greys impossible depths |
 
 ### Commands
 

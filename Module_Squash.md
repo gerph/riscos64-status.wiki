@@ -101,9 +101,9 @@ gantt
 
 ### Completeness
 
-| SWIs | TOTAL |
-| --- | --- |
-|   0.00% |   0.00% |
+| Functionality | SWIs | TOTAL |
+| --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |
 
 
 
@@ -126,8 +126,14 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/squash.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | Can compress data with fully specified output buffer |
+| :black_square_button:      | :black_square_button:       | Can compress data with small output buffer |
+| :black_square_button:      | :black_square_button:       | Can compress data with incomplete input data |
+| :black_square_button:      | :black_square_button:       | Can decompress data with fully specified output buffer |
+| :black_square_button:      | :black_square_button:       | Can decompress data with small output buffer |
+| :black_square_button:      | :black_square_button:       | Can decompress data with incomplete input data |
+| :black_square_button:      | :black_square_button:       | Reports corrupt data |
 
-*None found*
 
 ### Commands
 

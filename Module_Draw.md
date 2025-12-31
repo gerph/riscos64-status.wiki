@@ -131,6 +131,40 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/draw.html)
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | Graphics output |
+| :black_square_button:      | :black_square_button:       | Can thicken paths |
+| :black_square_button:      | :black_square_button:       | Can flatten paths |
+| :black_square_button:      | :black_square_button:       | Can create strokes paths |
+| :black_square_button:      | :black_square_button:       | Honours origin |
+| :black_square_button:      | :black_square_button:       | Honours graphics window |
+| :black_square_button:      | :black_square_button:       | Path: End (0) |
+| :black_square_button:      | :black_square_button:       | Path: Close with line (5) |
+| :black_square_button:      | :black_square_button:       | Path: Close with gap (4) |
+| :black_square_button:      | :black_square_button:       | Path: Move (2) |
+| :black_square_button:      | :black_square_button:       | Path: Move (no winding effects) (3) |
+| :black_square_button:      | :black_square_button:       | Path: Gap (7) |
+| :black_square_button:      | :black_square_button:       | Path: Line (8) |
+| :black_square_button:      | :black_square_button:       | Path: Bezier (6) |
+| :black_square_button:      | :black_square_button:       | Path: Continuation at new pointer (1) |
+| :black_square_button:      | :black_square_button:       | Dotted paths |
+| :black_square_button:      | :black_square_button:       | Line cap at start |
+| :black_square_button:      | :black_square_button:       | Line cap at end |
+| :black_square_button:      | :black_square_button:       | Line cap: Butt |
+| :black_square_button:      | :black_square_button:       | Line cap: Round |
+| :black_square_button:      | :black_square_button:       | Line cap: Square |
+| :black_square_button:      | :black_square_button:       | Line cap: Triangle |
+| :black_square_button:      | :black_square_button:       | Join: Mitre |
+| :black_square_button:      | :black_square_button:       | Join: Round |
+| :black_square_button:      | :black_square_button:       | Join: Bevelled |
+| :black_square_button:      | :black_square_button:       | Mitre limit honoured |
+| :black_square_button:      | :black_square_button:       | Winding: Even-odd |
+| :black_square_button:      | :black_square_button:       | Winding: Non-zero |
+| :black_square_button:      | :black_square_button:       | Winding: Positive |
+| :black_square_button:      | :black_square_button:       | Winding: Negative |
+| :black_square_button:      | :black_square_button:       | Fill non-boundary exterior |
+| :black_square_button:      | :black_square_button:       | Fill boundary exterior |
+| :black_square_button:      | :black_square_button:       | Fill non-boundary interior |
+| :black_square_button:      | :black_square_button:       | Fill boundary interior |
+| :black_square_button:      | :black_square_button:       | Matrix transform |
 
 ### Commands
 
