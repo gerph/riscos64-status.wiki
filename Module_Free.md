@@ -146,7 +146,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/freenew.html)
 | :arrow_forward:      | :black_square_button:       | Internal support for RamFS |
 | :arrow_forward:      | :black_square_button:       | Internal support for SCSIFS |
 | :arrow_forward:      | :black_square_button:       | Internal support for NetFS |
-| :black_square_button:      | :black_square_button:       | Internal support for NFS |
+| :arrow_forward:      | :black_square_button:       | Internal support for NFS |
 | :arrow_forward:      | :black_square_button:       | Internal support for PCCardFS |
 | :black_square_button:      | :black_square_button:       | Traps UpCallV to update windows |
 

@@ -79,7 +79,7 @@ in C.
 | [Free](Module_Free)                      | Desktop        | Internals |
 | [Filer](Module_Filer)                     | Desktop        | Internals |
 | [FilerSWIs](Module_FilerSWIs)                 | Desktop        | Functional |
-| Wimp:CommandWindow        | Desktop        | Internals |
+| [Wimp:CommandWindow](Module_WindowManager_CommandWindow)        | Desktop        | Internals |
 | [Wimp:IconRender](Module_WindowManager_IconRender)           | Desktop        | Internals |
 | Wimp:SpriteRender         | Desktop        | Internals |
 | Wimp:SpritePools          | Desktop        | Internals |

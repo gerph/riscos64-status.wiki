@@ -66,7 +66,7 @@ implementation (if any should even be produced).
 | Wimp:ErrorBox             | Desktop        | Functional |
 | Wimp:Pointer              | Desktop        | Functional |
 | Wimp:Tiling               | Desktop        | Functional |
-| Wimp:CommandWindow        | Desktop        | Functional |
+| [Wimp:CommandWindow](Module_WindowManager_CommandWindow)        | Desktop        | Functional |
 | [Wimp:Introspection](Module_WindowManager_Introspection)        | Desktop        | Functional |
 | Wimp:Startup              | Desktop        | Functional |
 | [Wimp:SWIs](Module_WindowManager_SWIs)                 | Desktop        | Functional |

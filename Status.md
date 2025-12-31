@@ -181,7 +181,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [RemotePrinterSupport](Module_RemotePrinterSupport)      | C     | -         | Built     |
 | RemotePrinterMessages     | Asm   |           |           |
 | [WindowManager](Module_WindowManager)             | Asm/C |           |           |
-| Wimp:CommandWindow        | Asm   |           |           |
+| [Wimp:CommandWindow](Module_WindowManager_CommandWindow)        | Asm   |           |           |
 | Wimp:ErrorBox             | Asm   |           |           |
 | [Wimp:Fonts](Module_WindowManager_Fonts)                | Asm   |           |           |
 | Wimp:IconBorders          | Asm/C |           |           |
