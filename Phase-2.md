@@ -319,7 +319,7 @@ gantt
 
     section Kernel:Introspection
     ✔      : investigate       , 1901, 1y
-    ...    : stub_none         , 1902, 1y
+    ✔      : stub              , 1902, 1y
 
     section Kernel:Mode
     ...    : investigate_none  , 1901, 1y

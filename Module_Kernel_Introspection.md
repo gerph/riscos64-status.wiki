@@ -87,10 +87,11 @@ gantt
 
     section Current status
     ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #2
     ✔      : investigate       , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #4
     ...    : prototype_expected    , 1903, 1y
@@ -106,7 +107,7 @@ gantt
 
 | Functionality | SWIs | Vectors | TOTAL |
 | --- | --- | --- | --- |
-|  25.00% | 100.00% |  50.00% |  31.75% |
+|  40.18% | 100.00% |  50.00% |  45.24% |
 
 
 
@@ -141,29 +142,29 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/)
 |----------|-----------|-----------|
 | :white_check_mark:      | :black_square_button:       | `OS_Byte 0` version |
 | :white_check_mark:      | :black_square_button:       | `OS_Byte 129, 0, 255` version |
-| :white_check_mark:      | :black_square_button:       | `OS_ReadSysInfo 0` (Configured Screen Size) stub|
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadSysInfo 0` (Configured Screen Size) stub|
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 0` (Configured Screen Size) |
-| :white_check_mark:      | :black_square_button:       | `OS_ReadSysInfo 1` (Configured Mode) stub|
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadSysInfo 1` (Configured Mode) stub|
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 1` (Configured Mode) |
-| :white_check_mark:      | :black_square_button:       | `OS_ReadSysInfo 2` (Chips And UniqueID) stub|
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadSysInfo 2` (Chips And UniqueID) stub|
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 2` (Chips And UniqueID) |
-| :white_check_mark:      | :black_square_button:       | `OS_ReadSysInfo 3` (IO Features) stub|
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadSysInfo 3` (IO Features) stub|
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 3` (IO Features) |
 | :white_check_mark:      | :black_square_button:       | `OS_ReadSysInfo 4` (Ethernet Address) stub|
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 4` (Ethernet Address) |
-| :white_check_mark:      | :black_square_button:       | `OS_ReadSysInfo 5` (Raw Unique ID) stub|
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadSysInfo 5` (Raw Unique ID) stub|
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 5` (Raw Unique ID) |
-| :white_check_mark:      | :black_square_button:       | `OS_ReadSysInfo 6` (Kernel Value) stub|
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadSysInfo 6` (Kernel Value) stub|
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 6` (Kernel Value) |
-| :white_check_mark:      | :black_square_button:       | `OS_ReadSysInfo 7` (Last Abort) stub|
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadSysInfo 7` (Last Abort) stub|
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 7` (Last Abort) |
-| :white_check_mark:      | :black_square_button:       | `OS_ReadSysInfo 8` (Platform Class) stub|
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadSysInfo 8` (Platform Class) stub|
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 8` (Platform Class) |
-| :white_check_mark:      | :black_square_button:       | `OS_ReadSysInfo 9` (ROM Information) stub|
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadSysInfo 9` (ROM Information) stub|
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 9` (ROM Information) |
-| :white_check_mark:      | :black_square_button:       | `OS_ReadSysInfo 10` (OS Version) stub|
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadSysInfo 10` (OS Version) stub|
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 10` (OS Version) |
-| :white_check_mark:      | :black_square_button:       | `OS_ReadSysInfo 11` (Debug Information) stub|
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadSysInfo 11` (Debug Information) stub|
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 11` (Debug Information) |
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 12` (Read Extended MachineId) stub|
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 12` (Read Extended MachineId) |
@@ -173,17 +174,17 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/)
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 14` (IIC) |
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 15` (EnumerateFooterEntries) stub|
 | :black_square_button:      | :black_square_button:       | `OS_ReadSysInfo 15` (EnumerateFooterEntries) |
-| :white_check_mark:      | :black_square_button:       | `OS_Memory 6` (Read Physical Table Size) stub |
+| :white_check_mark:      | :white_check_mark:       | `OS_Memory 6` (Read Physical Table Size) stub |
 | :black_square_button:      | :black_square_button:       | `OS_Memory 6` (Read Physical Table Size) |
-| :white_check_mark:      | :black_square_button:       | `OS_Memory 7` (Read Physical Table) stub |
+| :white_check_mark:      | :white_check_mark:       | `OS_Memory 7` (Read Physical Table) stub |
 | :black_square_button:      | :black_square_button:       | `OS_Memory 7` (Read Physical Table) |
-| :white_check_mark:      | :black_square_button:       | `OS_Memory 8` (Amounts) stub |
+| :white_check_mark:      | :white_check_mark:       | `OS_Memory 8` (Amounts) stub |
 | :black_square_button:      | :black_square_button:       | `OS_Memory 8` (Amounts) |
-| :white_check_mark:      | :black_square_button:       | `OS_Memory 9` (IO Space) stub |
+| :white_check_mark:      | :white_check_mark:       | `OS_Memory 9` (IO Space) stub |
 | :black_square_button:      | :black_square_button:       | `OS_Memory 9` (IO Space) |
 | :white_check_mark:      | :white_check_mark:       | `OS_PlatformFeatures 0` (code features) stub |
 | :black_square_button:      | :black_square_button:       | `OS_PlatformFeatures 0` (code features) |
-| :black_square_button:      | :black_square_button:       | `OS_PlatformFeatures 1` (MMU features) stub |
+| :white_check_mark:      | :white_check_mark:       | `OS_PlatformFeatures 1` (MMU features) stub |
 | :black_square_button:      | :black_square_button:       | `OS_PlatformFeatures 1` (MMU features) |
 | :white_check_mark:      | :white_check_mark:       | `OS_PlatformFeatures 33` (Cache features) stub |
 | :black_square_button:      | :black_square_button:       | `OS_PlatformFeatures 33` (Cache features) |
