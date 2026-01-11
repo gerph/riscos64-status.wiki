@@ -481,6 +481,6 @@ gantt
     ...    : stub_none         , 1902, 1y
 
     section Wimp:TextRender
-    ...    : investigate_none  , 1901, 1y
+    ✔      : investigate       , 1901, 1y
     ...    : stub_none         , 1902, 1y
 ```

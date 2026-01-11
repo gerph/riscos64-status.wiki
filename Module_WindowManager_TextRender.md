@@ -86,9 +86,10 @@ gantt
 
 
     section Current status
+    ✔      : investigate       , 1901, 1y
 
     section Phase #2
-    ...    : investigate_expected  , 1901, 1y
+    ✔      : investigate       , 1901, 1y
     ...    : stub_expected         , 1902, 1y
 
     section Phase #3
@@ -105,7 +106,7 @@ gantt
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |
+|  50.00% |   0.00% |  35.71% |
 
 
 
@@ -130,11 +131,13 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Text rendering |
-| :black_square_button:      | :black_square_button:       | Text sizing |
-| :black_square_button:      | :black_square_button:       | Text colouring |
-| :black_square_button:      | :black_square_button:       | Wimp$Font* honoured |
-| :black_square_button:      | :black_square_button:       | System font rendering |
+| :white_check_mark:      | :white_check_mark:       | Text rendering |
+| :white_check_mark:      | :white_check_mark:       | Text sizing |
+| :white_check_mark:      | :white_check_mark:       | Text colouring |
+| :black_square_button:      | :black_square_button:       | Text uses WimpSymbols font |
+| :white_check_mark:      | :white_check_mark:       | Wimp$Font* honoured |
+| :white_check_mark:      | :white_check_mark:       | System font rendering |
+| :black_square_button:      | :black_square_button:       | System font rendering with scaling |
 | :black_square_button:      | :black_square_button:       | Default font from NVRAM |
 | :black_square_button:      | :black_square_button:       | Truncate with ellipsis |
 | :black_square_button:      | :black_square_button:       | Read split point |
