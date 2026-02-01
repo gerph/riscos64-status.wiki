@@ -106,7 +106,7 @@ gantt
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|  50.00% |   0.00% |  35.71% |
+|  70.00% |   0.00% |  50.00% |
 
 
 
@@ -134,10 +134,10 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 | :white_check_mark:      | :white_check_mark:       | Text rendering |
 | :white_check_mark:      | :white_check_mark:       | Text sizing |
 | :white_check_mark:      | :white_check_mark:       | Text colouring |
-| :black_square_button:      | :black_square_button:       | Text uses WimpSymbols font |
+| :white_check_mark:      | :white_check_mark:       | Text uses WimpSymbols font |
 | :white_check_mark:      | :white_check_mark:       | Wimp$Font* honoured |
 | :white_check_mark:      | :white_check_mark:       | System font rendering |
-| :black_square_button:      | :black_square_button:       | System font rendering with scaling |
+| :white_check_mark:      | :white_check_mark:       | System font rendering with scaling |
 | :black_square_button:      | :black_square_button:       | Default font from NVRAM |
 | :black_square_button:      | :black_square_button:       | Truncate with ellipsis |
 | :black_square_button:      | :black_square_button:       | Read split point |
