@@ -106,7 +106,7 @@ gantt
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|  80.00% |   0.00% |  57.14% |
+|  77.27% |  25.00% |  63.33% |
 
 
 
@@ -140,7 +140,8 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 | :white_check_mark:      | :white_check_mark:       | System font rendering with scaling |
 | :white_check_mark:      | :white_check_mark:       | Default font from NVRAM |
 | :black_square_button:      | :black_square_button:       | Truncate with ellipsis |
-| :black_square_button:      | :black_square_button:       | Read split point |
+| :white_check_mark:      | :black_square_button:       | Read split point |
+| :black_square_button:      | :black_square_button:       | Handle right-to-left text |
 
 ### Commands
 
@@ -154,7 +155,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | `Wimp_TextColour` (&400F0) |
 | :black_square_button:      | :black_square_button:       | `Wimp_SetFontColours` (&400F3) |
-| :black_square_button:      | :black_square_button:       | `Wimp_TextOp` (&400F9) |
+| :white_check_mark:      | :white_check_mark:       | `Wimp_TextOp` (&400F9) |
 | :black_square_button:      | :black_square_button:       | `Wimp_ReadSysInfo 8` (&400F2) |
 
 
