@@ -111,7 +111,7 @@ gantt
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|  90.91% |  25.00% |  73.33% |
+|  90.91% | 100.00% |  93.33% |
 
 
 
@@ -158,10 +158,10 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Wimp_TextColour` (&400F0) |
-| :black_square_button:      | :black_square_button:       | `Wimp_SetFontColours` (&400F3) |
+| :white_check_mark:      | :white_check_mark:       | `Wimp_TextColour` (&400F0) |
+| :white_check_mark:      | :white_check_mark:       | `Wimp_SetFontColours` (&400F3) |
 | :white_check_mark:      | :white_check_mark:       | `Wimp_TextOp` (&400F9) |
-| :black_square_button:      | :black_square_button:       | `Wimp_ReadSysInfo 8` (&400F2) |
+| :white_check_mark:      | :white_check_mark:       | `Wimp_ReadSysInfo 8` (&400F2) |
 
 
 ### Services
