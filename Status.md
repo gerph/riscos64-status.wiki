@@ -199,7 +199,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | Wimp:Startup              | Asm   |           |           |
 | Wimp:TaskManagement       | Asm   |           |           |
 | [Wimp:Templates](Module_WindowManager_Templates)            | Asm   | Functional | Functional |
-| [Wimp:TextRender](Module_WindowManager_TextRender)           | Asm   | Investigate | Investigate |
+| [Wimp:TextRender](Module_WindowManager_TextRender)           | Asm   | Functional | Functional |
 | Wimp:Tiling               | Asm/C |           |           |
 | Wimp:WindowManagement     | Asm   |           |           |
 | Wimp:WindowRender         | Asm/C |           |           |

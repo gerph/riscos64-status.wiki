@@ -87,16 +87,21 @@ gantt
 
     section Current status
     ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
+    ✔      : functional        , 1906, 1y
 
     section Phase #2
     ✔      : investigate       , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #3
-    ...    : prototype_expected    , 1903, 1y
-    ...    : built_expected        , 1904, 1y
-    ...    : internals_expected    , 1905, 1y
-    ...    : functional_expected   , 1906, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
+    ✔      : functional        , 1906, 1y
 
 ```
 
@@ -106,7 +111,7 @@ gantt
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|  77.27% |  25.00% |  63.33% |
+|  90.91% |  25.00% |  73.33% |
 
 
 
@@ -139,8 +144,8 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 | :white_check_mark:      | :white_check_mark:       | System font rendering |
 | :white_check_mark:      | :white_check_mark:       | System font rendering with scaling |
 | :white_check_mark:      | :white_check_mark:       | Default font from NVRAM |
-| :black_square_button:      | :black_square_button:       | Truncate with ellipsis |
-| :white_check_mark:      | :black_square_button:       | Read split point |
+| :white_check_mark:      | :white_check_mark:       | Truncate with ellipsis |
+| :white_check_mark:      | :white_check_mark:       | Read split point |
 | :black_square_button:      | :black_square_button:       | Handle right-to-left text |
 
 ### Commands
