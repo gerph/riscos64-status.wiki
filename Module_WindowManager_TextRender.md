@@ -111,7 +111,7 @@ gantt
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|  90.91% | 100.00% |  93.33% |
+|  58.82% | 100.00% |  66.67% |
 
 
 
@@ -140,13 +140,20 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 | :white_check_mark:      | :white_check_mark:       | Text sizing |
 | :white_check_mark:      | :white_check_mark:       | Text colouring |
 | :white_check_mark:      | :white_check_mark:       | Text uses WimpSymbols font |
-| :white_check_mark:      | :white_check_mark:       | Wimp$Font* honoured |
+| :black_square_button:      | :black_square_button:       | Render flags: Bit 31: right justify |
+| :black_square_button:      | :black_square_button:       | Render flags: Bit 30: align baseline to system font |
+| :black_square_button:      | :black_square_button:       | Render flags: Bit 29: offsets within redraw window |
+| :black_square_button:      | :black_square_button:       | Render flags: Bit 28: centre vertically |
+| :black_square_button:      | :black_square_button:       | Sizing flags: Bit 31: coverage |
+| :white_check_mark:      | :white_check_mark:       | `Wimp$Font*` honoured |
 | :white_check_mark:      | :white_check_mark:       | System font rendering |
 | :white_check_mark:      | :white_check_mark:       | System font rendering with scaling |
 | :white_check_mark:      | :white_check_mark:       | Default font from NVRAM |
 | :white_check_mark:      | :white_check_mark:       | Truncate with ellipsis |
 | :white_check_mark:      | :white_check_mark:       | Read split point |
 | :black_square_button:      | :black_square_button:       | Handle right-to-left text |
+| :black_square_button:      | :black_square_button:       | Frees fonts on shutdown |
+
 
 ### Commands
 
