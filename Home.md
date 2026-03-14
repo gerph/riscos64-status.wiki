@@ -12,3 +12,6 @@
     * [Break down by stack](Stacks)
 * [Current status for all components in 32-bit/64-bit](Status)
 * [Progress converting modules to 64-bit](Progress)
+
+---
+* [Status posts](Updates)
