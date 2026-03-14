@@ -12,4 +12,7 @@
 * [Progress converting modules to 64-bit](Progress)
 * [Statistics](Statistics)
 * [Languages](Languages)
-* [Status posts](Updates)
+
+---
+
+* [News](Updates)
