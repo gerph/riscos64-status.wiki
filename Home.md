@@ -14,4 +14,4 @@
 * [Progress converting modules to 64-bit](Progress)
 
 ---
-* [Status posts](Updates)
+* [News posts](Updates)
