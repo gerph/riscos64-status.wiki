@@ -420,6 +420,9 @@ gantt
     Internals    : internals, 1903, 1y
     Functional   : functional, 1904, 1y
 
+    section Wimp:ValidationStrings
+    Internals    : internals, 1903, 1y
+
     section Wimp:WindowManagement
     Functional   : functional, 1904, 1y
 

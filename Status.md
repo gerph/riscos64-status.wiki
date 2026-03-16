@@ -201,6 +201,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [Wimp:Templates](Module_WindowManager_Templates)            | Asm   | Functional | Functional |
 | [Wimp:TextRender](Module_WindowManager_TextRender)           | Asm   | Functional | Functional |
 | Wimp:Tiling               | Asm/C |           |           |
+| Wimp:ValidationStrings    | Asm   |           |           |
 | Wimp:WindowManagement     | Asm   |           |           |
 | Wimp:WindowRender         | Asm/C |           |           |
 | Wimp:WindowStacking       | Asm   |           |           |

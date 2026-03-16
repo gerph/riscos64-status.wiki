@@ -1110,6 +1110,13 @@ gantt
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
 
+    section Wimp:ValidationStrings
+    ...    : investigate_none  , 1901, 1y
+    ...    : stub_none         , 1902, 1y
+    ...    : prototype_none    , 1903, 1y
+    ...    : built_none        , 1904, 1y
+    ...    : internals_none    , 1905, 1y
+
     section Wimp:WindowRender
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y

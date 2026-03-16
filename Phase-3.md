@@ -80,6 +80,7 @@ in C.
 | [Filer](Module_Filer)                     | Desktop        | Internals |
 | [FilerSWIs](Module_FilerSWIs)                 | Desktop        | Functional |
 | [Wimp:CommandWindow](Module_WindowManager_CommandWindow)        | Desktop        | Internals |
+| Wimp:ValidationStrings    | Desktop        | Internals |
 | [Wimp:IconRender](Module_WindowManager_IconRender)           | Desktop        | Internals |
 | Wimp:SpriteRender         | Desktop        | Internals |
 | Wimp:SpritePools          | Desktop        | Internals |
@@ -482,6 +483,13 @@ gantt
     ✔      : functional        , 1906, 1y
 
     section Wimp:Tiling
+    ...    : investigate_none  , 1901, 1y
+    ...    : stub_none         , 1902, 1y
+    ...    : prototype_none    , 1903, 1y
+    ...    : built_none        , 1904, 1y
+    ...    : internals_none    , 1905, 1y
+
+    section Wimp:ValidationStrings
     ...    : investigate_none  , 1901, 1y
     ...    : stub_none         , 1902, 1y
     ...    : prototype_none    , 1903, 1y

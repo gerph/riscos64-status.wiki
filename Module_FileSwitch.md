@@ -97,15 +97,16 @@ gantt
 
 ### Completeness
 
-| Commands | Services | Vectors | Uses Services | Uses UpCalls | TOTAL |
-| --- | --- | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+| Functionality | Commands | Services | Vectors | Uses Services | Uses UpCalls | TOTAL |
+| --- | --- | --- | --- | --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
 
 ## Documentation
 
-URL: [PRM](http://www.riscos.com/support/developers/prm/fileswitchnew.html)
+* URL: [PRM](http://www.riscos.com/support/developers/prm/fileswitch.html)
+* URL: [PRM](http://www.riscos.com/support/developers/prm/fileswitchnew.html)
 
 ## Discovered features
 
@@ -132,8 +133,90 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/fileswitchnew.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | Canonicalisation for `&`, `%`, `\` |
+| :black_square_button:      | :black_square_button:       | Path variable expansion |
+| :black_square_button:      | :black_square_button:       | Path variable expansion with `$` root |
+| :black_square_button:      | :black_square_button:       | `File$Path` file access |
+| :black_square_button:      | :black_square_button:       | Run calls for absolute |
+| :black_square_button:      | :black_square_button:       | Run calls for absolute checks AIF header|
+| :black_square_button:      | :black_square_button:       | Run calls for absolute: Compression services |
+| :black_square_button:      | :black_square_button:       | Run calls for utility |
+| :black_square_button:      | :black_square_button:       | Run calls for untyped |
+| :black_square_button:      | :black_square_button:       | Run calls for typed files |
+| :black_square_button:      | :black_square_button:       | Service announcements |
+| :black_square_button:      | :black_square_button:       | FS registration |
+| :black_square_button:      | :black_square_button:       | FS deregistration |
+| :black_square_button:      | :black_square_button:       | Public: Directory enumeration |
+| :black_square_button:      | :black_square_button:       | Public: Directory enumeration with wildcards |
+| :black_square_button:      | :black_square_button:       | FS: Directory enumeration |
+| :black_square_button:      | :black_square_button:       | Public: Object information |
+| :black_square_button:      | :black_square_button:       | Public: `*Info` date format from `Sys$DateFormat` |
+| :black_square_button:      | :black_square_button:       | Public: `*Cat` field width variable |
+| :black_square_button:      | :black_square_button:       | FS: Object information |
+| :black_square_button:      | :black_square_button:       | FS: `*Info`/`*Ex`/`*LEx` dispatch |
+| :black_square_button:      | :black_square_button:       | FS: `*FileInfo` dispatch |
+| :black_square_button:      | :black_square_button:       | FS: `*Cat`/`*LCat` dispatch |
+| :black_square_button:      | :black_square_button:       | FS: `*Cat`/`*LCat` dispatch |
+| :black_square_button:      | :black_square_button:       | Public: Open/close streams |
+| :black_square_button:      | :black_square_button:       | Public: Open directories |
+| :black_square_button:      | :black_square_button:       | Public: Open faulted for already open for write |
+| :black_square_button:      | :black_square_button:       | Public: Read byte/bytes |
+| :black_square_button:      | :black_square_button:       | Public: Write byte/bytes |
+| :black_square_button:      | :black_square_button:       | Public: Read/Set pointer |
+| :black_square_button:      | :black_square_button:       | Public: Read/Set extent |
+| :black_square_button:      | :black_square_button:       | Public: EOF check |
+| :black_square_button:      | :black_square_button:       | Public: SCB returned |
+| :black_square_button:      | :black_square_button:       | Public: Honour access on open files |
+| :black_square_button:      | :black_square_button:       | Public: Flush data |
+| :black_square_button:      | :black_square_button:       | Public: Upcalls on stream operations |
+| :black_square_button:      | :black_square_button:       | Public: Stream handle enumeration |
+| :black_square_button:      | :black_square_button:       | FS: Open/close streams |
+| :black_square_button:      | :black_square_button:       | FS: Read bytes buffered |
+| :black_square_button:      | :black_square_button:       | FS: Write bytes buffered |
+| :black_square_button:      | :black_square_button:       | FS: Read byte unbuffered |
+| :black_square_button:      | :black_square_button:       | FS: Write byte unbuffered |
+| :black_square_button:      | :black_square_button:       | FS: Read bytes unbuffered |
+| :black_square_button:      | :black_square_button:       | FS: Write bytes unbuffered |
+| :black_square_button:      | :black_square_button:       | FS: Read/Set pointer buffered |
+| :black_square_button:      | :black_square_button:       | FS: Read/Set pointer unbuffered |
+| :black_square_button:      | :black_square_button:       | FS: Read/Set extent buffered |
+| :black_square_button:      | :black_square_button:       | FS: Read/Set extent unbuffered |
+| :black_square_button:      | :black_square_button:       | FS: Flush data |
+| :black_square_button:      | :black_square_button:       | Public: Apply access attributes to file operations |
+| :black_square_button:      | :black_square_button:       | FS: Set file load/exec/attributes |
+| :black_square_button:      | :black_square_button:       | Public: Create file |
+| :black_square_button:      | :black_square_button:       | Public: Create directory |
+| :black_square_button:      | :black_square_button:       | Public: Delete file |
+| :black_square_button:      | :black_square_button:       | Public: Delete file faulted for open files|
+| :black_square_button:      | :black_square_button:       | FS: Create file |
+| :black_square_button:      | :black_square_button:       | FS: Create directory |
+| :black_square_button:      | :black_square_button:       | FS: Delete file |
+| :black_square_button:      | :black_square_button:       | FS: Upcalls on file operations |
+| :black_square_button:      | :black_square_button:       | Public: Load file to memory |
+| :black_square_button:      | :black_square_button:       | FS: Load file to memory |
+| :black_square_button:      | :black_square_button:       | FS: Load file to memory via open/read/close |
+| :black_square_button:      | :black_square_button:       | Public: Load file to memory synchronisation flag |
+| :black_square_button:      | :black_square_button:       | Public: Load file to memory for generic code |
+| :black_square_button:      | :black_square_button:       | Public: Load file with LoadType |
+| :black_square_button:      | :black_square_button:       | Public: Load file with LoadType |
+| :black_square_button:      | :black_square_button:       | Public: Save file from memory |
+| :black_square_button:      | :black_square_button:       | Public: Save file from memory with filetype |
+| :black_square_button:      | :black_square_button:       | FS: Save file from memory |
+| :black_square_button:      | :black_square_button:       | FS: Save file from memory via open/write/close |
+| :black_square_button:      | :black_square_button:       | Public: Change CSD/Lib/URD |
+| :black_square_button:      | :black_square_button:       | Public: Change CSD/Lib/URD sets variables |
+| :black_square_button:      | :black_square_button:       | Public: System variables updated on context changes |
+| :black_square_button:      | :black_square_button:       | Public: Rename across filesystems faulted |
+| :black_square_button:      | :black_square_button:       | FS: Rename files |
+| :black_square_button:      | :black_square_button:       | Public: Read/Set boot options |
+| :black_square_button:      | :black_square_button:       | Public: Boot from filesystem |
+| :black_square_button:      | :black_square_button:       | Public: Free space calls |
+| :black_square_button:      | :black_square_button:       | FS: Free space calls |
+| :black_square_button:      | :black_square_button:       | Public: Readonly filesystems |
+| :black_square_button:      | :black_square_button:       | Public: Interactive filesystems |
+| :black_square_button:      | :black_square_button:       | Public: Null length filenames |
 
-*None found*
+... and all the image FS extensions
 
 ### Commands
 
