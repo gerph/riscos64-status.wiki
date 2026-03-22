@@ -277,6 +277,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [LegacyBBC](Module_LegacyBBC)                 | Asm   |           |           |
 | [LegacyScreen](Module_LegacyScreen)              | Asm   |           |           |
 | [BBCEconet](Module_BBCEconet)                 | Asm   |           |           |
+| [Joystick](Module_Joystick)                  | Asm   | Prototype | Prototype |
 | [SpriteUtils](Module_SpriteUtils)               | Asm   | Stub<sup><a name="footnotereturn-16"></a>[note 8](#foodnote-spriteutils)</sup>  | Stub<sup><a name="footnotereturn-17"></a>[note 8](#foodnote-spriteutils)</sup>  |
 | [OwnerBanner](Module_OwnerBanner)               | Asm   | Functional<sup><a name="footnotereturn-18"></a>[note 7](#foodnote-ownerbanner)</sup>  | Functional<sup><a name="footnotereturn-19"></a>[note 7](#foodnote-ownerbanner)</sup>  |
 | [IRQUtils](Module_IRQUtils)                  | Asm   |           |           |

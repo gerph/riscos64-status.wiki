@@ -86,11 +86,14 @@ gantt
 
 
     section Current status
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
 
     section Phase #2
-    ...    : investigate_expected  , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
-    ...    : prototype_expected    , 1903, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
 
     section Phase #5
     ...    : built_expected        , 1904, 1y
@@ -105,7 +108,7 @@ gantt
 
 | SWIs | Vectors | Events | TOTAL |
 | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |
+|  33.33% |   0.00% |   0.00% |  20.00% |
 
 
 
@@ -142,7 +145,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/16bitjoystick.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Joystick_Read` (&43F40) |
+| :white_check_mark:      | :white_check_mark:       | `Joystick_Read` (&43F40) |
 | :black_square_button:      | :black_square_button:       | `Joystick_CalibrateTopRight` (&43F41) |
 | :black_square_button:      | :black_square_button:       | `Joystick_CalibrateBottomLeft` (&43F42) |
 
