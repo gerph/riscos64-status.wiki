@@ -231,7 +231,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [TaskWindow](Module_TaskWindow)                | Asm   |           |           |
 | [NetI](Module_NetI)                      | Asm   |           |           |
 | [NetFS](Module_NetFS)                     | Asm   |           |           |
-| [NetStatus](Module_NetStatus)                 | Asm   |           |           |
+| [NetStatus](Module_NetStatus)                 | Asm   | Functional | Functional |
 | [NetFiler](Module_NetFiler)                  | Asm   |           |           |
 | [NetPrint](Module_NetPrint)                  | Asm   |           |           |
 | [MbufManager](Module_MbufManager)               | Asm   |           |           |

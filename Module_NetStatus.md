@@ -86,14 +86,20 @@ gantt
 
 
     section Current status
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
+    ✔      : functional        , 1906, 1y
 
     section Phase #2
-    ...    : investigate_expected  , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
-    ...    : prototype_expected    , 1903, 1y
-    ...    : built_expected        , 1904, 1y
-    ...    : internals_expected    , 1905, 1y
-    ...    : functional_expected   , 1906, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
+    ✔      : functional        , 1906, 1y
 
 ```
 
@@ -103,7 +109,7 @@ gantt
 
 | Services | Vectors | TOTAL |
 | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |
+|   0.00% | 100.00% |  50.00% |
 
 
 
@@ -154,7 +160,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/netstatus.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `EconetV` |
+| :white_check_mark:      | :white_check_mark:       | `EconetV` |
 
 
 ### Events
