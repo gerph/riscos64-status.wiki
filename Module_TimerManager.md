@@ -86,11 +86,14 @@ gantt
 
 
     section Current status
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
 
     section Phase #1
-    ...    : investigate_expected  , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
-    ...    : prototype_expected    , 1903, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
     ...    : built_expected        , 1904, 1y
     ...    : internals_expected    , 1905, 1y
 
@@ -105,7 +108,7 @@ gantt
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |
+|   0.00% | 100.00% |  71.43% |
 
 
 
@@ -136,11 +139,11 @@ gantt
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `TimerManager_ReturnNumber` (&58B80) |
-| :black_square_button:      | :black_square_button:       | `TimerManager_Claim` (&58B81) |
-| :black_square_button:      | :black_square_button:       | `TimerManager_Release` (&58B82) |
-| :black_square_button:      | :black_square_button:       | `TimerManager_SetRate` (&58B83) |
-| :black_square_button:      | :black_square_button:       | `TimerManager_Convert` (&58B84) |
+| [x]      | :white_check_mark:       | `TimerManager_ReturnNumber` (&58B80) |
+| [x]      | :white_check_mark:       | `TimerManager_Claim` (&58B81) |
+| [x]      | :white_check_mark:       | `TimerManager_Release` (&58B82) |
+| [x]      | :white_check_mark:       | `TimerManager_SetRate` (&58B83) |
+| [x]      | :white_check_mark:       | `TimerManager_Convert` (&58B84) |
 
 
 ### Services

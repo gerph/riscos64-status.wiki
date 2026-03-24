@@ -51,7 +51,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | Kernel:Timers             | Asm   |               |               |
 | [UtilityModule](Module_UtilityModule)             | Asm   |               |               |
 | [IRQ](Module_IRQ)                       | Asm   |               |               |
-| [TimerManager](Module_TimerManager)              | Asm   |               |               |
+| [TimerManager](Module_TimerManager)              | Asm   | Prototype     | Prototype     |
 | [Podule](Module_Podule)                    | Asm   |               |               |
 | [IIC](Module_IIC)                       | Asm   | Stub          | Stub          |
 | [NVRAMHW](Module_NVRAMHW)                   | Asm   |               |               |
