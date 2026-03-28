@@ -54,7 +54,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [TimerManager](Module_TimerManager)              | Asm   | Prototype     | Prototype     |
 | [Podule](Module_Podule)                    | Asm   |               |               |
 | [IIC](Module_IIC)                       | Asm   | Stub          | Stub          |
-| [NVRAMHW](Module_NVRAMHW)                   | Asm   |               |               |
+| [NVRAMHW](Module_NVRAMHW)                   | Asm   | Prototype     | Prototype     |
 | [Conversions](Module_Conversions)               | Asm   | Complete      | Complete      |
 | [OSSWIs](Module_OSSWIs)                    | Asm   | Stub          | Stub          |
 | [EvaluateExpression](Module_EvaluateExpression)        | Asm   | Stub          | Stub          |

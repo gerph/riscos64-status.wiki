@@ -254,9 +254,9 @@ gantt
     ✔      : functional        , 1906, 1y
 
     section NVRAMHW
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
-    ...    : prototype_none    , 1903, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
 
     section OSCommands
     ✔      : investigate       , 1901, 1y

@@ -86,11 +86,14 @@ gantt
 
 
     section Current status
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
 
     section Phase #1
-    ...    : investigate_expected  , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
-    ...    : prototype_expected    , 1903, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
 
     section Phase #5
     ...    : built_expected        , 1904, 1y
@@ -105,7 +108,7 @@ gantt
 
 | Functionality | Vectors | TOTAL |
 | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |
+|  25.00% |  50.00% |  33.33% |
 
 
 
@@ -122,7 +125,8 @@ gantt
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Nvram |
+| :white_check_mark:      | :black_square_button:       | NVRAM prototype |
+| :black_square_button:      | :black_square_button:       | NVRAM hardware |
 
 ### Commands
 
@@ -147,7 +151,7 @@ gantt
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `NVRAMV` |
+| :white_check_mark:      | :black_square_button:       | `NVRAMV` |
 
 
 ### Events
