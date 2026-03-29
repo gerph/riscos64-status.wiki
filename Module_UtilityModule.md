@@ -86,10 +86,12 @@ gantt
 
 
     section Current status
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #1
-    ...    : investigate_expected  , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
     ...    : prototype_expected    , 1903, 1y
     ...    : built_expected        , 1904, 1y
     ...    : internals_expected    , 1905, 1y
@@ -103,7 +105,7 @@ gantt
 
 | Functionality | Commands | Services | TOTAL |
 | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |
+|  10.00% |   0.00% |   0.00% |   6.25% |
 
 
 
@@ -130,7 +132,7 @@ environment, triggered on entry of the module.
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Command line prompt shown with `CLI$Prompt` |
+| :white_check_mark:      | :black_square_button:       | Command line prompt shown with `CLI$Prompt` |
 | :black_square_button:      | :black_square_button:       | Errors are reported |
 | :black_square_button:      | :black_square_button:       | Exits are trapped |
 | :black_square_button:      | :black_square_button:       | Errors are trapped |
