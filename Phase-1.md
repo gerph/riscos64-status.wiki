@@ -357,8 +357,8 @@ gantt
     ✔      : stub              , 1902, 1y
 
     section VideoSW
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section VideoTTX
     ✔      : investigate       , 1901, 1y

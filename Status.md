@@ -69,12 +69,12 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [ReadLine](Module_ReadLine)                  | Asm   | Functional    | Internals<sup><a name="footnotereturn-0"></a>[note 1](#foodnote-1)</sup>  |
 | [CLIV](Module_CLIV)                      | Asm   |               |               |
 | [VideoTTX](Module_VideoTTX)                  | C     | -             | Built         |
-| [VideoSW](Module_VideoSW)                   | Asm   |               |           |
-| [VideoHWVIDC](Module_VideoHWVIDC)               | Asm   |               |           |
-| VideoHWVF                 | Asm   |               |           |
-| [VideoGuard](Module_VideoGuard)                | C     | Built         | Built     |
-| [OSCommands](Module_OSCommands)                | Asm   | Stub          | Stub      |
-| [FSCommands](Module_FSCommands)                | Asm   |               |           |
+| [VideoSW](Module_VideoSW)                   | Asm   | Stub          | Stub          |
+| [VideoHWVIDC](Module_VideoHWVIDC)               | Asm   |               |               |
+| VideoHWVF                 | Asm   |               |               |
+| [VideoGuard](Module_VideoGuard)                | C     | Built         | Built         |
+| [OSCommands](Module_OSCommands)                | Asm   | Stub          | Stub          |
+| [FSCommands](Module_FSCommands)                | Asm   |               |               |
 | [ModuleCommands](Module_ModuleCommands)            | Asm   | Functional<sup><a name="footnotereturn-1"></a>[note 2](#foodnote-cmungehelp)</sup>  | Functional<sup><a name="footnotereturn-2"></a>[note 2](#foodnote-cmungehelp)</sup>  |
 | [ARM](Module_ARM)                       | Asm   | Stub          | Stub<sup><a name="footnotereturn-3"></a>[note 5](#foodnote-arm)</sup>  |
 | [BufferManager](Module_BufferManager)             | Asm   | Stub          | Stub<sup><a name="footnotereturn-4"></a>[note 6](#foodnote-buffermanager)</sup>  |

@@ -86,10 +86,12 @@ gantt
 
 
     section Current status
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #1
-    ...    : investigate_expected  , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #2
     ...    : prototype_expected    , 1903, 1y
@@ -105,7 +107,7 @@ gantt
 
 | Functionality | Vectors | TOTAL |
 | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |
+|   0.00% |  50.00% |   2.38% |
 
 
 
@@ -122,7 +124,27 @@ gantt
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Video driver |
+| :black_square_button:      | :black_square_button:       | Text character caching |
+| :black_square_button:      | :black_square_button:       | Text rendering |
+| :black_square_button:      | :black_square_button:       | Text box clear |
+| :black_square_button:      | :black_square_button:       | Text cursor rendering |
+| :black_square_button:      | :black_square_button:       | Graphics base change |
+| :black_square_button:      | :black_square_button:       | Graphics rectangle |
+| :black_square_button:      | :black_square_button:       | Graphics triangle |
+| :black_square_button:      | :black_square_button:       | Graphics parallelogram |
+| :black_square_button:      | :black_square_button:       | Graphics block copy |
+| :black_square_button:      | :black_square_button:       | Graphics circle outline |
+| :black_square_button:      | :black_square_button:       | Graphics circle fill |
+| :black_square_button:      | :black_square_button:       | Graphics circle arc |
+| :black_square_button:      | :black_square_button:       | Graphics circle segment |
+| :black_square_button:      | :black_square_button:       | Graphics circle sector |
+| :black_square_button:      | :black_square_button:       | Graphics ellipse outline |
+| :black_square_button:      | :black_square_button:       | Graphics ellipse fill |
+| :black_square_button:      | :black_square_button:       | Graphics fill right |
+| :black_square_button:      | :black_square_button:       | Graphics fill left/right |
+| :black_square_button:      | :black_square_button:       | Graphics flood fill |
+| :black_square_button:      | :black_square_button:       | Graphics poly-HLine |
+
 
 ### Commands
 
@@ -144,10 +166,9 @@ gantt
 
 ### Vectors
 
-
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `VideoV` |
+| :white_check_mark:      | :black_square_button:       | `VideoV` |
 
 
 ### Events
