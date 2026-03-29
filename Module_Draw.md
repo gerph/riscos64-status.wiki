@@ -86,10 +86,12 @@ gantt
 
 
     section Current status
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #2
-    ...    : investigate_expected  , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #3
     ...    : prototype_expected    , 1903, 1y
@@ -105,7 +107,7 @@ gantt
 
 | Functionality | SWIs | Services | Vectors | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+|   0.00% |  50.00% |   0.00% |   0.00% |   0.00% |  14.55% |
 
 
 
@@ -130,6 +132,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/draw.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | Claims vector with R8 return |
 | :black_square_button:      | :black_square_button:       | Graphics output |
 | :black_square_button:      | :black_square_button:       | Can thicken paths |
 | :black_square_button:      | :black_square_button:       | Can flatten paths |
@@ -177,21 +180,21 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/draw.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Draw_ProcessPath` (&40700) |
+| :white_check_mark:      | :white_check_mark:       | `Draw_ProcessPath` (&40700) |
 | :black_square_button:      | :black_square_button:       | `Draw_ProcessPathFP` (&40701) |
-| :black_square_button:      | :black_square_button:       | `Draw_Fill` (&40702) |
+| :white_check_mark:      | :white_check_mark:       | `Draw_Fill` (&40702) |
 | :black_square_button:      | :black_square_button:       | `Draw_FillFP` (&40703) |
-| :black_square_button:      | :black_square_button:       | `Draw_Stroke` (&40704) |
+| :white_check_mark:      | :white_check_mark:       | `Draw_Stroke` (&40704) |
 | :black_square_button:      | :black_square_button:       | `Draw_StrokeFP` (&40705) |
-| :black_square_button:      | :black_square_button:       | `Draw_StrokePath` (&40706) |
+| :white_check_mark:      | :white_check_mark:       | `Draw_StrokePath` (&40706) |
 | :black_square_button:      | :black_square_button:       | `Draw_StrokePathFP` (&40707) |
-| :black_square_button:      | :black_square_button:       | `Draw_FlattenPath` (&40708) |
+| :white_check_mark:      | :white_check_mark:       | `Draw_FlattenPath` (&40708) |
 | :black_square_button:      | :black_square_button:       | `Draw_FlattenPathFP` (&40709) |
-| :black_square_button:      | :black_square_button:       | `Draw_TransformPath` (&4070A) |
+| :white_check_mark:      | :white_check_mark:       | `Draw_TransformPath` (&4070A) |
 | :black_square_button:      | :black_square_button:       | `Draw_TransformPathFP` (&4070B) |
-| :black_square_button:      | :black_square_button:       | `Draw_FillClipped` (&4070C) |
+| :white_check_mark:      | :white_check_mark:       | `Draw_FillClipped` (&4070C) |
 | :black_square_button:      | :black_square_button:       | `Draw_FillClippedFP` (&4070D) |
-| :black_square_button:      | :black_square_button:       | `Draw_StrokeClipped` (&4070E) |
+| :white_check_mark:      | :white_check_mark:       | `Draw_StrokeClipped` (&4070E) |
 | :black_square_button:      | :black_square_button:       | `Draw_StrokeClippedFP` (&4070F) |
 
 

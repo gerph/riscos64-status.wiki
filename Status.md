@@ -138,7 +138,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [DeviceFS](Module_DeviceFS)                  | Asm   |           |           |
 | [ParallelDeviceDriver](Module_ParallelDeviceDriver)      | Asm   |           |           |
 | [ColourTrans](Module_ColourTrans)               | Asm   |           |           |
-| [Draw](Module_Draw)                      | Asm   |           |           |
+| [Draw](Module_Draw)                      | Asm   | Stub      | Stub      |
 | [SpriteExtend](Module_SpriteExtend)              | Asm/C |           |           |
 | [ColourMap](Module_ColourMap)                 | C     | -         |           |
 | [BlendTable](Module_BlendTable)                | C     | -         | Built     |

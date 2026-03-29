@@ -105,9 +105,9 @@ gantt
 
 ### Completeness
 
-| Commands | TOTAL |
-| --- | --- |
-|   0.00% |   0.00% |
+| Functionality | Commands | TOTAL |
+| --- | --- | --- |
+|   0.00% |  50.00% |  25.00% |
 
 
 
@@ -126,6 +126,8 @@ gantt
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | Changing cache state |
+| :black_square_button:      | :black_square_button:       | Configurable cache state |
 
 *None found*
 
@@ -134,7 +136,7 @@ gantt
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `*Cache` (on and off) |
+| :white_check_mark:      | :white_check_mark:       | `*Cache` (on and off) |
 | :black_square_button:      | :black_square_button:       | `*Configure Cache` |
 
 
