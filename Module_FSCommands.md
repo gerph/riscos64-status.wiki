@@ -86,14 +86,20 @@ gantt
 
 
     section Current status
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
+    ✔      : functional        , 1906, 1y
 
     section Phase #1
-    ...    : investigate_expected  , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
-    ...    : prototype_expected    , 1903, 1y
-    ...    : built_expected        , 1904, 1y
-    ...    : internals_expected    , 1905, 1y
-    ...    : functional_expected   , 1906, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
+    ✔      : functional        , 1906, 1y
 
 ```
 
@@ -103,7 +109,7 @@ gantt
 
 | Commands | TOTAL |
 | --- | --- |
-|   0.00% |   0.00% |
+|  95.24% |  95.24% |
 
 
 
@@ -133,22 +139,53 @@ gantt
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `*Append` |
-| :black_square_button:      | :black_square_button:       | `*Build` |
-| :black_square_button:      | :black_square_button:       | `*Close` |
-| :black_square_button:      | :black_square_button:       | `*Create` |
-| :black_square_button:      | :black_square_button:       | `*Delete` |
-| :black_square_button:      | :black_square_button:       | `*Dump` |
-| :black_square_button:      | :black_square_button:       | `*Exec` |
-| :black_square_button:      | :black_square_button:       | `*List` |
-| :black_square_button:      | :black_square_button:       | `*Load` |
+| :white_check_mark:      | :white_check_mark:       | `*Append` |
+| :white_check_mark:      | :white_check_mark:       | `*Build` |
+| :white_check_mark:      | :white_check_mark:       | `*Close` |
+| :white_check_mark:      | :white_check_mark:       | `*Create` |
+| :white_check_mark:      | :white_check_mark:       | `*Delete` |
+| :white_check_mark:      | :white_check_mark:       | `*Dump` |
+| :white_check_mark:      | :white_check_mark:       | `*Exec` |
+| :white_check_mark:      | :white_check_mark:       | `*List` |
+| :white_check_mark:      | :white_check_mark:       | `*Load` |
 | :black_square_button:      | :black_square_button:       | `*Opt` |
-| :black_square_button:      | :black_square_button:       | `*Print` |
-| :black_square_button:      | :black_square_button:       | `*Remove` |
-| :black_square_button:      | :black_square_button:       | `*Save` |
-| :black_square_button:      | :black_square_button:       | `*Spool` |
-| :black_square_button:      | :black_square_button:       | `*SpoolOn` |
-| :black_square_button:      | :black_square_button:       | `*Type` |
+| :white_check_mark:      | :white_check_mark:       | `*Print` |
+| :white_check_mark:      | :white_check_mark:       | `*Remove` |
+| :white_check_mark:      | :white_check_mark:       | `*Save` |
+| :white_check_mark:      | :white_check_mark:       | `*Spool` |
+| :white_check_mark:      | :white_check_mark:       | `*SpoolOn` |
+| :white_check_mark:      | :white_check_mark:       | `*Type` |
+| :black_square_button:      | :black_square_button:       | `*Help OpenFiles` |
+
+Additional commands, which were in FileSwitch:
+
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :white_check_mark:      | :white_check_mark:       | `*Cat` |
+| :white_check_mark:      | :white_check_mark:       | `*LCat` |
+| :white_check_mark:      | :white_check_mark:       | `*Ex` |
+| :white_check_mark:      | :white_check_mark:       | `*LEx` |
+| :white_check_mark:      | :white_check_mark:       | `*Info` |
+| :white_check_mark:      | :white_check_mark:       | `*FileInfo` |
+| :white_check_mark:      | :white_check_mark:       | `*Dir` |
+| :white_check_mark:      | :white_check_mark:       | `*Back` |
+| :white_check_mark:      | :white_check_mark:       | `*Up` |
+| :white_check_mark:      | :white_check_mark:       | `*CDir` |
+| :white_check_mark:      | :white_check_mark:       | `*URD` |
+| :white_check_mark:      | :white_check_mark:       | `*Lib` |
+| :white_check_mark:      | :white_check_mark:       | `*SetType` |
+| :white_check_mark:      | :white_check_mark:       | `*Run` |
+| :white_check_mark:      | :white_check_mark:       | `*Rename` |
+| :white_check_mark:      | :white_check_mark:       | `*NoDir` |
+| :white_check_mark:      | :white_check_mark:       | `*NoURD` |
+| :white_check_mark:      | :white_check_mark:       | `*NoLib` |
+| :white_check_mark:      | :white_check_mark:       | `*Access` |
+| :white_check_mark:      | :white_check_mark:       | `*Stamp` |
+| :white_check_mark:      | :white_check_mark:       | `*Copy` |
+| :white_check_mark:      | :white_check_mark:       | `*Count` |
+| :white_check_mark:      | :white_check_mark:       | `*Wipe` |
+| :white_check_mark:      | :white_check_mark:       | `*EnumDir` |
+| :white_check_mark:      | :white_check_mark:       | `*Free` |
 
 
 ### SWIs
