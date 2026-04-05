@@ -49,7 +49,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | Kernel:Mode               | Asm   |               |               |
 | Kernel:IRQs               | Asm   |               |               |
 | Kernel:Timers             | Asm   |               |               |
-| [UtilityModule](Module_UtilityModule)             | Asm   | Stub          | Stub          |
+| [UtilityModule](Module_UtilityModule)             | Asm   | Functional    | Internals     |
 | [IRQ](Module_IRQ)                       | Asm   |               |               |
 | [TimerManager](Module_TimerManager)              | Asm   | Prototype     | Prototype     |
 | [Podule](Module_Podule)                    | Asm   |               |               |
@@ -148,7 +148,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [ZLib](Module_ZLib)                      | C     | -         | Built     |
 | [PNG](Module_PNG)                       | C     | -         |           |
 | ROMFonts                  | Asm   |           |           |
-| [FontManager](Module_FontManager)               | Asm   | Investigate | Investigate |
+| [FontManager](Module_FontManager)               | Asm   | Stub      | Stub      |
 | [SuperSample](Module_SuperSample)               | Asm   |           |           |
 | [ImageFileConvert](Module_ImageFileConvert)          | C     | -         |           |
 | [CompressJPEG](Module_CompressJPEG)              | C     | -         |           |

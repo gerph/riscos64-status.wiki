@@ -88,13 +88,16 @@ gantt
     section Current status
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
 
     section Phase #1
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
-    ...    : prototype_expected    , 1903, 1y
-    ...    : built_expected        , 1904, 1y
-    ...    : internals_expected    , 1905, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
     ...    : functional_expected   , 1906, 1y
 
 ```
@@ -105,7 +108,7 @@ gantt
 
 | Functionality | Commands | Services | TOTAL |
 | --- | --- | --- | --- |
-|  10.00% |   0.00% |   0.00% |   6.25% |
+|  50.00% |  50.00% |   0.00% |  37.50% |
 
 
 
@@ -133,10 +136,10 @@ environment, triggered on entry of the module.
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :white_check_mark:      | :black_square_button:       | Command line prompt shown with `CLI$Prompt` |
-| :black_square_button:      | :black_square_button:       | Errors are reported |
-| :black_square_button:      | :black_square_button:       | Exits are trapped |
-| :black_square_button:      | :black_square_button:       | Errors are trapped |
-| :black_square_button:      | :black_square_button:       | Aborts are trapped |
+| :white_check_mark:      | :black_square_button:       | Errors are reported |
+| :white_check_mark:      | :black_square_button:       | Exits are trapped |
+| :white_check_mark:      | :black_square_button:       | Errors are trapped |
+| :white_check_mark:      | :black_square_button:       | Aborts are trapped |
 
 
 ### Commands
@@ -144,7 +147,7 @@ environment, triggered on entry of the module.
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `*GOS` |
+| :white_check_mark:      | :black_square_button:       | `*GOS` |
 
 
 ### SWIs

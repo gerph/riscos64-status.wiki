@@ -87,10 +87,11 @@ gantt
 
     section Current status
     ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #2
     ✔      : investigate       , 1901, 1y
-    ...    : stub_expected         , 1902, 1y
+    ✔      : stub              , 1902, 1y
 
     section Phase #3
     ...    : prototype_expected    , 1903, 1y
@@ -139,6 +140,20 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/fontmanager.html)
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | Graphics extension |
 | :black_square_button:      | :black_square_button:       | Graphics output |
+| :black_square_button:      | :black_square_button:       | Understands font qualifiers |
+| :black_square_button:      | :black_square_button:       | Parses Paint control sequences |
+| :black_square_button:      | :black_square_button:       | Executes Paint control sequences |
+| :black_square_button:      | :black_square_button:       | Supports current font |
+| :black_square_button:      | :black_square_button:       | Caches font bitmaps |
+| :black_square_button:      | :black_square_button:       | Sizing strings |
+| :black_square_button:      | :black_square_button:       | Matrix rendering |
+| :black_square_button:      | :black_square_button:       | Matrix sizing |
+| :black_square_button:      | :black_square_button:       | Reads RISC OS fonts |
+| :black_square_button:      | :black_square_button:       | Creates font menus |
+| :black_square_button:      | :black_square_button:       | Decodes font menus |
+| :black_square_button:      | :black_square_button:       | Convert font path to draw paths |
+| :black_square_button:      | :black_square_button:       | Font caret rendering |
+
 
 ### Commands
 
