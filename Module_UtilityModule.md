@@ -91,6 +91,7 @@ gantt
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
+    ✔      : functional        , 1906, 1y
 
     section Phase #1
     ✔      : investigate       , 1901, 1y
@@ -98,7 +99,7 @@ gantt
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
-    ...    : functional_expected   , 1906, 1y
+    ✔      : functional        , 1906, 1y
 
 ```
 
@@ -108,7 +109,7 @@ gantt
 
 | Functionality | Commands | Services | TOTAL |
 | --- | --- | --- | --- |
-|  50.00% |  50.00% |   0.00% |  37.50% |
+| 100.00% | 100.00% |   0.00% |  75.00% |
 
 
 
@@ -135,11 +136,11 @@ environment, triggered on entry of the module.
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | Command line prompt shown with `CLI$Prompt` |
-| :white_check_mark:      | :black_square_button:       | Errors are reported |
-| :white_check_mark:      | :black_square_button:       | Exits are trapped |
-| :white_check_mark:      | :black_square_button:       | Errors are trapped |
-| :white_check_mark:      | :black_square_button:       | Aborts are trapped |
+| :white_check_mark:      | :white_check_mark:       | Command line prompt shown with `CLI$Prompt` |
+| :white_check_mark:      | :white_check_mark:       | Errors are reported |
+| :white_check_mark:      | :white_check_mark:       | Exits are trapped |
+| :white_check_mark:      | :white_check_mark:       | Errors are trapped |
+| :white_check_mark:      | :white_check_mark:       | Aborts are trapped |
 
 
 ### Commands
@@ -147,7 +148,7 @@ environment, triggered on entry of the module.
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | `*GOS` |
+| :white_check_mark:      | :white_check_mark:       | `*GOS` |
 
 
 ### SWIs

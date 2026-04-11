@@ -49,7 +49,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | Kernel:Mode               | Asm   |               |               |
 | Kernel:IRQs               | Asm   |               |               |
 | Kernel:Timers             | Asm   |               |               |
-| [UtilityModule](Module_UtilityModule)             | Asm   | Functional    | Internals     |
+| [UtilityModule](Module_UtilityModule)             | Asm   | Functional    | Functional    |
 | [IRQ](Module_IRQ)                       | Asm   |               |               |
 | [TimerManager](Module_TimerManager)              | Asm   | Prototype     | Prototype     |
 | [Podule](Module_Podule)                    | Asm   |               |               |
