@@ -350,9 +350,9 @@ gantt
     ...    : internals_none    , 1905, 1y
 
     section OSSWIs
-    ...    : prototype_none    , 1903, 1y
-    ...    : built_none        , 1904, 1y
-    ...    : internals_none    , 1905, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
     ...    : functional_none   , 1906, 1y
 
     section PipeFS

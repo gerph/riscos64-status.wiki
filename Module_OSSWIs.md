@@ -88,15 +88,18 @@ gantt
     section Current status
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
 
     section Phase #2
     ✔      : investigate       , 1901, 1y
     ✔      : stub              , 1902, 1y
 
     section Phase #3
-    ...    : prototype_expected    , 1903, 1y
-    ...    : built_expected        , 1904, 1y
-    ...    : internals_expected    , 1905, 1y
+    ✔      : prototype         , 1903, 1y
+    ✔      : built             , 1904, 1y
+    ✔      : internals         , 1905, 1y
     ...    : functional_expected   , 1906, 1y
 
 ```
@@ -107,7 +110,7 @@ gantt
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|  22.22% |  22.22% |  22.22% |
+|  45.45% |  22.22% |  40.48% |
 
 
 
@@ -140,13 +143,12 @@ gantt
 | :black_square_button:      | :black_square_button:       | `OS_HeapSort` constructs object array and sorts|
 | :white_check_mark:      | :white_check_mark:       | `OS_HeapSort32` constructs object array |
 | :black_square_button:      | :black_square_button:       | `OS_HeapSort32` sorts object array |
-| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` wraps text |
-| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` handles hard space |
-| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` uses current window width |
-| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` handles parameter string |
-| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` handles user dictionaries |
+| :white_check_mark:      | :white_check_mark:       | `OS_PrettyPrint` wraps text |
+| :white_check_mark:      | :white_check_mark:       | `OS_PrettyPrint` handles hard space |
+| :white_check_mark:      | :white_check_mark:       | `OS_PrettyPrint` uses current window width |
+| :white_check_mark:      | :white_check_mark:       | `OS_PrettyPrint` handles parameter string |
+| :white_check_mark:      | :white_check_mark:       | `OS_PrettyPrint` handles user dictionaries |
 | :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` uses MOS dictionary |
-| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` can read MOS dictionary |
 | :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` can read MOS dictionary |
 | :black_square_button:      | :black_square_button:       | `OS_ReadArgs` handles named switches |
 | :black_square_button:      | :black_square_button:       | `OS_ReadArgs` A flag (always supplied) |
@@ -155,10 +157,10 @@ gantt
 | :black_square_button:      | :black_square_button:       | `OS_ReadArgs` S flag (boolean switch) |
 | :black_square_button:      | :black_square_button:       | `OS_ReadArgs` G flag (GSTrans) |
 | :black_square_button:      | :black_square_button:       | `OS_ReadArgs` handles quoted strings |
-| :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs` handles `%<number>` |
-| :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs` handles `%*<number>` |
-| :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs` appended unused arguments |
-| :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs` handles quoted strings |
+| [x]      | :white_check_mark:       | `OS_SubstituteArgs` handles `%<number>` |
+| [x]      | :white_check_mark:       | `OS_SubstituteArgs` handles `%*<number>` |
+| [x]      | :white_check_mark:       | `OS_SubstituteArgs` appended unused arguments |
+| [x]      | :white_check_mark:       | `OS_SubstituteArgs` handles quoted strings |
 | :white_check_mark:      | :white_check_mark:       | `OS_CRC` calculates correct checksums compared to Classic |
 | :black_square_button:      | :black_square_button:       | `OS_CRC` handles positive increments other than 1 |
 | :black_square_button:      | :black_square_button:       | `OS_CRC` handles negative increments |

@@ -56,8 +56,8 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [IIC](Module_IIC)                       | Asm   | Stub          | Stub          |
 | [NVRAMHW](Module_NVRAMHW)                   | Asm   | Prototype     | Prototype     |
 | [Conversions](Module_Conversions)               | Asm   | Complete      | Complete      |
-| [OSSWIs](Module_OSSWIs)                    | Asm   | Stub          | Stub          |
-| [EvaluateExpression](Module_EvaluateExpression)        | Asm   | Stub          | Stub          |
+| [OSSWIs](Module_OSSWIs)                    | Asm   | Internals     | Internals     |
+| [EvaluateExpression](Module_EvaluateExpression)        | Asm   | Internals     | Internals     |
 | [SystemVars](Module_SystemVars)                | Asm   | Automated     | Automated     |
 | [FileTypes](Module_FileTypes)                 | Asm   | Complete      | Complete      |
 | [FPEmulator](Module_FPEmulator)                | Asm   |               |               |
