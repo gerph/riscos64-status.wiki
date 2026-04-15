@@ -91,6 +91,7 @@ gantt
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
+    ✔      : functional        , 1906, 1y
 
     section Phase #2
     ✔      : investigate       , 1901, 1y
@@ -100,7 +101,7 @@ gantt
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
-    ...    : functional_expected   , 1906, 1y
+    ✔      : functional        , 1906, 1y
 
 ```
 
@@ -110,7 +111,7 @@ gantt
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|  45.45% |  22.22% |  40.48% |
+|  66.67% |  55.56% |  64.29% |
 
 
 
@@ -150,13 +151,13 @@ gantt
 | :white_check_mark:      | :white_check_mark:       | `OS_PrettyPrint` handles user dictionaries |
 | :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` uses MOS dictionary |
 | :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` can read MOS dictionary |
-| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` handles named switches |
-| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` A flag (always supplied) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` K flag (keyword must be given) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` E flag (evaluate expression) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` S flag (boolean switch) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` G flag (GSTrans) |
-| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` handles quoted strings |
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadArgs` handles named switches |
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadArgs` A flag (always supplied) |
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadArgs` K flag (keyword must be given) |
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadArgs` E flag (evaluate expression) |
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadArgs` S flag (boolean switch) |
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadArgs` G flag (GSTrans) |
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadArgs` handles quoted strings |
 | [x]      | :white_check_mark:       | `OS_SubstituteArgs` handles `%<number>` |
 | [x]      | :white_check_mark:       | `OS_SubstituteArgs` handles `%*<number>` |
 | [x]      | :white_check_mark:       | `OS_SubstituteArgs` appended unused arguments |
@@ -180,10 +181,10 @@ gantt
 | :white_check_mark:      | :white_check_mark:       | `OS_CRC` |
 | :arrow_forward:      | :arrow_forward:       | `OS_HeapSort` |
 | :arrow_forward:      | :arrow_forward:       | `OS_HeapSort32` |
-| :black_square_button:      | :black_square_button:       | `OS_PrettyPrint` |
-| :black_square_button:      | :black_square_button:       | `OS_ReadArgs` |
-| :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs` |
-| :black_square_button:      | :black_square_button:       | `OS_SubstituteArgs32` |
+| :arrow_forward:      | :arrow_forward:       | `OS_PrettyPrint` |
+| :white_check_mark:      | :white_check_mark:       | `OS_ReadArgs` |
+| :white_check_mark:      | :white_check_mark:       | `OS_SubstituteArgs` |
+| :white_check_mark:      | :white_check_mark:       | `OS_SubstituteArgs32` |
 | :white_check_mark:      | :white_check_mark:       | `OS_ReadRAMFSLimits` |
 
 
