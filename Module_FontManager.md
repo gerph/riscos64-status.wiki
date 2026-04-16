@@ -140,19 +140,54 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/fontmanager.html)
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | Graphics extension |
 | :black_square_button:      | :black_square_button:       | Graphics output |
+| :black_square_button:      | :black_square_button:       | Anti-aliased rendering (up to 16 shades) |
+| :black_square_button:      | :black_square_button:       | Sub-pixel positioning |
+| :black_square_button:      | :black_square_button:       | Internal millipoint precision (1/72000 inch) |
 | :black_square_button:      | :black_square_button:       | Understands font qualifiers |
+| :black_square_button:      | :black_square_button:       | Supports Encodings |
 | :black_square_button:      | :black_square_button:       | Parses Paint control sequences |
 | :black_square_button:      | :black_square_button:       | Executes Paint control sequences |
-| :black_square_button:      | :black_square_button:       | Supports current font |
+| :black_square_button:      | :black_square_button:       | Control: Move (9) |
+| :black_square_button:      | :black_square_button:       | Control: Move (11) |
+| :black_square_button:      | :black_square_button:       | Control: Matrix (27) |
+| :black_square_button:      | :black_square_button:       | Control: Matrix (28) |
+| :black_square_button:      | :black_square_button:       | Control: GCOL (17) |
+| :black_square_button:      | :black_square_button:       | Control: GCOL (18) |
+| :black_square_button:      | :black_square_button:       | Control: RGB (19) |
+| :black_square_button:      | :black_square_button:       | Control: Comment (21) |
+| :black_square_button:      | :black_square_button:       | Control: Underline (25) |
+| :black_square_button:      | :black_square_button:       | Control: Font (26) |
+| :black_square_button:      | :black_square_button:       | Supports current font on SWI bits |
 | :black_square_button:      | :black_square_button:       | Caches font bitmaps |
+| :black_square_button:      | :black_square_button:       | Future RGB after sizing |
+| :black_square_button:      | :black_square_button:       | Future font after sizing |
 | :black_square_button:      | :black_square_button:       | Sizing strings |
-| :black_square_button:      | :black_square_button:       | Matrix rendering |
-| :black_square_button:      | :black_square_button:       | Matrix sizing |
+| :black_square_button:      | :black_square_button:       | Sizing: Covered area |
+| :black_square_button:      | :black_square_button:       | Sizing: Ending baseline |
+| :black_square_button:      | :black_square_button:       | Sizing: Use OS units |
+| :black_square_button:      | :black_square_button:       | Sizing: Use matrix |
+| :black_square_button:      | :black_square_button:       | Sizing: Return matrix |
+| :black_square_button:      | :black_square_button:       | Sizing: For caret position |
+| :black_square_button:      | :black_square_button:       | Line split point calculation |
+| :black_square_button:      | :black_square_button:       | Render: Matrix |
+| :black_square_button:      | :black_square_button:       | Render: Clipped |
+| :black_square_button:      | :black_square_button:       | Render: Justified |
+| :black_square_button:      | :black_square_button:       | Render: Rubout |
+| :black_square_button:      | :black_square_button:       | Render: Kerning |
+| :black_square_button:      | :black_square_button:       | Render: Writing direction |
+| :black_square_button:      | :black_square_button:       | Render: Use OS units |
+| :black_square_button:      | :black_square_button:       | ListFonts enumeration |
 | :black_square_button:      | :black_square_button:       | Reads RISC OS fonts |
+| :black_square_button:      | :black_square_button:       | Supports outline fonts |
+| :black_square_button:      | :black_square_button:       | Supports bitmap fonts |
 | :black_square_button:      | :black_square_button:       | Creates font menus |
 | :black_square_button:      | :black_square_button:       | Decodes font menus |
 | :black_square_button:      | :black_square_button:       | Convert font path to draw paths |
+| :black_square_button:      | :black_square_button:       | Font redirection to memory (Draw format) |
 | :black_square_button:      | :black_square_button:       | Font caret rendering |
+| :black_square_button:      | :black_square_button:       | Character bounding box calculations |
+| :black_square_button:      | :black_square_button:       | String bounding box calculations |
+| :black_square_button:      | :black_square_button:       | Supports font substitution |
 
 
 ### Commands
@@ -166,9 +201,11 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/fontmanager.html)
 | :black_square_button:      | :black_square_button:       | `*Configure FontMax3` |
 | :black_square_button:      | :black_square_button:       | `*Configure FontMax4` |
 | :black_square_button:      | :black_square_button:       | `*Configure FontMax5` |
+| :black_square_button:      | :black_square_button:       | `*Configure FontSize` |
 | :black_square_button:      | :black_square_button:       | `*FontCat` |
 | :black_square_button:      | :black_square_button:       | `*FontInstall` |
 | :black_square_button:      | :black_square_button:       | `*FontLibrary` |
+| :black_square_button:      | :black_square_button:       | `*FontList` |
 | :black_square_button:      | :black_square_button:       | `*FontRemove` |
 | :black_square_button:      | :black_square_button:       | `*LoadFontCache` |
 | :black_square_button:      | :black_square_button:       | `*SaveFontCache` |

@@ -105,9 +105,9 @@ gantt
 
 ### Completeness
 
-| Commands | SWIs | Services | Vectors | Uses Services | Uses Vectors | TOTAL |
-| --- | --- | --- | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+| Functionality | Commands | SWIs | Services | Vectors | Uses Services | Uses Vectors | TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
 
@@ -136,8 +136,31 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/colourtrans.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | Device-independent RGB colour selection |
+| :black_square_button:      | :black_square_button:       | Weighted least-squares colour mapping (R:2, G:4, B:1) |
+| :black_square_button:      | :black_square_button:       | Colour calibration for monitors and printers |
+| :black_square_button:      | :black_square_button:       | Pixel translation table generation for sprites |
+| :black_square_button:      | :black_square_button:       | Anti-aliasing colour range calculation for Font Manager |
+| :black_square_button:      | :black_square_button:       | Colour model conversion: RGB to CIE (XYZ) |
+| :black_square_button:      | :black_square_button:       | Colour model conversion: RGB to HSV |
+| :black_square_button:      | :black_square_button:       | Colour model conversion: RGB to CMYK |
+| :black_square_button:      | :black_square_button:       | Calibration table interpolation |
+| :black_square_button:      | :black_square_button:       | Colour mapping cache management |
+| :black_square_button:      | :black_square_button:       | Support for 2-colour modes |
+| :black_square_button:      | :black_square_button:       | Support for 4-colour modes |
+| :black_square_button:      | :black_square_button:       | Support for 16-colour modes |
+| :black_square_button:      | :black_square_button:       | Support for 256-colour compacted palettes |
+| :black_square_button:      | :black_square_button:       | Support for 256-colour fully-specified palettes |
+| :black_square_button:      | :black_square_button:       | Support for 16-bit palettes |
+| :black_square_button:      | :black_square_button:       | Support for 32-bit palettes |
+| :black_square_button:      | :black_square_button:       | PixTrans: Support for targetting 2-colour modes |
+| :black_square_button:      | :black_square_button:       | PixTrans: Support for targetting 4-colour modes |
+| :black_square_button:      | :black_square_button:       | PixTrans: Support for targetting 16-colour modes |
+| :black_square_button:      | :black_square_button:       | PixTrans: Support for targetting 256-colour compacted palettes |
+| :black_square_button:      | :black_square_button:       | PixTrans: Support for targetting 256-colour fully-specified palettes |
+| :black_square_button:      | :black_square_button:       | PixTrans: Support for targetting 16-bit palettes |
+| :black_square_button:      | :black_square_button:       | PixTrans: Support for targetting 32-bit palettes |
 
-*None found*
 
 ### Commands
 
