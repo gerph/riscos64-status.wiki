@@ -91,6 +91,10 @@ gantt
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
+    ✔      : functional        , 1906, 1y
+    ✔      : complete          , 1907, 1y
+    ✔      : tested            , 1908, 1y
+    ✔      : automated         , 1909, 1y
 
     section Phase #1
     ✔      : investigate       , 1901, 1y
@@ -100,7 +104,7 @@ gantt
     ✔      : prototype         , 1903, 1y
     ✔      : built             , 1904, 1y
     ✔      : internals         , 1905, 1y
-    ...    : functional_expected   , 1906, 1y
+    ✔      : functional        , 1906, 1y
 
 ```
 
@@ -110,7 +114,7 @@ gantt
 
 | Functionality | Commands | SWIs | TOTAL |
 | --- | --- | --- | --- |
-|   0.00% | 100.00% | 100.00% |   4.76% |
+| 100.00% | 100.00% | 100.00% | 100.00% |
 
 
 
@@ -137,46 +141,52 @@ implements the equivalent of the `OS_EvaluateExpression` SWI calls.
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Expands variables |
-| :black_square_button:      | :black_square_button:       | Operates on strings |
-| :black_square_button:      | :black_square_button:       | Operates on numbers |
-| :black_square_button:      | :black_square_button:       | Returns strings |
-| :black_square_button:      | :black_square_button:       | Returns numbers |
-| :black_square_button:      | :black_square_button:       | Precedence honoured |
-| :black_square_button:      | :black_square_button:       | `(` expressions |
-| :black_square_button:      | :black_square_button:       | `(` mismatch reported |
-| :black_square_button:      | :black_square_button:       | `*` multiply|
-| :black_square_button:      | :black_square_button:       | `/` division |
-| :black_square_button:      | :black_square_button:       | `MOD` modulo |
-| :black_square_button:      | :black_square_button:       | `+` as unary operator |
-| :black_square_button:      | :black_square_button:       | `-` as unary operator |
-| :black_square_button:      | :black_square_button:       | `+` as binary operator |
-| :black_square_button:      | :black_square_button:       | `-` as binary operator |
-| :black_square_button:      | :black_square_button:       | `<=` comparison |
-| :black_square_button:      | :black_square_button:       | `>=` comparison |
-| :black_square_button:      | :black_square_button:       | `=` comparison |
-| :black_square_button:      | :black_square_button:       | `<>` comparison |
-| :black_square_button:      | :black_square_button:       | `<` comparison |
-| :black_square_button:      | :black_square_button:       | `>` comparison |
-| :black_square_button:      | :black_square_button:       | `<<` shift |
-| :black_square_button:      | :black_square_button:       | `>>>` shift |
-| :black_square_button:      | :black_square_button:       | `>>` shift |
-| :black_square_button:      | :black_square_button:       | `STR` conversion |
-| :black_square_button:      | :black_square_button:       | `VAL` conversion |
-| :black_square_button:      | :black_square_button:       | `RIGHT` substring |
-| :black_square_button:      | :black_square_button:       | `INSTR` search |
-| :black_square_button:      | :black_square_button:       | `LEFT` substring |
-| :black_square_button:      | :black_square_button:       | `LEN` length |
-| :black_square_button:      | :black_square_button:       | `AND` binary operator |
-| :black_square_button:      | :black_square_button:       | `OR` binary operator |
-| :black_square_button:      | :black_square_button:       | `EOR` binary operator |
-| :black_square_button:      | :black_square_button:       | `NOT` binary operator |
-| :black_square_button:      | :black_square_button:       | `LEAFNAME` file leafname |
-| :black_square_button:      | :black_square_button:       | `DIRNAME` file dirname |
-| :black_square_button:      | :black_square_button:       | `CANONICALISE` file canonical name|
-| :black_square_button:      | :black_square_button:       | `TIMEFORMAT` format specifier |
-| :black_square_button:      | :black_square_button:       | `SET` variable state |
-| :black_square_button:      | :black_square_button:       | `MODULEVERSION` module version |
+| :white_check_mark:      | :white_check_mark:       | Expands variables |
+| :white_check_mark:      | :white_check_mark:       | Operates on strings |
+| :white_check_mark:      | :white_check_mark:       | Operates on numbers |
+| :white_check_mark:      | :white_check_mark:       | Returns strings |
+| :white_check_mark:      | :white_check_mark:       | Returns numbers |
+| :white_check_mark:      | :white_check_mark:       | Precedence honoured |
+| :white_check_mark:      | :white_check_mark:       | `(` expressions |
+| :white_check_mark:      | :white_check_mark:       | `(` mismatch reported |
+| :white_check_mark:      | :white_check_mark:       | `*` multiply|
+| :white_check_mark:      | :white_check_mark:       | `/` division |
+| :white_check_mark:      | :white_check_mark:       | `MOD` modulo |
+| :white_check_mark:      | :white_check_mark:       | `+` as unary operator |
+| :white_check_mark:      | :white_check_mark:       | `-` as unary operator |
+| :white_check_mark:      | :white_check_mark:       | `+` as binary operator |
+| :white_check_mark:      | :white_check_mark:       | `-` as binary operator |
+| :white_check_mark:      | :white_check_mark:       | `<=` comparison (number) |
+| :white_check_mark:      | :white_check_mark:       | `>=` comparison (number) |
+| :white_check_mark:      | :white_check_mark:       | `=` comparison (number) |
+| :white_check_mark:      | :white_check_mark:       | `<>` comparison (number) |
+| :white_check_mark:      | :white_check_mark:       | `<` comparison (number) |
+| :white_check_mark:      | :white_check_mark:       | `>` comparison (number) |
+| :white_check_mark:      | :white_check_mark:       | `<=` comparison (string) |
+| :white_check_mark:      | :white_check_mark:       | `>=` comparison (string) |
+| :white_check_mark:      | :white_check_mark:       | `=` comparison (string) |
+| :white_check_mark:      | :white_check_mark:       | `<>` comparison (string) |
+| :white_check_mark:      | :white_check_mark:       | `<` comparison (string) |
+| :white_check_mark:      | :white_check_mark:       | `>` comparison (string) |
+| :white_check_mark:      | :white_check_mark:       | `<<` shift |
+| :white_check_mark:      | :white_check_mark:       | `>>>` shift |
+| :white_check_mark:      | :white_check_mark:       | `>>` shift |
+| :white_check_mark:      | :white_check_mark:       | `STR` conversion |
+| :white_check_mark:      | :white_check_mark:       | `VAL` conversion |
+| :white_check_mark:      | :white_check_mark:       | `RIGHT` substring |
+| :white_check_mark:      | :white_check_mark:       | `INSTR` search |
+| :white_check_mark:      | :white_check_mark:       | `LEFT` substring |
+| :white_check_mark:      | :white_check_mark:       | `LEN` length |
+| :white_check_mark:      | :white_check_mark:       | `AND` binary operator |
+| :white_check_mark:      | :white_check_mark:       | `OR` binary operator |
+| :white_check_mark:      | :white_check_mark:       | `EOR` binary operator |
+| :white_check_mark:      | :white_check_mark:       | `NOT` unary operator |
+| :white_check_mark:      | :white_check_mark:       | `LEAFNAME` file leafname |
+| :white_check_mark:      | :white_check_mark:       | `DIRNAME` file dirname |
+| :white_check_mark:      | :white_check_mark:       | `CANONICALISE` file canonical name|
+| :white_check_mark:      | :white_check_mark:       | `TIMEFORMAT` format specifier |
+| :white_check_mark:      | :white_check_mark:       | `SET` variable state |
+| :white_check_mark:      | :white_check_mark:       | `MODULEVERSION` module version |
 
 
 

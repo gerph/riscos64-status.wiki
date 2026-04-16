@@ -57,7 +57,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [NVRAMHW](Module_NVRAMHW)                   | Asm   | Prototype     | Prototype     |
 | [Conversions](Module_Conversions)               | Asm   | Complete      | Complete      |
 | [OSSWIs](Module_OSSWIs)                    | Asm   | Functional    | Functional    |
-| [EvaluateExpression](Module_EvaluateExpression)        | Asm   | Internals     | Internals     |
+| [EvaluateExpression](Module_EvaluateExpression)        | Asm   | Automated     | Automated     |
 | [SystemVars](Module_SystemVars)                | Asm   | Automated     | Automated     |
 | [FileTypes](Module_FileTypes)                 | Asm   | Complete      | Complete      |
 | [FPEmulator](Module_FPEmulator)                | Asm   |               |               |
