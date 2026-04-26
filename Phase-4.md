@@ -73,7 +73,7 @@ implementation (if any should even be produced).
 | [Wimp:Fonts](Module_WindowManager_Fonts)                | Desktop        | Functional |
 | Wimp:Menus                | Desktop        | Functional |
 | Wimp:Messages             | Desktop        | Functional |
-| Wimp:SpriteRender         | Desktop        | Functional |
+| [Wimp:SpriteRender](Module_WindowManager_SpriteRender)         | Desktop        | Functional |
 | Wimp:TaskManagement       | Desktop        | Functional |
 | Wimp:SpritePools          | Desktop        | Functional |
 | [FilterManager](Module_FilterManager)             | Desktop        | Functional |

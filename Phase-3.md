@@ -82,7 +82,7 @@ in C.
 | [Wimp:CommandWindow](Module_WindowManager_CommandWindow)        | Desktop        | Internals |
 | Wimp:ValidationStrings    | Desktop        | Internals |
 | [Wimp:IconRender](Module_WindowManager_IconRender)           | Desktop        | Internals |
-| Wimp:SpriteRender         | Desktop        | Internals |
+| [Wimp:SpriteRender](Module_WindowManager_SpriteRender)         | Desktop        | Internals |
 | Wimp:SpritePools          | Desktop        | Internals |
 | [Wimp:Fonts](Module_WindowManager_Fonts)                | Desktop        | Internals |
 | Wimp:WindowRender         | Desktop        | Internals |
@@ -463,8 +463,8 @@ gantt
     ...    : internals_none    , 1905, 1y
 
     section Wimp:SpriteRender
-    ...    : investigate_none  , 1901, 1y
-    ...    : stub_none         , 1902, 1y
+    ✔      : investigate       , 1901, 1y
+    ✔      : stub              , 1902, 1y
     ...    : prototype_none    , 1903, 1y
     ...    : built_none        , 1904, 1y
     ...    : internals_none    , 1905, 1y
