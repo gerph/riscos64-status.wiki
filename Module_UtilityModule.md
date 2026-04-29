@@ -10,7 +10,7 @@
 
 | Functionality | Commands | Services | TOTAL |
 | --- | --- | --- | --- |
-| 100.00% | 100.00% |   0.00% |  75.00% |
+|  83.33% | 100.00% |   0.00% |  66.67% |
 
 
 
@@ -38,6 +38,7 @@ environment, triggered on entry of the module.
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :white_check_mark:      | :white_check_mark:       | Command line prompt shown with `CLI$Prompt` |
+| :black_square_button:      | :black_square_button:       | Starts when module is entered |
 | :white_check_mark:      | :white_check_mark:       | Errors are reported |
 | :white_check_mark:      | :white_check_mark:       | Exits are trapped |
 | :white_check_mark:      | :white_check_mark:       | Errors are trapped |
