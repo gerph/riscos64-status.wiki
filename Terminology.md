@@ -30,21 +30,7 @@ Prototype implementations are useful to allow hardware developers to integrate h
 The following diagram shows the expected flow for most components. There may be deviation in some cases, but in general many will follow this pattern.
 
 
-```mermaid
-flowchart TD
-    Start[Investigate] --> Stub
-    Start --> Internals
-    Stub -->|Hardware dependent| Prototype
-    Stub -->|Already in C| Built
-    Stub -->|Implemented| Internals
-
-    Built --> Functional
-    Prototype --> Functional
-    Internals --> Functional
-    Functional --> Complete
-    Complete --> Tested
-    Tested --> Automated
-```
+![Diagram from Terminology](https://ro64status.riscos.online/Terminology-01-438552e6ae817f43.png)
 
 
 ## Stacks
