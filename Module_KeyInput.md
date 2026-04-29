@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_KeyInput](https://ro64status.riscos.online/Module_KeyInput-01-2d7da972946787b7.png)
+![Diagram from Module_KeyInput](https://ro64status.riscos.online/Module_KeyInput-01-39024a86fec86a9b.png)
 
 
 

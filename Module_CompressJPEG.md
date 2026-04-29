@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_CompressJPEG](https://ro64status.riscos.online/Module_CompressJPEG-01-2b8c1fe8d592e551.png)
+![Diagram from Module_CompressJPEG](https://ro64status.riscos.online/Module_CompressJPEG-01-49c64e215df9f82d.png)
 
 
 

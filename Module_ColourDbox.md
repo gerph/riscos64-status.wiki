@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ColourDbox](https://ro64status.riscos.online/Module_ColourDbox-01-e01d76a23507dd51.png)
+![Diagram from Module_ColourDbox](https://ro64status.riscos.online/Module_ColourDbox-01-3c1013c65c875571.png)
 
 
 

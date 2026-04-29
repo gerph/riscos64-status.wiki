@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_FontMap](https://ro64status.riscos.online/Module_FontMap-01-5fbaac03020635e6.png)
+![Diagram from Module_FontMap](https://ro64status.riscos.online/Module_FontMap-01-17d2d069e8c8098e.png)
 
 
 

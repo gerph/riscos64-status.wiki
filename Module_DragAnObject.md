@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_DragAnObject](https://ro64status.riscos.online/Module_DragAnObject-01-edfd9edd14b0a5ad.png)
+![Diagram from Module_DragAnObject](https://ro64status.riscos.online/Module_DragAnObject-01-6b9f7654c7fb14a2.png)
 
 
 

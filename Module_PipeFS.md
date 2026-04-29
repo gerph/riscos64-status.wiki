@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_PipeFS](https://ro64status.riscos.online/Module_PipeFS-01-9e99d47be04cdbb3.png)
+![Diagram from Module_PipeFS](https://ro64status.riscos.online/Module_PipeFS-01-6e1e0dfb89af1695.png)
 
 
 

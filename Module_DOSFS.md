@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_DOSFS](https://ro64status.riscos.online/Module_DOSFS-01-0b45122a7e59e4c8.png)
+![Diagram from Module_DOSFS](https://ro64status.riscos.online/Module_DOSFS-01-85793a4fd7c43a38.png)
 
 
 

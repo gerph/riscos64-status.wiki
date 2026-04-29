@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_WindowManager_Fonts](https://ro64status.riscos.online/Module_WindowManager_Fonts-01-a04d44aa902b20ad.png)
+![Diagram from Module_WindowManager_Fonts](https://ro64status.riscos.online/Module_WindowManager_Fonts-01-602f2c3aa4465aaf.png)
 
 
 

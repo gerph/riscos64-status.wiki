@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_RTCAdjust](https://ro64status.riscos.online/Module_RTCAdjust-01-91d7c3d4c1682a5b.png)
+![Diagram from Module_RTCAdjust](https://ro64status.riscos.online/Module_RTCAdjust-01-27a94cef97d10975.png)
 
 
 

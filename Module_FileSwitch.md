@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_FileSwitch](https://ro64status.riscos.online/Module_FileSwitch-01-686d5e206053ce79.png)
+![Diagram from Module_FileSwitch](https://ro64status.riscos.online/Module_FileSwitch-01-cd12729a824a375f.png)
 
 
 

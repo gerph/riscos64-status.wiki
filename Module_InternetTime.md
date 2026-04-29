@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_InternetTime](https://ro64status.riscos.online/Module_InternetTime-01-1a5abefa6e86008a.png)
+![Diagram from Module_InternetTime](https://ro64status.riscos.online/Module_InternetTime-01-9af7b8a41ca4c84e.png)
 
 
 

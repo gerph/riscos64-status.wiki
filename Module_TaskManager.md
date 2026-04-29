@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_TaskManager](https://ro64status.riscos.online/Module_TaskManager-01-a403299d1666954a.png)
+![Diagram from Module_TaskManager](https://ro64status.riscos.online/Module_TaskManager-01-a9cffff475fa4d03.png)
 
 
 

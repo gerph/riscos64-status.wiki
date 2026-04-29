@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_PDumperSupport](https://ro64status.riscos.online/Module_PDumperSupport-01-58f910b4d8be2cc6.png)
+![Diagram from Module_PDumperSupport](https://ro64status.riscos.online/Module_PDumperSupport-01-6e2fdbe5e907e30e.png)
 
 
 

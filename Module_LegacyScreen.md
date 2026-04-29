@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_LegacyScreen](https://ro64status.riscos.online/Module_LegacyScreen-01-64329c2e5c22f89e.png)
+![Diagram from Module_LegacyScreen](https://ro64status.riscos.online/Module_LegacyScreen-01-178b65605b078838.png)
 
 
 

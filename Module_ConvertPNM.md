@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ConvertPNM](https://ro64status.riscos.online/Module_ConvertPNM-01-364041bd7c340d2f.png)
+![Diagram from Module_ConvertPNM](https://ro64status.riscos.online/Module_ConvertPNM-01-605202e1f8a0d2ea.png)
 
 
 

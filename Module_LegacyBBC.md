@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_LegacyBBC](https://ro64status.riscos.online/Module_LegacyBBC-01-2e3aea7656d6196b.png)
+![Diagram from Module_LegacyBBC](https://ro64status.riscos.online/Module_LegacyBBC-01-951c13b9f0b3ba28.png)
 
 
 

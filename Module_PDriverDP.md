@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_PDriverDP](https://ro64status.riscos.online/Module_PDriverDP-01-f39f5926ef5ab98d.png)
+![Diagram from Module_PDriverDP](https://ro64status.riscos.online/Module_PDriverDP-01-3c3b3be7fd1860d8.png)
 
 
 

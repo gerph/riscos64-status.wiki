@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_FSLock](https://ro64status.riscos.online/Module_FSLock-01-0822d6fb862bfe82.png)
+![Diagram from Module_FSLock](https://ro64status.riscos.online/Module_FSLock-01-256654bf89bc36fa.png)
 
 
 

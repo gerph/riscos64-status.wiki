@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_SerialMouse](https://ro64status.riscos.online/Module_SerialMouse-01-5e90a5570443e19a.png)
+![Diagram from Module_SerialMouse](https://ro64status.riscos.online/Module_SerialMouse-01-f439d70edefbf504.png)
 
 
 

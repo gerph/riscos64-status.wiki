@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ScreenBlanker](https://ro64status.riscos.online/Module_ScreenBlanker-01-6d0f8a78f197fb6c.png)
+![Diagram from Module_ScreenBlanker](https://ro64status.riscos.online/Module_ScreenBlanker-01-e8b758a68c6774e3.png)
 
 
 

@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_OSSWIs](https://ro64status.riscos.online/Module_OSSWIs-01-34fb83e432ca682f.png)
+![Diagram from Module_OSSWIs](https://ro64status.riscos.online/Module_OSSWIs-01-b1478a7bf5048824.png)
 
 
 

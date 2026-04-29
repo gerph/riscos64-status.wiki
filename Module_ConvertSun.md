@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ConvertSun](https://ro64status.riscos.online/Module_ConvertSun-01-8ecd0ae1640492d3.png)
+![Diagram from Module_ConvertSun](https://ro64status.riscos.online/Module_ConvertSun-01-f8a652d4245489b9.png)
 
 
 

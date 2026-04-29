@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_Kernel_OSWord](https://ro64status.riscos.online/Module_Kernel_OSWord-01-38d0e0aa6d279797.png)
+![Diagram from Module_Kernel_OSWord](https://ro64status.riscos.online/Module_Kernel_OSWord-01-6c343e61655c08e6.png)
 
 
 

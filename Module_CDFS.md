@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_CDFS](https://ro64status.riscos.online/Module_CDFS-01-bb1ee576479d2956.png)
+![Diagram from Module_CDFS](https://ro64status.riscos.online/Module_CDFS-01-7bd03a0b342ba2ca.png)
 
 
 

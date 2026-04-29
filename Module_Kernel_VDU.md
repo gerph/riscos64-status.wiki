@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_Kernel_VDU](https://ro64status.riscos.online/Module_Kernel_VDU-01-36d25c7a4cbcbcb7.png)
+![Diagram from Module_Kernel_VDU](https://ro64status.riscos.online/Module_Kernel_VDU-01-d8357fc5b5b6d961.png)
 
 
 

@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_NetStatus](https://ro64status.riscos.online/Module_NetStatus-01-1fcd21e49066b3fa.png)
+![Diagram from Module_NetStatus](https://ro64status.riscos.online/Module_NetStatus-01-791575b8836e08fc.png)
 
 
 

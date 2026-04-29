@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_SpriteUtils](https://ro64status.riscos.online/Module_SpriteUtils-01-c1fe78e35d170e24.png)
+![Diagram from Module_SpriteUtils](https://ro64status.riscos.online/Module_SpriteUtils-01-5a79ee89dc3b074d.png)
 
 
 

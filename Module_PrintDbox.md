@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_PrintDbox](https://ro64status.riscos.online/Module_PrintDbox-01-b89651280b41cfba.png)
+![Diagram from Module_PrintDbox](https://ro64status.riscos.online/Module_PrintDbox-01-e09196c165cec63e.png)
 
 
 

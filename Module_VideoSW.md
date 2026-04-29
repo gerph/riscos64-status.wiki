@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_VideoSW](https://ro64status.riscos.online/Module_VideoSW-01-4a0934b20dda3e26.png)
+![Diagram from Module_VideoSW](https://ro64status.riscos.online/Module_VideoSW-01-9952191f6c1cd687.png)
 
 
 

@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_Joystick](https://ro64status.riscos.online/Module_Joystick-01-467c2f37665640d9.png)
+![Diagram from Module_Joystick](https://ro64status.riscos.online/Module_Joystick-01-87322803ab4ca772.png)
 
 
 

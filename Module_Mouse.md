@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_Mouse](https://ro64status.riscos.online/Module_Mouse-01-f3f9337a091f56cd.png)
+![Diagram from Module_Mouse](https://ro64status.riscos.online/Module_Mouse-01-fe421b403e508d06.png)
 
 
 

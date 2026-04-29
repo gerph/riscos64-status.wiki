@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_DeviceFS](https://ro64status.riscos.online/Module_DeviceFS-01-997aea88eb67cb08.png)
+![Diagram from Module_DeviceFS](https://ro64status.riscos.online/Module_DeviceFS-01-a85d435ee3a25683.png)
 
 
 

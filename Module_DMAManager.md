@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_DMAManager](https://ro64status.riscos.online/Module_DMAManager-01-c0e2483cd18c3a87.png)
+![Diagram from Module_DMAManager](https://ro64status.riscos.online/Module_DMAManager-01-184f0a748c57ff92.png)
 
 
 

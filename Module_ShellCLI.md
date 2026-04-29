@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ShellCLI](https://ro64status.riscos.online/Module_ShellCLI-01-28424b71e47eaf0e.png)
+![Diagram from Module_ShellCLI](https://ro64status.riscos.online/Module_ShellCLI-01-c09dfe3e1effa26e.png)
 
 
 

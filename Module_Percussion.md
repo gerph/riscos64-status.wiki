@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_Percussion](https://ro64status.riscos.online/Module_Percussion-01-3d833f8d8167044b.png)
+![Diagram from Module_Percussion](https://ro64status.riscos.online/Module_Percussion-01-b8dce5da6de04ca2.png)
 
 
 

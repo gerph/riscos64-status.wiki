@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_RemotePrinterSupport](https://ro64status.riscos.online/Module_RemotePrinterSupport-01-801916066d242b7b.png)
+![Diagram from Module_RemotePrinterSupport](https://ro64status.riscos.online/Module_RemotePrinterSupport-01-2f7e60759c8c649c.png)
 
 
 

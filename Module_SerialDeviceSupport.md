@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_SerialDeviceSupport](https://ro64status.riscos.online/Module_SerialDeviceSupport-01-fd19e775048e9985.png)
+![Diagram from Module_SerialDeviceSupport](https://ro64status.riscos.online/Module_SerialDeviceSupport-01-24cc95b6aa6c8013.png)
 
 
 

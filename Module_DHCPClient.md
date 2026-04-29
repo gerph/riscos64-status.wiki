@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_DHCPClient](https://ro64status.riscos.online/Module_DHCPClient-01-6cf92acf26cf39bb.png)
+![Diagram from Module_DHCPClient](https://ro64status.riscos.online/Module_DHCPClient-01-306341199631f8a6.png)
 
 
 

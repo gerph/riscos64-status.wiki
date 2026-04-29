@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_Obey](https://ro64status.riscos.online/Module_Obey-01-4b4196f84de30744.png)
+![Diagram from Module_Obey](https://ro64status.riscos.online/Module_Obey-01-8383b15f5bfaeace.png)
 
 
 

@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_FontManager](https://ro64status.riscos.online/Module_FontManager-01-47dfd48d4e230248.png)
+![Diagram from Module_FontManager](https://ro64status.riscos.online/Module_FontManager-01-ec09cd121921e6c1.png)
 
 
 

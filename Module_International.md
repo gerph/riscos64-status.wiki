@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_International](https://ro64status.riscos.online/Module_International-01-540802c47c18c440.png)
+![Diagram from Module_International](https://ro64status.riscos.online/Module_International-01-f6ee9c897e959d7d.png)
 
 
 

@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_Pinboard](https://ro64status.riscos.online/Module_Pinboard-01-54b7bb08bebe6936.png)
+![Diagram from Module_Pinboard](https://ro64status.riscos.online/Module_Pinboard-01-8ceec940a207be53.png)
 
 
 

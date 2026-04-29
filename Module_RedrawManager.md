@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_RedrawManager](https://ro64status.riscos.online/Module_RedrawManager-01-7a93bb3d96c6e329.png)
+![Diagram from Module_RedrawManager](https://ro64status.riscos.online/Module_RedrawManager-01-b349d19d559828b7.png)
 
 
 

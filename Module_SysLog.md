@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_SysLog](https://ro64status.riscos.online/Module_SysLog-01-cc76e27e3d0a6d3f.png)
+![Diagram from Module_SysLog](https://ro64status.riscos.online/Module_SysLog-01-8004e7e27eefe50d.png)
 
 
 

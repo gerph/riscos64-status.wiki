@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_BBCEconet](https://ro64status.riscos.online/Module_BBCEconet-01-1615d825c0f57a73.png)
+![Diagram from Module_BBCEconet](https://ro64status.riscos.online/Module_BBCEconet-01-b7d519a1f87428c3.png)
 
 
 

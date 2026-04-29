@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_FreewayHosts](https://ro64status.riscos.online/Module_FreewayHosts-01-edc27d511fa10a8c.png)
+![Diagram from Module_FreewayHosts](https://ro64status.riscos.online/Module_FreewayHosts-01-4313112e4eaf4d10.png)
 
 
 

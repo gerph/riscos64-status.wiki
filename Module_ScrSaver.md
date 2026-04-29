@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ScrSaver](https://ro64status.riscos.online/Module_ScrSaver-01-db54e9d3ba5fbdbb.png)
+![Diagram from Module_ScrSaver](https://ro64status.riscos.online/Module_ScrSaver-01-ef4d60169e7c6010.png)
 
 
 

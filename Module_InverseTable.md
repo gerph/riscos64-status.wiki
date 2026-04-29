@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_InverseTable](https://ro64status.riscos.online/Module_InverseTable-01-506ffbeeb9850782.png)
+![Diagram from Module_InverseTable](https://ro64status.riscos.online/Module_InverseTable-01-400e00011f58d355.png)
 
 
 

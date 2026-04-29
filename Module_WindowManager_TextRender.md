@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_WindowManager_TextRender](https://ro64status.riscos.online/Module_WindowManager_TextRender-01-86fd0bee4a502825.png)
+![Diagram from Module_WindowManager_TextRender](https://ro64status.riscos.online/Module_WindowManager_TextRender-01-b1b87bc4a0e03138.png)
 
 
 

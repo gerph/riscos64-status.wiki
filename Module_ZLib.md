@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ZLib](https://ro64status.riscos.online/Module_ZLib-01-647ad408ac30af3c.png)
+![Diagram from Module_ZLib](https://ro64status.riscos.online/Module_ZLib-01-c0abaf26f4433146.png)
 
 
 

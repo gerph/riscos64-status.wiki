@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ResourceFS](https://ro64status.riscos.online/Module_ResourceFS-01-122b898986bd061a.png)
+![Diagram from Module_ResourceFS](https://ro64status.riscos.online/Module_ResourceFS-01-8796366e5c0db300.png)
 
 
 

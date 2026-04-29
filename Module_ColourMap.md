@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ColourMap](https://ro64status.riscos.online/Module_ColourMap-01-223d53a4b04e4553.png)
+![Diagram from Module_ColourMap](https://ro64status.riscos.online/Module_ColourMap-01-06c36a1cb2a01222.png)
 
 
 

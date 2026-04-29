@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_Kernel_OSByte](https://ro64status.riscos.online/Module_Kernel_OSByte-01-007805ed608e9169.png)
+![Diagram from Module_Kernel_OSByte](https://ro64status.riscos.online/Module_Kernel_OSByte-01-8f3e454b08c2c2a1.png)
 
 
 

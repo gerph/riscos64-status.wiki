@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_SoundDMA](https://ro64status.riscos.online/Module_SoundDMA-01-f0062b15687069e8.png)
+![Diagram from Module_SoundDMA](https://ro64status.riscos.online/Module_SoundDMA-01-61eaab9465dab244.png)
 
 
 

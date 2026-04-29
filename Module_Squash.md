@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_Squash](https://ro64status.riscos.online/Module_Squash-01-194058105c2bd500.png)
+![Diagram from Module_Squash](https://ro64status.riscos.online/Module_Squash-01-86dd27b71a1f8da6.png)
 
 
 

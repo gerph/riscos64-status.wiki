@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_SoundChannels](https://ro64status.riscos.online/Module_SoundChannels-01-9b8718d6fe2ac0b8.png)
+![Diagram from Module_SoundChannels](https://ro64status.riscos.online/Module_SoundChannels-01-11f4940618f70c6a.png)
 
 
 

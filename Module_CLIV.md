@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_CLIV](https://ro64status.riscos.online/Module_CLIV-01-535948e36e03763b.png)
+![Diagram from Module_CLIV](https://ro64status.riscos.online/Module_CLIV-01-873abd01bee317d3.png)
 
 
 

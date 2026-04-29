@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_RouterDiscovery](https://ro64status.riscos.online/Module_RouterDiscovery-01-6e51deaa9df4af13.png)
+![Diagram from Module_RouterDiscovery](https://ro64status.riscos.online/Module_RouterDiscovery-01-0cfc63c18c6c7b3c.png)
 
 
 

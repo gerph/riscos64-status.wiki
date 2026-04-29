@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_VideoGuard](https://ro64status.riscos.online/Module_VideoGuard-01-a3f98d0d3f8f20a0.png)
+![Diagram from Module_VideoGuard](https://ro64status.riscos.online/Module_VideoGuard-01-3c4c9a0046a8010f.png)
 
 
 

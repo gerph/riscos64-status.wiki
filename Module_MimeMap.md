@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_MimeMap](https://ro64status.riscos.online/Module_MimeMap-01-8987f9ffb75c921e.png)
+![Diagram from Module_MimeMap](https://ro64status.riscos.online/Module_MimeMap-01-4e6cf7bf31f2c601.png)
 
 
 

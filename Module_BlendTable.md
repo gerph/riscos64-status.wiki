@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_BlendTable](https://ro64status.riscos.online/Module_BlendTable-01-e7191fa0df5c457c.png)
+![Diagram from Module_BlendTable](https://ro64status.riscos.online/Module_BlendTable-01-301418e1414cf158.png)
 
 
 

@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_AppPatcher](https://ro64status.riscos.online/Module_AppPatcher-01-e779de153ce7ec4e.png)
+![Diagram from Module_AppPatcher](https://ro64status.riscos.online/Module_AppPatcher-01-ef9eab7dc0c28012.png)
 
 
 

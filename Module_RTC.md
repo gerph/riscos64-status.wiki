@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_RTC](https://ro64status.riscos.online/Module_RTC-01-389f95f039a6710d.png)
+![Diagram from Module_RTC](https://ro64status.riscos.online/Module_RTC-01-51010d7aecad46b2.png)
 
 
 

@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_RamFS](https://ro64status.riscos.online/Module_RamFS-01-91c5d9341a5fd347.png)
+![Diagram from Module_RamFS](https://ro64status.riscos.online/Module_RamFS-01-1e73149cdba30752.png)
 
 
 

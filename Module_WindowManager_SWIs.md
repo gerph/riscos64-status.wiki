@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_WindowManager_SWIs](https://ro64status.riscos.online/Module_WindowManager_SWIs-01-56d70458e7d10b9c.png)
+![Diagram from Module_WindowManager_SWIs](https://ro64status.riscos.online/Module_WindowManager_SWIs-01-3165fa79ffc71c61.png)
 
 
 

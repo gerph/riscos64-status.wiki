@@ -18,35 +18,35 @@ This document is automatically generated.
 
 ## Phase 1: Simple modules and stubs
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-01-922f0a8619a63841.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-01-9cc39a2622c34a0e.png)
 
 
 ## Phase 2: Stub implemented / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-02-7605e442fab94e8d.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-02-74ce1bf3ea2ad7ef.png)
 
 
 ## Phase 3: Stack wiring / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-03-a25da8069c65f508.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-03-fcc09041197fa6db.png)
 
 
 ## Phase 4: Desktop / Networking / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-04-ced5298106286265.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-04-72554ded8def7f99.png)
 
 
 ## Phase 5: Hardware wiring / Printer / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-05-150bdc5e9899fc80.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-05-9f110abfda1c4454.png)
 
 
 ## Phase 6: Applications / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-06-e886bdabf60660eb.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-06-39969a80f9bd42b8.png)
 
 
 ## Phase 7: Compatibility and future proofing
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-07-7792f2dfd7942292.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-07-cb9146afb1c171c7.png)
 

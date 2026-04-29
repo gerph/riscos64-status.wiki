@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_PrinterBuffer](https://ro64status.riscos.online/Module_PrinterBuffer-01-cf5d66a3a7edbc4d.png)
+![Diagram from Module_PrinterBuffer](https://ro64status.riscos.online/Module_PrinterBuffer-01-9b75abbb403c258e.png)
 
 
 

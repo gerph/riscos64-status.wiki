@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_FSCommands](https://ro64status.riscos.online/Module_FSCommands-01-b198f610cf2d37ef.png)
+![Diagram from Module_FSCommands](https://ro64status.riscos.online/Module_FSCommands-01-d3d1083c6b3f3ddb.png)
 
 
 

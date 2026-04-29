@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_StringLib](https://ro64status.riscos.online/Module_StringLib-01-498ddcb6f2f76e56.png)
+![Diagram from Module_StringLib](https://ro64status.riscos.online/Module_StringLib-01-dd2c5be420cb7935.png)
 
 
 

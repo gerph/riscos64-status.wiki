@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ShareFS](https://ro64status.riscos.online/Module_ShareFS-01-b5ed8dd768a177c7.png)
+![Diagram from Module_ShareFS](https://ro64status.riscos.online/Module_ShareFS-01-a04f775c0c04cfb5.png)
 
 
 

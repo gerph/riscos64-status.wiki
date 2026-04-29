@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_Hourglass](https://ro64status.riscos.online/Module_Hourglass-01-1c5f78194dbeb94b.png)
+![Diagram from Module_Hourglass](https://ro64status.riscos.online/Module_Hourglass-01-6cde3312bbc17b3b.png)
 
 
 

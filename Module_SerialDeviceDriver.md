@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_SerialDeviceDriver](https://ro64status.riscos.online/Module_SerialDeviceDriver-01-3b1bcf4c53cfe20b.png)
+![Diagram from Module_SerialDeviceDriver](https://ro64status.riscos.online/Module_SerialDeviceDriver-01-651d2b322e67b530.png)
 
 
 

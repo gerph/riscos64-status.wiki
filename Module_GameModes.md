@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_GameModes](https://ro64status.riscos.online/Module_GameModes-01-fca6733e194ec551.png)
+![Diagram from Module_GameModes](https://ro64status.riscos.online/Module_GameModes-01-27d40a71d4869220.png)
 
 
 

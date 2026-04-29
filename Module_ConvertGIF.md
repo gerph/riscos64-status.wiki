@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ConvertGIF](https://ro64status.riscos.online/Module_ConvertGIF-01-d9b5c5a4310b816c.png)
+![Diagram from Module_ConvertGIF](https://ro64status.riscos.online/Module_ConvertGIF-01-25c5c040fc7c345c.png)
 
 
 

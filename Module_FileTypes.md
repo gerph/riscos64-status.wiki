@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_FileTypes](https://ro64status.riscos.online/Module_FileTypes-01-d741af91f94c4602.png)
+![Diagram from Module_FileTypes](https://ro64status.riscos.online/Module_FileTypes-01-492b568d1dbe6ac2.png)
 
 
 

@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ScreenModes](https://ro64status.riscos.online/Module_ScreenModes-01-b5597470a05a897c.png)
+![Diagram from Module_ScreenModes](https://ro64status.riscos.online/Module_ScreenModes-01-1a80e41fe670a728.png)
 
 
 

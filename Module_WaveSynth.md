@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_WaveSynth](https://ro64status.riscos.online/Module_WaveSynth-01-4cc6167751c18a1e.png)
+![Diagram from Module_WaveSynth](https://ro64status.riscos.online/Module_WaveSynth-01-cd8f91b25c794d83.png)
 
 
 

@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_Desktop](https://ro64status.riscos.online/Module_Desktop-01-16e5a3cf66bcf3c1.png)
+![Diagram from Module_Desktop](https://ro64status.riscos.online/Module_Desktop-01-d799dd001edf6dd4.png)
 
 
 

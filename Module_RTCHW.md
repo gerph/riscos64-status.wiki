@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_RTCHW](https://ro64status.riscos.online/Module_RTCHW-01-0099049ea54a87c7.png)
+![Diagram from Module_RTCHW](https://ro64status.riscos.online/Module_RTCHW-01-1d7937493b6ec6c7.png)
 
 
 

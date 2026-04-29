@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_Kernel_Introspection](https://ro64status.riscos.online/Module_Kernel_Introspection-01-3e18bdc2ca000305.png)
+![Diagram from Module_Kernel_Introspection](https://ro64status.riscos.online/Module_Kernel_Introspection-01-ad97e821b2827611.png)
 
 
 

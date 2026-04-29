@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_Zipper](https://ro64status.riscos.online/Module_Zipper-01-a7df1059c88900a9.png)
+![Diagram from Module_Zipper](https://ro64status.riscos.online/Module_Zipper-01-24d2d16e44c43d82.png)
 
 
 

@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_TerritoryManager](https://ro64status.riscos.online/Module_TerritoryManager-01-646f2aeb5c9bfba5.png)
+![Diagram from Module_TerritoryManager](https://ro64status.riscos.online/Module_TerritoryManager-01-d65778644554174e.png)
 
 
 

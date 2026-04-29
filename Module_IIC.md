@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_IIC](https://ro64status.riscos.online/Module_IIC-01-8a2efd5229da07ba.png)
+![Diagram from Module_IIC](https://ro64status.riscos.online/Module_IIC-01-d8574db7f0ba7529.png)
 
 
 

@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_BootNet](https://ro64status.riscos.online/Module_BootNet-01-a5ea8147909eedd1.png)
+![Diagram from Module_BootNet](https://ro64status.riscos.online/Module_BootNet-01-1e15be6c4f47f3c2.png)
 
 
 

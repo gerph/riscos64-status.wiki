@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_AUNMsgs](https://ro64status.riscos.online/Module_AUNMsgs-01-0782fdbc360a2f2d.png)
+![Diagram from Module_AUNMsgs](https://ro64status.riscos.online/Module_AUNMsgs-01-5508e0b44f848b9b.png)
 
 
 

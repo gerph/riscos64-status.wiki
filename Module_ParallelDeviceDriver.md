@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ParallelDeviceDriver](https://ro64status.riscos.online/Module_ParallelDeviceDriver-01-26b26c58d4062174.png)
+![Diagram from Module_ParallelDeviceDriver](https://ro64status.riscos.online/Module_ParallelDeviceDriver-01-eddc52e9a220d073.png)
 
 
 

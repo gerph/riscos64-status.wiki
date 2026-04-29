@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_OSPointer](https://ro64status.riscos.online/Module_OSPointer-01-ade47b4775876f4f.png)
+![Diagram from Module_OSPointer](https://ro64status.riscos.online/Module_OSPointer-01-b1243bcaaa0aa187.png)
 
 
 

@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ClipboardHolder](https://ro64status.riscos.online/Module_ClipboardHolder-01-ba52708274d33c1d.png)
+![Diagram from Module_ClipboardHolder](https://ro64status.riscos.online/Module_ClipboardHolder-01-38f5fe741fb6b00a.png)
 
 
 

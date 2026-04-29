@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_CDFSSoftATAPI](https://ro64status.riscos.online/Module_CDFSSoftATAPI-01-2888ca363ab1e4c1.png)
+![Diagram from Module_CDFSSoftATAPI](https://ro64status.riscos.online/Module_CDFSSoftATAPI-01-764c801c384ec068.png)
 
 
 

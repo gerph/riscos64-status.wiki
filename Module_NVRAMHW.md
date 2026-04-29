@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_NVRAMHW](https://ro64status.riscos.online/Module_NVRAMHW-01-a25fc7a268cebe8a.png)
+![Diagram from Module_NVRAMHW](https://ro64status.riscos.online/Module_NVRAMHW-01-7ea71fa9e7e97742.png)
 
 
 

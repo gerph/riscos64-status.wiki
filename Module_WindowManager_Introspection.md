@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_WindowManager_Introspection](https://ro64status.riscos.online/Module_WindowManager_Introspection-01-a7ef19676c3f5ce1.png)
+![Diagram from Module_WindowManager_Introspection](https://ro64status.riscos.online/Module_WindowManager_Introspection-01-a17c7afc7140124d.png)
 
 
 

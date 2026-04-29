@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_NetFS](https://ro64status.riscos.online/Module_NetFS-01-db0993c139805efc.png)
+![Diagram from Module_NetFS](https://ro64status.riscos.online/Module_NetFS-01-9035907dee9f9449.png)
 
 
 

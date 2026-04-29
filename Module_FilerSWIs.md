@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_FilerSWIs](https://ro64status.riscos.online/Module_FilerSWIs-01-6b35d11e2cd4f565.png)
+![Diagram from Module_FilerSWIs](https://ro64status.riscos.online/Module_FilerSWIs-01-4a063d7e4220b906.png)
 
 
 

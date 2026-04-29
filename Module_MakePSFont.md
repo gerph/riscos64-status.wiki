@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_MakePSFont](https://ro64status.riscos.online/Module_MakePSFont-01-f59a736b372f7372.png)
+![Diagram from Module_MakePSFont](https://ro64status.riscos.online/Module_MakePSFont-01-696243ae0a37dabe.png)
 
 
 

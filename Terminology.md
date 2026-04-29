@@ -30,7 +30,7 @@ Prototype implementations are useful to allow hardware developers to integrate h
 The following diagram shows the expected flow for most components. There may be deviation in some cases, but in general many will follow this pattern.
 
 
-![Diagram from Terminology](https://ro64status.riscos.online/Terminology-01-438552e6ae817f43.png)
+![Diagram from Terminology](https://ro64status.riscos.online/Terminology-01-ee43323314ee6d92.png)
 
 
 ## Stacks
