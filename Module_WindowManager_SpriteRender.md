@@ -10,7 +10,7 @@
 
 | Functionality | Services | TOTAL |
 | --- | --- | --- |
-|  14.29% |   0.00% |  11.11% |
+|  35.71% |   0.00% |  27.78% |
 
 
 
@@ -36,9 +36,9 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :white_check_mark:      | :white_check_mark:       | Render half size |
-| :black_square_button:      | :black_square_button:       | Render shaded |
-| :black_square_button:      | :black_square_button:       | Render selected |
-| :black_square_button:      | :black_square_button:       | Render selected + shaded |
+| :white_check_mark:      | :black_square_button:       | Render shaded |
+| :white_check_mark:      | :black_square_button:       | Render selected |
+| :white_check_mark:      | :black_square_button:       | Render selected + shaded |
 | :black_square_button:      | :black_square_button:       | Size the sprites (for current mode) |
 | :black_square_button:      | :black_square_button:       | Render with colourmapping for high depths |
 | :black_square_button:      | :black_square_button:       | Render clipped to graphics window |
