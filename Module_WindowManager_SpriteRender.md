@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_WindowManager_SpriteRender](https://ro64status.riscos.online/Module_WindowManager_SpriteRender-01-334c6bf79491913f.png)
+![Diagram from Module_WindowManager_SpriteRender](https://ro64status.riscos.online/Module_WindowManager_SpriteRender-01-e774bd0034785bbf.png)
 
 
 
@@ -10,7 +10,7 @@
 
 | Functionality | SWIs | Services | TOTAL |
 | --- | --- | --- | --- |
-|  57.14% |   0.00% |   0.00% |  33.33% |
+|  85.71% | 100.00% |   0.00% |  72.73% |
 
 
 
@@ -39,9 +39,9 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 | :white_check_mark:      | :white_check_mark:       | Render shaded |
 | :white_check_mark:      | :white_check_mark:       | Render selected |
 | :white_check_mark:      | :white_check_mark:       | Render selected + shaded |
-| :black_square_button:      | :black_square_button:       | Size the sprites (for current mode) |
+| :white_check_mark:      | :white_check_mark:       | Size the sprites (for current mode) |
 | :black_square_button:      | :black_square_button:       | Render with colourmapping for high depths |
-| :black_square_button:      | :black_square_button:       | Render clipped to graphics window |
+| :white_check_mark:      | :white_check_mark:       | Render clipped to graphics window |
 
 
 ### Commands
@@ -55,14 +55,12 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `WimpSpriteRender_Size` (demo module) |
-| :black_square_button:      | :black_square_button:       | `WimpSpriteRender_Render` (demo module) |
-| :black_square_button:      | :black_square_button:       | `WimpSpriteRender_Tile` (demo module) |
+| :white_check_mark:      | :white_check_mark:       | `WimpSpriteRender_Size` (demo module) |
+| :white_check_mark:      | :white_check_mark:       | `WimpSpriteRender_Render` (demo module) |
 
 
 
 ### Services
-
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|

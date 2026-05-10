@@ -195,7 +195,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | Wimp:Polling              | Asm   |           |           |
 | [Wimp:SWIs](Module_WindowManager_SWIs)                 | Asm   |           |           |
 | Wimp:SpritePools          | Asm   |           |           |
-| [Wimp:SpriteRender](Module_WindowManager_SpriteRender)         | Asm   | Stub      | Stub      |
+| [Wimp:SpriteRender](Module_WindowManager_SpriteRender)         | Asm   | Functional | Functional |
 | Wimp:Startup              | Asm   |           |           |
 | Wimp:TaskManagement       | Asm   |           |           |
 | [Wimp:Templates](Module_WindowManager_Templates)            | Asm   | Functional | Functional |
