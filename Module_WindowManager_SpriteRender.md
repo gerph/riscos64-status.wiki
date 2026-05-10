@@ -8,9 +8,9 @@
 
 ### Completeness
 
-| Functionality | Services | TOTAL |
-| --- | --- | --- |
-|  35.71% |   0.00% |  27.78% |
+| Functionality | SWIs | Services | TOTAL |
+| --- | --- | --- | --- |
+|  57.14% |   0.00% |   0.00% |  33.33% |
 
 
 
@@ -36,9 +36,9 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :white_check_mark:      | :white_check_mark:       | Render half size |
-| :white_check_mark:      | :black_square_button:       | Render shaded |
-| :white_check_mark:      | :black_square_button:       | Render selected |
-| :white_check_mark:      | :black_square_button:       | Render selected + shaded |
+| :white_check_mark:      | :white_check_mark:       | Render shaded |
+| :white_check_mark:      | :white_check_mark:       | Render selected |
+| :white_check_mark:      | :white_check_mark:       | Render selected + shaded |
 | :black_square_button:      | :black_square_button:       | Size the sprites (for current mode) |
 | :black_square_button:      | :black_square_button:       | Render with colourmapping for high depths |
 | :black_square_button:      | :black_square_button:       | Render clipped to graphics window |
@@ -53,7 +53,11 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 ### SWIs
 
 
-*None*
+| In 32bit | In 64 bit | Interface |
+|----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `WimpSpriteRender_Size` (demo module) |
+| :black_square_button:      | :black_square_button:       | `WimpSpriteRender_Render` (demo module) |
+| :black_square_button:      | :black_square_button:       | `WimpSpriteRender_Tile` (demo module) |
 
 
 
