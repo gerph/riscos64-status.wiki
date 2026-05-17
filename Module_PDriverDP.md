@@ -51,19 +51,24 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `Service_Reset` |
 | :black_square_button:      | :black_square_button:       | `Service_ModeChange` |
-| :black_square_button:      | :black_square_button:       | `Service_PDriverGetSharedMessagesFile` |
+| :black_square_button:      | :black_square_button:       | `Service_PDriverGetMessages` |
 | :black_square_button:      | :black_square_button:       | `Service_PDriverStarting` |
 | :black_square_button:      | :black_square_button:       | `Service_WimpReportError` |
 
+Service_PDumperStarting
 
 ### Vectors
 
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `?` |
+| :black_square_button:      | :black_square_button:       | `WrchV` |
+| :black_square_button:      | :black_square_button:       | `ByteV` |
 | :black_square_button:      | :black_square_button:       | `SpriteV` |
+| :black_square_button:      | :black_square_button:       | `DrawV` |
+| :black_square_button:      | :black_square_button:       | `ColourV` |
 
 
 ### Events
@@ -87,8 +92,8 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `?` |
 | :black_square_button:      | :black_square_button:       | `Service_PDriverGetMessages` |
+| :black_square_button:      | :black_square_button:       | `Service_PDumperStarting` |
 | :black_square_button:      | :black_square_button:       | `Service_PDumperDying` |
 | :black_square_button:      | :black_square_button:       | `Service_Print` |
 

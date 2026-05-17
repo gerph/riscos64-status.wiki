@@ -35,7 +35,6 @@
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | Graphics extension |
 | :black_square_button:      | :black_square_button:       | Printer driver |
-| :black_square_button:      | :black_square_button:       | Resourcefs files |
 
 ### Commands
 
@@ -51,13 +50,12 @@
 
 ### Services
 
-
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
+| :black_square_button:      | :black_square_button:       | `Service_Reset` |
 | :black_square_button:      | :black_square_button:       | `Service_ModeChange` |
-| :black_square_button:      | :black_square_button:       | `Service_PDriverGetSharedMessagesFile` |
+| :black_square_button:      | :black_square_button:       | `Service_PDriverGetMessages` |
 | :black_square_button:      | :black_square_button:       | `Service_PDriverStarting` |
-| :black_square_button:      | :black_square_button:       | `Service_ResourceFSStarting` |
 | :black_square_button:      | :black_square_button:       | `Service_WimpReportError` |
 
 
@@ -66,8 +64,11 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `?` |
+| :black_square_button:      | :black_square_button:       | `WrchV` |
+| :black_square_button:      | :black_square_button:       | `ByteV` |
 | :black_square_button:      | :black_square_button:       | `SpriteV` |
+| :black_square_button:      | :black_square_button:       | `DrawV` |
+| :black_square_button:      | :black_square_button:       | `ColourV` |
 
 
 ### Events
@@ -125,6 +126,4 @@
 * `MakePSFont`
 * `MessageTrans`
 * `PDriver`
-* `ResourceFS`
-
-
+* `Wimp`
