@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_InverseTable](https://ro64status.riscos.online/Module_InverseTable-01-400e00011f58d355.png)
+![Diagram from Module_InverseTable](https://ro64status.riscos.online/Module_InverseTable-01-6eb96e10b922bfb1.png)
 
 
 
@@ -10,7 +10,7 @@
 
 | SWIs | Services | Vectors | TOTAL |
 | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |
+|  50.00% |   8.33% |   0.00% |  16.67% |
 
 
 
@@ -44,8 +44,8 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `InverseTable_Calculate` (&4BF40) |
-| :black_square_button:      | :black_square_button:       | `InverseTable_SpriteTable` (&4BF41) |
+| :white_check_mark:      | :black_square_button:       | `InverseTable_Calculate` (&4BF40) |
+| :white_check_mark:      | :black_square_button:       | `InverseTable_SpriteTable` (&4BF41) |
 
 
 ### Services
@@ -58,7 +58,7 @@
 | :black_square_button:      | :black_square_button:       | `Service_Reset` |
 | :black_square_button:      | :black_square_button:       | `Service_ResourceFSDying` |
 | :black_square_button:      | :black_square_button:       | `Service_ResourceFSStarted` |
-| :black_square_button:      | :black_square_button:       | `Service_SwitchingOutputToSprite` |
+| :white_check_mark:      | :black_square_button:       | `Service_SwitchingOutputToSprite` |
 
 
 ### Vectors

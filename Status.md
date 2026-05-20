@@ -142,14 +142,14 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [SpriteExtend](Module_SpriteExtend)              | Asm/C |           |           |
 | [ColourMap](Module_ColourMap)                 | C     | -         |           |
 | [BlendTable](Module_BlendTable)                | C     | -         | Built     |
-| [InverseTable](Module_InverseTable)              | Asm   |           |           |
+| [InverseTable](Module_InverseTable)              | Asm   | Functional | Internals |
 | [DrawFile](Module_DrawFile)                  | C     | -         | Built<sup><a name="footnotereturn-19"></a>[note 15](#foodnote-drawfile)</sup>  |
 | [FontMap](Module_FontMap)                   | C     | -         |           |
 | [ZLib](Module_ZLib)                      | C     | -         | Built     |
 | [PNG](Module_PNG)                       | C     | -         |           |
 | ROMFonts                  | Asm   |           |           |
 | [FontManager](Module_FontManager)               | Asm   | Stub      | Stub      |
-| [SuperSample](Module_SuperSample)               | Asm   |           |           |
+| [SuperSample](Module_SuperSample)               | Asm   | Functional | Internals |
 | [ImageFileConvert](Module_ImageFileConvert)          | C     | -         |           |
 | [CompressJPEG](Module_CompressJPEG)              | C     | -         |           |
 | [ConvertPNG](Module_ConvertPNG)                | C     | -         |           |

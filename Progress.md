@@ -38,7 +38,7 @@ This document is automatically generated.
 
 ## Phase 5: Hardware wiring / Printer / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-05-9f110abfda1c4454.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-05-8a221eec5acbdfbc.png)
 
 
 ## Phase 6: Applications / advancing functionality

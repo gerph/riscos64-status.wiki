@@ -31,8 +31,8 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/supersample.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Super_Sample90` (&40D80) |
-| :black_square_button:      | :black_square_button:       | `Super_Sample45` (&40D81) |
+| :white_check_mark:      | :black_square_button:       | `Super_Sample90` (&40D80) |
+| :white_check_mark:      | :black_square_button:       | `Super_Sample45` (&40D81) |
 
 
 ### Services
