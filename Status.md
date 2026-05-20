@@ -205,7 +205,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | Wimp:WindowManagement     | Asm   |           |           |
 | Wimp:WindowRender         | Asm/C |           |           |
 | Wimp:WindowStacking       | Asm   |           |           |
-| [FilterManager](Module_FilterManager)             | Asm   |           |           |
+| [FilterManager](Module_FilterManager)             | Asm   | Internals | Internals |
 | [RedrawManager](Module_RedrawManager)             | Asm   |           |           |
 | [Desktop](Module_Desktop)                   | Asm   |           |           |
 | [IconBorderBeveled](Module_IconBorderBeveled)         | C     | -         | Built     |
