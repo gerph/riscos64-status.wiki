@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ShellCLI](https://ro64status.riscos.online/Module_ShellCLI-01-c09dfe3e1effa26e.png)
+![Diagram from Module_ShellCLI](https://ro64status.riscos.online/Module_ShellCLI-01-699d2ad5a8ab63f2.png)
 
 
 
@@ -10,7 +10,7 @@
 
 | Functionality | Commands | SWIs | Services | TOTAL |
 | --- | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+|   8.33% |  50.00% |  50.00% |   0.00% |  16.67% |
 
 
 
@@ -38,7 +38,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/shellcli.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Notice on how to return to desktop |
+| :white_check_mark:      | :black_square_button:       | Notice on how to return to desktop |
 | :black_square_button:      | :black_square_button:       | Command line prompt shown with `CLI$Prompt` |
 | :black_square_button:      | :black_square_button:       | Errors are reported |
 | :black_square_button:      | :black_square_button:       | Exits are trapped |
@@ -51,7 +51,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/shellcli.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `*ShellCLI` |
+| :white_check_mark:      | :black_square_button:       | `*ShellCLI` |
 
 
 ### SWIs
@@ -59,8 +59,8 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/shellcli.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Shell_Create` (&805C0) |
-| :black_square_button:      | :black_square_button:       | `Shell_Destroy` (&805C1) |
+| :white_check_mark:      | :black_square_button:       | `Shell_Create` (&805C0) |
+| :white_check_mark:      | :black_square_button:       | `Shell_Destroy` (&805C1) |
 
 
 ### Services

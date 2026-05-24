@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_CLIV](https://ro64status.riscos.online/Module_CLIV-01-873abd01bee317d3.png)
+![Diagram from Module_CLIV](https://ro64status.riscos.online/Module_CLIV-01-809d1a119f2e9a7d.png)
 
 
 
@@ -10,7 +10,7 @@
 
 | Functionality | Services | Vectors | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+|  20.83% |   0.00% |  50.00% |   0.00% |  19.64% |
 
 
 
@@ -38,22 +38,22 @@ from modules, filesystems and aliases.
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Cli processor |
-| :black_square_button:      | :black_square_button:       | Terminators for strings are 0, 10, 13 |
-| :black_square_button:      | :black_square_button:       | Leading space and `*` characters skipped |
-| :black_square_button:      | :black_square_button:       | Leading `|` or terminating character makes the command return without error |
-| :black_square_button:      | :black_square_button:       | Command length must not exceed limit. |
+| :white_check_mark:      | :black_square_button:       | Cli processor |
+| :white_check_mark:      | :black_square_button:       | Terminators for strings are 0, 10, 13 |
+| :white_check_mark:      | :black_square_button:       | Leading space and `*` characters skipped |
+| :white_check_mark:      | :black_square_button:       | Leading `|` or terminating character makes the command return without error |
+| :white_check_mark:      | :black_square_button:       | Command length must not exceed limit. |
 | :black_square_button:      | :black_square_button:       | Parse any redirection in the CLI in the form `{` ` ` redirection ` ` filename `}` (for `>`, `<` and `>>`) |
 | :black_square_button:      | :black_square_button:       | Redirection may be repeated within the `{}` string. |
-| :black_square_button:      | :black_square_button:       | Filesystem name prefixes of -<fs>- or <fs>: change the temporary filesystem |
+| :white_check_mark:      | :black_square_button:       | Filesystem name prefixes of -<fs>- or <fs>: change the temporary filesystem |
 | :black_square_button:      | :black_square_button:       | Module name prefix of `<module>:` directs to just that module. |
 | :black_square_button:      | :black_square_button:       | Module name prefix of `Module#<module>:` case insensitive. |
 | :black_square_button:      | :black_square_button:       | Modules selected by prefix are made preferred. |
 | :black_square_button:      | :black_square_button:       | Leading `/` causes a file to be run. |
-| :black_square_button:      | :black_square_button:       | Leading `%` skips alias checks. |
-| :black_square_button:      | :black_square_button:       | `.` is looked up in aliases first, but if fails, becomes an explicit `FSControl_CAT` |
-| :black_square_button:      | :black_square_button:       | Command is checked against `Alias$<command>` with `.` terminator treated as a wildcard. |
-| :black_square_button:      | :black_square_button:       | Aliases have `OS_SubstituteArgs` to replace `%` sequences. |
+| :white_check_mark:      | :black_square_button:       | Leading `%` skips alias checks. |
+| :white_check_mark:      | :black_square_button:       | `.` is looked up in aliases first, but if fails, becomes an explicit `FSControl_CAT` |
+| :white_check_mark:      | :black_square_button:       | Command is checked against `Alias$<command>` with `.` terminator treated as a wildcard. |
+| :white_check_mark:      | :black_square_button:       | Aliases have `OS_SubstituteArgs` to replace `%` sequences. |
 | :black_square_button:      | :black_square_button:       | Look at the module table for all commands (non-FS commands) |
 | :black_square_button:      | :black_square_button:       | Look at the module table for the FS commands of the current FS |
 | :black_square_button:      | :black_square_button:       | Look at the module table for the FS commands of the secondary FS |
@@ -89,7 +89,7 @@ from modules, filesystems and aliases.
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `CliV` |
+| :white_check_mark:      | :black_square_button:       | `CliV` |
 
 
 ### Events

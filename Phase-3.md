@@ -43,7 +43,7 @@ in C.
 | Kernel:DAs                | Kernel         | Internals |
 | [Kernel:Modules](Module_Kernel_Modules)            | Kernel         | Functional |
 | [Kernel:Vectors](Module_Kernel_Vectors)            | Kernel         | Functional |
-| Kernel:Heap               | Kernel         | Functional |
+| [Kernel:Heap](Module_Kernel_Heap)               | Kernel         | Functional |
 | [Kernel:VDU](Module_Kernel_VDU)                | Kernel         | Stub |
 | [OSSWIs](Module_OSSWIs)                    | Kernel         | Functional |
 | [TimerManager](Module_TimerManager)              | HW             | Functional |
@@ -101,4 +101,4 @@ The faded sections indicate the intended scope of the phase.
 
 The marked sections indicate completed functionality of components.
 
-![Diagram from Phase-3](https://ro64status.riscos.online/Phase-3-01-9f116b4f506969ec.png)
+![Diagram from Phase-3](https://ro64status.riscos.online/Phase-3-01-050c51b0a3af8487.png)

@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_SoundScheduler](https://ro64status.riscos.online/Module_SoundScheduler-01-b99e779d6b0e7758.png)
+![Diagram from Module_SoundScheduler](https://ro64status.riscos.online/Module_SoundScheduler-01-c2ec8c6731664c8e.png)
 
 
 
@@ -10,7 +10,7 @@
 
 | Commands | SWIs | Services | Uses Services | Uses Events | TOTAL |
 | --- | --- | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+|  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
 
@@ -39,8 +39,8 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `*QSound` |
-| :black_square_button:      | :black_square_button:       | `*Tempo` |
+| :white_check_mark:      | :black_square_button:       | `*QSound` |
+| :white_check_mark:      | :black_square_button:       | `*Tempo` |
 
 
 ### SWIs
@@ -48,15 +48,15 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Sound_QInit` (&401C0) |
-| :black_square_button:      | :black_square_button:       | `Sound_QSchedule` (&401C1) |
-| :black_square_button:      | :black_square_button:       | `Sound_QRemove` (&401C2) |
-| :black_square_button:      | :black_square_button:       | `Sound_QFree` (&401C3) |
-| :black_square_button:      | :black_square_button:       | `Sound_QSDispatch` (&401C4) |
-| :black_square_button:      | :black_square_button:       | `Sound_QTempo` (&401C5) |
-| :black_square_button:      | :black_square_button:       | `Sound_QBeat` (&401C6) |
-| :black_square_button:      | :black_square_button:       | `Sound_QInterface` (&401C7) |
-| :black_square_button:      | :black_square_button:       | `Sound_QSchedule32` (&401C8) |
+| :white_check_mark:      | :black_square_button:       | `Sound_QInit` (&401C0) |
+| :white_check_mark:      | :black_square_button:       | `Sound_QSchedule` (&401C1) |
+| :white_check_mark:      | :black_square_button:       | `Sound_QRemove` (&401C2) |
+| :white_check_mark:      | :black_square_button:       | `Sound_QFree` (&401C3) |
+| :white_check_mark:      | :black_square_button:       | `Sound_QSDispatch` (&401C4) |
+| :white_check_mark:      | :black_square_button:       | `Sound_QTempo` (&401C5) |
+| :white_check_mark:      | :black_square_button:       | `Sound_QBeat` (&401C6) |
+| :white_check_mark:      | :black_square_button:       | `Sound_QInterface` (&401C7) |
+| :white_check_mark:      | :black_square_button:       | `Sound_QSchedule32` (&401C8) |
 
 
 ### Services
@@ -64,8 +64,8 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Service_Reset` |
-| :black_square_button:      | :black_square_button:       | `Service_Sound` |
+| :white_check_mark:      | :black_square_button:       | `Service_Reset` |
+| :white_check_mark:      | :black_square_button:       | `Service_Sound` |
 
 
 ### Vectors
@@ -95,7 +95,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Service_Sound` |
+| :white_check_mark:      | :black_square_button:       | `Service_Sound` |
 
 
 ### Vectors
@@ -109,7 +109,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Event_Sound` |
+| :white_check_mark:      | :black_square_button:       | `Event_Sound` |
 
 
 ### UpCalls

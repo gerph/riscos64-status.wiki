@@ -18,22 +18,22 @@ This document is automatically generated.
 
 ## Phase 1: Simple modules and stubs
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-01-9cc39a2622c34a0e.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-01-b71bc5f46d62facd.png)
 
 
 ## Phase 2: Stub implemented / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-02-74ce1bf3ea2ad7ef.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-02-98f926acdd4e6f50.png)
 
 
 ## Phase 3: Stack wiring / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-03-9f116b4f506969ec.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-03-050c51b0a3af8487.png)
 
 
 ## Phase 4: Desktop / Networking / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-04-8d34c18d77041ab7.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-04-20b77859be75863d.png)
 
 
 ## Phase 5: Hardware wiring / Printer / advancing functionality

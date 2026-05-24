@@ -10,7 +10,7 @@
 
 | Functionality | Commands | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- | --- |
-|   0.00% |   0.00% | 100.00% |   0.00% | 100.00% |  61.54% |
+|   0.00% | 100.00% | 100.00% |   0.00% | 100.00% |  65.38% |
 
 
 
@@ -49,7 +49,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/filterman.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `*Filters` |
+| :white_check_mark:      | :white_check_mark:       | `*Filters` |
 
 
 ### SWIs

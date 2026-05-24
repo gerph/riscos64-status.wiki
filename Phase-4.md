@@ -36,7 +36,7 @@ implementation (if any should even be produced).
 | Kernel:DAs                | Kernel         | Functional |
 | [Kernel:VDU](Module_Kernel_VDU)                | Kernel         | Functional |
 | Kernel:Graphics           | Kernel         | Functional |
-| Kernel:Sprites            | Kernel         | Functional |
+| [Kernel:Sprites](Module_Kernel_Sprites)            | Kernel         | Functional |
 | Kernel:Exceptions         | Kernel         | Functional |
 | Kernel:ProgEnv            | Kernel         | Functional |
 | Kernel:Time               | Kernel         | Functional |
@@ -100,4 +100,4 @@ The faded sections indicate the intended scope of the phase.
 
 The marked sections indicate completed functionality of components.
 
-![Diagram from Phase-4](https://ro64status.riscos.online/Phase-4-01-8d34c18d77041ab7.png)
+![Diagram from Phase-4](https://ro64status.riscos.online/Phase-4-01-20b77859be75863d.png)
