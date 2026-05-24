@@ -10,7 +10,7 @@
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|  26.79% |  25.00% |  26.72% |
+|  30.36% |  25.00% |  30.17% |
 
 
 
@@ -33,8 +33,8 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Plain borders |
-| :black_square_button:      | :black_square_button:       | Filled background (desktop colours) |
+| :white_check_mark:      | :black_square_button:       | Plain borders |
+| :white_check_mark:      | :black_square_button:       | Filled background (desktop colours) |
 | :white_check_mark:      | :black_square_button:       | Text in desktop font (system font) |
 | :white_check_mark:      | :black_square_button:       | Text in desktop font (antialiased) |
 | :white_check_mark:      | :black_square_button:       | Coloured text (desktop colours) |
@@ -55,7 +55,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 | :black_square_button:      | :black_square_button:       | Selected icon (colouring) |
 | :black_square_button:      | :black_square_button:       | Selected icon (text) |
 | :black_square_button:      | :black_square_button:       | Selected icon (sprite) |
-| :black_square_button:      | :black_square_button:       | Selected icon (sprite, with alternate) |
+| :white_check_mark:      | :black_square_button:       | Selected icon (sprite, with alternate) |
 | :white_check_mark:      | :black_square_button:       | Small sprites |
 | :black_square_button:      | :black_square_button:       | Shaded icon without text |
 | :black_square_button:      | :black_square_button:       | Shaded icon text |
@@ -81,7 +81,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 | :white_check_mark:      | :black_square_button:       | Multi-line (L validation) |
 | :black_square_button:      | :black_square_button:       | Multi-line (L validation + line spacing) |
 | :black_square_button:      | :black_square_button:       | Colourmap (T validation) |
-| :black_square_button:      | :black_square_button:       | Overlong text does not show outside icon |
+| :white_check_mark:      | :black_square_button:       | Overlong text does not show outside icon |
 | :black_square_button:      | :black_square_button:       | Oversized sprite does not show outside icon |
 | :black_square_button:      | :black_square_button:       | Border fill calls IconBorder filter |
 | :black_square_button:      | :black_square_button:       | Border sizing calls IconBorder filter |
