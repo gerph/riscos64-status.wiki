@@ -18,7 +18,7 @@ This document is automatically generated.
 
 ## Phase 1: Simple modules and stubs
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-01-b71bc5f46d62facd.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-01-440bd5f3eb3fd946.png)
 
 
 ## Phase 2: Stub implemented / advancing functionality
@@ -38,7 +38,7 @@ This document is automatically generated.
 
 ## Phase 5: Hardware wiring / Printer / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-05-8a221eec5acbdfbc.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-05-389a32a8d557d385.png)
 
 
 ## Phase 6: Applications / advancing functionality

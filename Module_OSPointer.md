@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_OSPointer](https://ro64status.riscos.online/Module_OSPointer-01-b1243bcaaa0aa187.png)
+![Diagram from Module_OSPointer](https://ro64status.riscos.online/Module_OSPointer-01-7ca9acbcc1bb217a.png)
 
 
 
@@ -10,7 +10,7 @@
 
 | Functionality | Services | Vectors | Events | Uses Vectors | Uses Events | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+| 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
 
 
 
@@ -30,8 +30,8 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Buffers |
-| :black_square_button:      | :black_square_button:       | Os swis |
+| :white_check_mark:      | :white_check_mark:       | Buffers |
+| :white_check_mark:      | :white_check_mark:       | Os swis |
 
 ### Commands
 
@@ -50,9 +50,9 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Service_BufferStarting` |
-| :black_square_button:      | :black_square_button:       | `Service_DisplayChanged` |
-| :black_square_button:      | :black_square_button:       | `Service_ModeChange` |
+| :white_check_mark:      | :white_check_mark:       | `Service_BufferStarting` |
+| :white_check_mark:      | :white_check_mark:       | `Service_DisplayChanged` |
+| :white_check_mark:      | :white_check_mark:       | `Service_ModeChange` |
 
 
 ### Vectors
@@ -60,11 +60,11 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `ByteV` |
-| :black_square_button:      | :black_square_button:       | `EventV` |
-| :black_square_button:      | :black_square_button:       | `KEYV` |
-| :black_square_button:      | :black_square_button:       | `MouseV` |
-| :black_square_button:      | :black_square_button:       | `WordV` |
+| :white_check_mark:      | :white_check_mark:       | `ByteV` |
+| :white_check_mark:      | :white_check_mark:       | `EventV` |
+| :white_check_mark:      | :white_check_mark:       | `KEYV` |
+| :white_check_mark:      | :white_check_mark:       | `MouseV` |
+| :white_check_mark:      | :white_check_mark:       | `WordV` |
 
 
 ### Events
@@ -72,8 +72,8 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Event_Expansion` |
-| :black_square_button:      | :black_square_button:       | `Event_VSync` |
+| :white_check_mark:      | :white_check_mark:       | `Event_Expansion` |
+| :white_check_mark:      | :white_check_mark:       | `Event_VSync` |
 
 
 ### UpCalls
@@ -97,11 +97,11 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `INSV` |
-| :black_square_button:      | :black_square_button:       | `KEYV` |
-| :black_square_button:      | :black_square_button:       | `PointerV` |
-| :black_square_button:      | :black_square_button:       | `REMV` |
-| :black_square_button:      | :black_square_button:       | `VideoV` |
+| :white_check_mark:      | :white_check_mark:       | `INSV` |
+| :white_check_mark:      | :white_check_mark:       | `KEYV` |
+| :white_check_mark:      | :white_check_mark:       | `PointerV` |
+| :white_check_mark:      | :white_check_mark:       | `REMV` |
+| :white_check_mark:      | :white_check_mark:       | `VideoV` |
 
 
 ### Events
@@ -109,9 +109,9 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Event_Expansion` |
-| :black_square_button:      | :black_square_button:       | `Event_Keyboard` |
-| :black_square_button:      | :black_square_button:       | `Event_Mouse` |
+| :white_check_mark:      | :white_check_mark:       | `Event_Expansion` |
+| :white_check_mark:      | :white_check_mark:       | `Event_Keyboard` |
+| :white_check_mark:      | :white_check_mark:       | `Event_Mouse` |
 
 
 ### UpCalls
