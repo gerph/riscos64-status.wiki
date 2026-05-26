@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_BufferManager](https://ro64status.riscos.online/Module_BufferManager-01-5585eb34049fe1c9.png)
+![Diagram from Module_BufferManager](https://ro64status.riscos.online/Module_BufferManager-01-8aa2d07c9e4e59f9.png)
 
 
 

@@ -18,7 +18,7 @@ This document is automatically generated.
 
 ## Phase 1: Simple modules and stubs
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-01-440bd5f3eb3fd946.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-01-af83e783577749e2.png)
 
 
 ## Phase 2: Stub implemented / advancing functionality

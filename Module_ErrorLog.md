@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ErrorLog](https://ro64status.riscos.online/Module_ErrorLog-01-99180b7d22ed94d4.png)
+![Diagram from Module_ErrorLog](https://ro64status.riscos.online/Module_ErrorLog-01-3b27411b88870ba7.png)
 
 
 
@@ -10,7 +10,7 @@
 
 | Functionality | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- |
-|  50.00% |  50.00% |  50.00% |  50.00% |
+| 100.00% | 100.00% | 100.00% | 100.00% |
 
 
 
@@ -31,7 +31,8 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | License info |
+| :white_check_mark:      | :white_check_mark:       | License info |
+| :white_check_mark:      | :white_check_mark:       | Traps Wimp reported errors to SysLog |
 
 ### Commands
 
@@ -50,9 +51,9 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | `Service_ErrorEnding` |
-| :white_check_mark:      | :black_square_button:       | `Service_ErrorStarting` |
-| :white_check_mark:      | :black_square_button:       | `Service_TaskManagerAcknowledgements` |
+| :white_check_mark:      | :white_check_mark:       | `Service_ErrorEnding` |
+| :white_check_mark:      | :white_check_mark:       | `Service_ErrorStarting` |
+| :white_check_mark:      | :white_check_mark:       | `Service_TaskManagerAcknowledgements` |
 
 
 ### Vectors
@@ -82,7 +83,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | `Service_TaskManagerAcknowledgements` |
+| :white_check_mark:      | :white_check_mark:       | `Service_TaskManagerAcknowledgements` |
 
 
 ### Vectors

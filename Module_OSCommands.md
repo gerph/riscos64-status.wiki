@@ -8,9 +8,9 @@
 
 ### Completeness
 
-| Commands | Uses Services | TOTAL |
-| --- | --- | --- |
-|  50.00% |   0.00% |  42.42% |
+| Functionality | Commands | Uses Services | TOTAL |
+| --- | --- | --- | --- |
+|   0.00% |  53.57% |   0.00% |  44.12% |
 
 
 
@@ -32,8 +32,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-
-*None found*
+| :black_square_button:      | :black_square_button:       | `*Help` code commands |
 
 ### Commands
 
@@ -47,10 +46,10 @@
 | :white_check_mark:      | :white_check_mark:       | `*Echo` |
 | :white_check_mark:      | :white_check_mark:       | `*Error` |
 | :white_check_mark:      | :white_check_mark:       | `*FX` |
-| :black_square_button:      | :black_square_button:       | `*FileCommands` |
+| :black_square_button:      | :black_square_button:       | `*Help FileCommands` |
 | :black_square_button:      | :black_square_button:       | `*GO` |
 | :black_square_button:      | :black_square_button:       | `*GOS` |
-| :black_square_button:      | :black_square_button:       | `*Help` |
+| :white_check_mark:      | :white_check_mark:       | `*Help` |
 | :white_check_mark:      | :white_check_mark:       | `*IF` |
 | :black_square_button:      | :black_square_button:       | `*Ignore` |
 | :white_check_mark:      | :white_check_mark:       | `*Key` |
