@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_ConvertClear](https://ro64status.riscos.online/Module_ConvertClear-01-30a971bc5c248602.png)
+![Diagram from Module_ConvertClear](https://ro64status.riscos.online/Module_ConvertClear-01-8292d4426896e50d.png)
 
 
 
@@ -10,7 +10,7 @@
 
 | Functionality | TOTAL |
 | --- | --- |
-|   0.00% |   0.00% |
+| 100.00% | 100.00% |
 
 
 
@@ -28,7 +28,7 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Image conversion |
+| :white_check_mark:      | :white_check_mark:       | Image conversion |
 
 ### Commands
 

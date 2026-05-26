@@ -43,7 +43,7 @@ This document is automatically generated.
 
 ## Phase 6: Applications / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-06-39969a80f9bd42b8.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-06-86e5120c4b16db4b.png)
 
 
 ## Phase 7: Compatibility and future proofing

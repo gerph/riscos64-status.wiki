@@ -159,7 +159,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [ConvertSprite](Module_ConvertSprite)             | C     | -         |           |
 | [ConvertSun](Module_ConvertSun)                | C     | -         | Built     |
 | [ConvertXBM](Module_ConvertXBM)                | C     | -         | Built     |
-| [ConvertClear](Module_ConvertClear)              | Asm   |           |           |
+| [ConvertClear](Module_ConvertClear)              | Asm   | Functional | Functional |
 | [ImageFileRender](Module_ImageFileRender)           | C     | -         | Functional |
 | [ImageFileRender_Artworks](Module_ImageFileRender_Artworks)  | C     | -         |           |
 | [Zipper](Module_Zipper)                    | C     | -         |           |
