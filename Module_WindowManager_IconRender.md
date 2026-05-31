@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_WindowManager_IconRender](https://ro64status.riscos.online/Module_WindowManager_IconRender-01-ecb32d1f451500df.png)
+![Diagram from Module_WindowManager_IconRender](https://ro64status.riscos.online/Module_WindowManager_IconRender-01-25be06bdc5f290b5.png)
 
 
 
@@ -10,7 +10,7 @@
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|  30.36% |  25.00% |  30.17% |
+|  76.67% |  50.00% |  75.81% |
 
 
 
@@ -33,62 +33,66 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | Plain borders |
-| :white_check_mark:      | :black_square_button:       | Filled background (desktop colours) |
+| :white_check_mark:      | :white_check_mark:       | Plain borders |
+| :white_check_mark:      | :white_check_mark:       | Filled background (desktop colours) |
 | :white_check_mark:      | :black_square_button:       | Text in desktop font (system font) |
-| :white_check_mark:      | :black_square_button:       | Text in desktop font (antialiased) |
-| :white_check_mark:      | :black_square_button:       | Coloured text (desktop colours) |
-| :white_check_mark:      | :black_square_button:       | Text in icon |
+| :white_check_mark:      | :white_check_mark:       | Text in desktop font (antialiased) |
+| :white_check_mark:      | :white_check_mark:       | Coloured text (desktop colours) |
+| :white_check_mark:      | :white_check_mark:       | Text in icon |
 | :black_square_button:      | :black_square_button:       | Text in icon (12 chars) |
-| :white_check_mark:      | :black_square_button:       | Text indirected |
+| :white_check_mark:      | :white_check_mark:       | Text indirected |
 | :white_check_mark:      | :black_square_button:       | Sprite in icon |
 | :white_check_mark:      | :black_square_button:       | Sprite indirected (wimp pool) |
 | :black_square_button:      | :black_square_button:       | Sprite indirected (window pool) |
-| :white_check_mark:      | :black_square_button:       | Text+Sprite in icon |
+| :white_check_mark:      | :white_check_mark:       | Text+Sprite in icon |
 | :white_check_mark:      | :black_square_button:       | Text+Sprite indirected (no S validation) |
-| :white_check_mark:      | :black_square_button:       | Text+Sprite indirected (with S validation) |
-| :white_check_mark:      | :black_square_button:       | Text left aligned |
-| :white_check_mark:      | :black_square_button:       | Text right aligned |
-| :white_check_mark:      | :black_square_button:       | Text centre aligned |
-| :white_check_mark:      | :black_square_button:       | Text+Sprite left aligned |
-| :white_check_mark:      | :black_square_button:       | Text+Sprite right aligned |
-| :black_square_button:      | :black_square_button:       | Selected icon (colouring) |
-| :black_square_button:      | :black_square_button:       | Selected icon (text) |
-| :black_square_button:      | :black_square_button:       | Selected icon (sprite) |
-| :white_check_mark:      | :black_square_button:       | Selected icon (sprite, with alternate) |
-| :white_check_mark:      | :black_square_button:       | Small sprites |
-| :black_square_button:      | :black_square_button:       | Shaded icon without text |
-| :black_square_button:      | :black_square_button:       | Shaded icon text |
-| :black_square_button:      | :black_square_button:       | Shaded icon text and fill |
-| :black_square_button:      | :black_square_button:       | Shaded icon sprite |
-| :black_square_button:      | :black_square_button:       | Shaded icon sprite and text |
-| :black_square_button:      | :black_square_button:       | Shaded icon sprite and text |
-| :black_square_button:      | :black_square_button:       | Shaded icon sprite, text and fill |
-| :white_check_mark:      | :black_square_button:       | R1 validation |
-| :white_check_mark:      | :black_square_button:       | R2 validation |
-| :white_check_mark:      | :black_square_button:       | R3 validation |
-| :white_check_mark:      | :black_square_button:       | R4 validation |
-| :white_check_mark:      | :black_square_button:       | R5 validation |
-| :white_check_mark:      | :black_square_button:       | R6 validation |
-| :white_check_mark:      | :black_square_button:       | R7 validation |
-| :white_check_mark:      | :black_square_button:       | R validation with wimp colour specifiers |
-| :white_check_mark:      | :black_square_button:       | Text with true colour (C validation) |
-| :white_check_mark:      | :black_square_button:       | Filled with true colour (C validation) |
-| :white_check_mark:      | :black_square_button:       | Bordered with true colour (C validation) |
+| :white_check_mark:      | :white_check_mark:       | Text+Sprite indirected (with S validation) |
+| :white_check_mark:      | :white_check_mark:       | Text left aligned |
+| :white_check_mark:      | :white_check_mark:       | Text right aligned |
+| :white_check_mark:      | :white_check_mark:       | Text centre aligned |
+| :white_check_mark:      | :white_check_mark:       | Text+Sprite left aligned |
+| :white_check_mark:      | :white_check_mark:       | Text+Sprite right aligned |
+| :white_check_mark:      | :white_check_mark:       | Selected icon (colouring) |
+| :white_check_mark:      | :white_check_mark:       | Selected icon (text) |
+| :white_check_mark:      | :white_check_mark:       | Selected icon (sprite) |
+| :white_check_mark:      | :white_check_mark:       | Selected icon (sprite, with alternate) |
+| :white_check_mark:      | :white_check_mark:       | Small sprites |
+| :white_check_mark:      | :white_check_mark:       | Shaded icon without text |
+| :white_check_mark:      | :white_check_mark:       | Shaded icon text |
+| :white_check_mark:      | :white_check_mark:       | Shaded icon text and fill |
+| :white_check_mark:      | :white_check_mark:       | Shaded icon sprite |
+| :black_square_button:      | :black_square_button:       | Shaded icon sprite and text, no fill |
+| :white_check_mark:      | :white_check_mark:       | Shaded icon sprite, text and fill |
+| :white_check_mark:      | :white_check_mark:       | R1 validation |
+| :white_check_mark:      | :white_check_mark:       | R2 validation |
+| :white_check_mark:      | :white_check_mark:       | R3 validation |
+| :white_check_mark:      | :white_check_mark:       | R4 validation |
+| :white_check_mark:      | :white_check_mark:       | R5 validation |
+| :white_check_mark:      | :white_check_mark:       | R6 validation |
+| :white_check_mark:      | :white_check_mark:       | R7 validation |
+| :white_check_mark:      | :white_check_mark:       | R validation with wimp colour specifiers |
+| :white_check_mark:      | :white_check_mark:       | Text with true colour (C validation) |
+| :white_check_mark:      | :white_check_mark:       | Filled with true colour (C validation) |
+| :white_check_mark:      | :white_check_mark:       | Bordered with true colour (C validation) |
 | :black_square_button:      | :black_square_button:       | R validation with true colour (C validation) |
-| :white_check_mark:      | :black_square_button:       | Password (D validation) |
+| :white_check_mark:      | :white_check_mark:       | Password (D validation) |
 | :black_square_button:      | :black_square_button:       | Font icons (F validation) |
-| :white_check_mark:      | :black_square_button:       | Multi-line (L validation) |
+| :white_check_mark:      | :white_check_mark:       | Multi-line (L validation) |
+| :white_check_mark:      | :white_check_mark:       | Multi-line+Sprite (L validation) |
+| :white_check_mark:      | :white_check_mark:       | Multi-line, left aligned (L validation) |
+| :white_check_mark:      | :white_check_mark:       | Multi-line, right aligned (L validation) |
+| :white_check_mark:      | :white_check_mark:       | Multi-line, centre aligned (L validation) |
+| :white_check_mark:      | :white_check_mark:       | Multi-line, bottom aligned (L validation) |
 | :black_square_button:      | :black_square_button:       | Multi-line (L validation + line spacing) |
 | :black_square_button:      | :black_square_button:       | Colourmap (T validation) |
-| :white_check_mark:      | :black_square_button:       | Overlong text does not show outside icon |
+| :white_check_mark:      | :white_check_mark:       | Overlong text does not show outside icon |
 | :black_square_button:      | :black_square_button:       | Oversized sprite does not show outside icon |
 | :black_square_button:      | :black_square_button:       | Border fill calls IconBorder filter |
 | :black_square_button:      | :black_square_button:       | Border sizing calls IconBorder filter |
 | :black_square_button:      | :black_square_button:       | Border outline calls IconBorder filter |
 | :black_square_button:      | :black_square_button:       | Border colouring calls IconBorder filter |
-| :black_square_button:      | :black_square_button:       | `Wimp_PlotIcon` plot outside of redraw loop |
-| :white_check_mark:      | :black_square_button:       | `Wimp_PlotIcon` plot with window supplied ('KSAT') |
+| :white_check_mark:      | :white_check_mark:       | `Wimp_PlotIcon` plot outside of redraw loop |
+| :white_check_mark:      | :white_check_mark:       | `Wimp_PlotIcon` plot with window supplied ('KSAT') |
 
 
 For icon positioning table, consult: https://www.riscosopen.org/forum/forums/5/topics/18886
@@ -104,7 +108,7 @@ For icon positioning table, consult: https://www.riscosopen.org/forum/forums/5/t
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | `WimpPlotIcon_PlotIcon` (&400E2) (Dummy module) |
+| :white_check_mark:      | :white_check_mark:       | `WimpPlotIcon_PlotIcon` (&400E2) (Dummy module) |
 | :black_square_button:      | :black_square_button:       | `Wimp_PlotIcon` (&400E2) |
 
 

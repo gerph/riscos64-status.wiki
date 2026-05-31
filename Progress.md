@@ -33,7 +33,7 @@ This document is automatically generated.
 
 ## Phase 4: Desktop / Networking / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-04-20b77859be75863d.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-04-fa9b812ccbd9da24.png)
 
 
 ## Phase 5: Hardware wiring / Printer / advancing functionality

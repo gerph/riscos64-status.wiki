@@ -182,7 +182,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | Wimp:ErrorBox             | Asm   |           |           |
 | [Wimp:Fonts](Module_WindowManager_Fonts)                | Asm   |           |           |
 | Wimp:IconBorders          | Asm/C |           |           |
-| [Wimp:IconRender](Module_WindowManager_IconRender)           | Asm   | Internals | Internals |
+| [Wimp:IconRender](Module_WindowManager_IconRender)           | Asm   | Functional | Functional |
 | Wimp:Interaction          | Asm   |           |           |
 | [Wimp:Introspection](Module_WindowManager_Introspection)        | Asm   |           |           |
 | Wimp:Memory               | Asm   |           |           |
