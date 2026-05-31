@@ -23,7 +23,7 @@ This document is automatically generated.
 
 ## Phase 2: Stub implemented / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-02-5d0e11f6c489959e.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-02-9f329af3b16957b5.png)
 
 
 ## Phase 3: Stack wiring / advancing functionality

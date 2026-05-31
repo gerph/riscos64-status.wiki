@@ -43,48 +43,48 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `CD_ReadData` (&41241) |
-| :black_square_button:      | :black_square_button:       | `CD_SeekTo` (&41242) |
-| :black_square_button:      | :black_square_button:       | `CD_DriveStatus` (&41243) |
-| :black_square_button:      | :black_square_button:       | `CD_DriveReady` (&41244) |
-| :black_square_button:      | :black_square_button:       | `CD_GetParameters` (&41245) |
-| :black_square_button:      | :black_square_button:       | `CD_SetParameters` (&41246) |
-| :black_square_button:      | :black_square_button:       | `CD_OpenDrawer` (&41247) |
-| :black_square_button:      | :black_square_button:       | `CD_EjectButton` (&41248) |
-| :black_square_button:      | :black_square_button:       | `CD_EnquireAddress` (&41249) |
-| :black_square_button:      | :black_square_button:       | `CD_EnquireDataMode` (&4124A) |
-| :black_square_button:      | :black_square_button:       | `CD_PlayAudio` (&4124B) |
-| :black_square_button:      | :black_square_button:       | `CD_PlayTrack` (&4124C) |
-| :black_square_button:      | :black_square_button:       | `CD_AudioPause` (&4124D) |
-| :black_square_button:      | :black_square_button:       | `CD_EnquireTrack` (&4124E) |
-| :black_square_button:      | :black_square_button:       | `CD_ReadSubChannel` (&4124F) |
-| :black_square_button:      | :black_square_button:       | `CD_CheckDrive` (&41250) |
-| :black_square_button:      | :black_square_button:       | `CD_DiscChanged` (&41251) |
-| :black_square_button:      | :black_square_button:       | `CD_StopDisc` (&41252) |
-| :black_square_button:      | :black_square_button:       | `CD_DiscUsed` (&41253) |
-| :black_square_button:      | :black_square_button:       | `CD_AudioStatus` (&41254) |
-| :black_square_button:      | :black_square_button:       | `CD_Inquiry` (&41255) |
-| :black_square_button:      | :black_square_button:       | `CD_DiscHasChanged` (&41256) |
-| :black_square_button:      | :black_square_button:       | `CD_Control` (&41257) |
-| :black_square_button:      | :black_square_button:       | `CD_Supported` (&41258) |
-| :black_square_button:      | :black_square_button:       | `CD_Prefetch` (&41259) |
-| :black_square_button:      | :black_square_button:       | `CD_Reset` (&4125A) |
-| :black_square_button:      | :black_square_button:       | `CD_CloseDrawer` (&4125B) |
-| :black_square_button:      | :black_square_button:       | `CD_IsDrawerLocked` (&4125C) |
-| :black_square_button:      | :black_square_button:       | `CD_AudioControl` (&4125D) |
+| [x]      | [x]       | `CD_ReadData` (&41241) |
+| [x]      | [x]       | `CD_SeekTo` (&41242) |
+| [x]      | [x]       | `CD_DriveStatus` (&41243) |
+| [x]      | [x]       | `CD_DriveReady` (&41244) |
+| [x]      | [x]       | `CD_GetParameters` (&41245) |
+| [x]      | [x]       | `CD_SetParameters` (&41246) |
+| [x]      | [x]       | `CD_OpenDrawer` (&41247) |
+| [x]      | [x]       | `CD_EjectButton` (&41248) |
+| [x]      | [x]       | `CD_EnquireAddress` (&41249) |
+| [x]      | [x]       | `CD_EnquireDataMode` (&4124A) |
+| [x]      | [x]       | `CD_PlayAudio` (&4124B) |
+| [x]      | [x]       | `CD_PlayTrack` (&4124C) |
+| [x]      | [x]       | `CD_AudioPause` (&4124D) |
+| [x]      | [x]       | `CD_EnquireTrack` (&4124E) |
+| [x]      | [x]       | `CD_ReadSubChannel` (&4124F) |
+| [x]      | [x]       | `CD_CheckDrive` (&41250) |
+| [x]      | [x]       | `CD_DiscChanged` (&41251) |
+| [x]      | [x]       | `CD_StopDisc` (&41252) |
+| [x]      | [x]       | `CD_DiscUsed` (&41253) |
+| [x]      | [x]       | `CD_AudioStatus` (&41254) |
+| [x]      | [x]       | `CD_Inquiry` (&41255) |
+| [x]      | [x]       | `CD_DiscHasChanged` (&41256) |
+| [x]      | [x]       | `CD_Control` (&41257) |
+| [x]      | [x]       | `CD_Supported` (&41258) |
+| [x]      | [x]       | `CD_Prefetch` (&41259) |
+| [x]      | [x]       | `CD_Reset` (&4125A) |
+| [x]      | [x]       | `CD_CloseDrawer` (&4125B) |
+| [x]      | [x]       | `CD_IsDrawerLocked` (&4125C) |
+| [x]      | [x]       | `CD_AudioControl` (&4125D) |
 | :black_square_button:      | :black_square_button:       | `CD_LastError` (&4125E) |
-| :black_square_button:      | :black_square_button:       | `CD_AudioLevel` (&4125F) |
-| :black_square_button:      | :black_square_button:       | `CD_Register` (&41260) |
-| :black_square_button:      | :black_square_button:       | `CD_Unregister` (&41261) |
+| [x]      | [x]       | `CD_AudioLevel` (&4125F) |
+| [x]      | [x]       | `CD_Register` (&41260) |
+| [x]      | [x]       | `CD_Unregister` (&41261) |
 | :black_square_button:      | :black_square_button:       | `CD_ByteCopy` (&41262) |
-| :black_square_button:      | :black_square_button:       | `CD_Identify` (&41263) |
-| :black_square_button:      | :black_square_button:       | `CD_ConvertToLBA` (&41264) |
-| :black_square_button:      | :black_square_button:       | `CD_ConvertToMSF` (&41265) |
-| :black_square_button:      | :black_square_button:       | `CD_ReadAudio` (&41266) |
-| :black_square_button:      | :black_square_button:       | `CD_ReadUserData` (&41267) |
-| :black_square_button:      | :black_square_button:       | `CD_SeekUserData` (&41268) |
-| :black_square_button:      | :black_square_button:       | `CD_GetAudioParms` (&41269) |
-| :black_square_button:      | :black_square_button:       | `CD_SetAudioParms` (&4126A) |
+| [x]      | [x]       | `CD_Identify` (&41263) |
+| [x]      | [x]       | `CD_ConvertToLBA` (&41264) |
+| [x]      | [x]       | `CD_ConvertToMSF` (&41265) |
+| [x]      | [x]       | `CD_ReadAudio` (&41266) |
+| [x]      | [x]       | `CD_ReadUserData` (&41267) |
+| [x]      | [x]       | `CD_SeekUserData` (&41268) |
+| [x]      | [x]       | `CD_GetAudioParms` (&41269) |
+| [x]      | [x]       | `CD_SetAudioParms` (&4126A) |
 
 
 ### Services
@@ -147,5 +147,4 @@
 * `CD`
 * `MessageTrans`
 * `SCSI`
-
 

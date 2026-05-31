@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_Desktop](https://ro64status.riscos.online/Module_Desktop-01-d799dd001edf6dd4.png)
+![Diagram from Module_Desktop](https://ro64status.riscos.online/Module_Desktop-01-56cc6e9d903fb845.png)
 
 
 
@@ -10,7 +10,7 @@
 
 | Functionality | Commands | Uses Services | TOTAL |
 | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |
+|  50.00% |  50.00% |   0.00% |  28.57% |
 
 
 
@@ -37,16 +37,16 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/desktop.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Draws banner on entry to desktop |
-| :black_square_button:      | :black_square_button:       | Supports compressed sprite area |
-| :black_square_button:      | :black_square_button:       | Launches standard apps by configuration |
+| :white_check_mark:      | :black_square_button:       | Draws banner on entry to desktop |
+| :white_check_mark:      | :black_square_button:       | Supports compressed sprite area |
+| :white_check_mark:      | :black_square_button:       | Launches standard apps by configuration |
 
 ### Commands
 
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `*Desktop` |
+| :white_check_mark:      | :black_square_button:       | `*Desktop` |
 
 
 ### SWIs
