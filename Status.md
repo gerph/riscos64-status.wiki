@@ -165,7 +165,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [Zipper](Module_Zipper)                    | C     | -         |           |
 | [PrinterBuffer](Module_PrinterBuffer)             | Asm   | Functional | Functional |
 | [PDriver](Module_PDriver)                   | Asm   |           |           |
-| [PDriverDP](Module_PDriverDP)                 | Asm   | Built<sup><a name="footnotereturn-23"></a>[note 17](#foodnote-pdriverdp)</sup>      |           |
+| [PDriverDP](Module_PDriverDP)                 | Asm   | Prototype<sup><a name="footnotereturn-23"></a>[note 17](#foodnote-pdriverdp)</sup>      |           |
 | [PDumperSupport](Module_PDumperSupport)            | Asm   |           |           |
 | PDumper24                 | Asm   |           |           |
 | PDumperCX                 | Asm   |           |           |
