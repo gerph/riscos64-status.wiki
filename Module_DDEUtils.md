@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_DDEUtils](https://ro64status.riscos.online/Module_DDEUtils-01-8c5dabacfda2811d.png)
+![Diagram from Module_DDEUtils](https://ro64status.riscos.online/Module_DDEUtils-01-410cb7749cbdfd6c.png)
 
 
 
@@ -10,7 +10,7 @@
 
 | Functionality | Commands | SWIs | Services | Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+|   0.00% |   0.00% |  81.82% |   0.00% |   0.00% |  47.37% |
 
 
 
@@ -46,15 +46,15 @@
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | `DDEUtils_Prefix` (&42580) |
-| :black_square_button:      | :black_square_button:       | `DDEUtils_SetCLSize` (&42581) |
-| :black_square_button:      | :black_square_button:       | `DDEUtils_SetCL` (&42582) |
-| :black_square_button:      | :black_square_button:       | `DDEUtils_GetCLSize` (&42583) |
-| :black_square_button:      | :black_square_button:       | `DDEUtils_GetCl` (&42584) |
-| :black_square_button:      | :black_square_button:       | `DDEUtils_ThrowbackRegister` (&42585) |
-| :black_square_button:      | :black_square_button:       | `DDEUtils_ThrowbackUnRegister` (&42586) |
-| :black_square_button:      | :black_square_button:       | `DDEUtils_ThrowbackStart` (&42587) |
-| :black_square_button:      | :black_square_button:       | `DDEUtils_ThrowbackSend` (&42588) |
-| :black_square_button:      | :black_square_button:       | `DDEUtils_ThrowbackEnd` (&42589) |
+| :white_check_mark:      | :white_check_mark:       | `DDEUtils_SetCLSize` (&42581) |
+| :white_check_mark:      | :white_check_mark:       | `DDEUtils_SetCL` (&42582) |
+| :white_check_mark:      | :white_check_mark:       | `DDEUtils_GetCLSize` (&42583) |
+| :white_check_mark:      | :white_check_mark:       | `DDEUtils_GetCl` (&42584) |
+| :white_check_mark:      | :white_check_mark:       | `DDEUtils_ThrowbackRegister` (&42585) |
+| :white_check_mark:      | :white_check_mark:       | `DDEUtils_ThrowbackUnRegister` (&42586) |
+| :white_check_mark:      | :white_check_mark:       | `DDEUtils_ThrowbackStart` (&42587) |
+| :white_check_mark:      | :white_check_mark:       | `DDEUtils_ThrowbackSend` (&42588) |
+| :white_check_mark:      | :white_check_mark:       | `DDEUtils_ThrowbackEnd` (&42589) |
 | :black_square_button:      | :black_square_button:       | `DDEUtils_ReadPrefix` (&4258A) |
 
 

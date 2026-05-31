@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_NetPrint](https://ro64status.riscos.online/Module_NetPrint-01-dfe9ddb07ded0439.png)
+![Diagram from Module_NetPrint](https://ro64status.riscos.online/Module_NetPrint-01-801852878ad62a9a.png)
 
 
 
@@ -10,7 +10,7 @@
 
 | Functionality | Commands | SWIs | Services | Uses Services | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+|   0.00% |  37.50% | 100.00% |   0.00% |   0.00% |   0.00% |  55.26% |
 
 
 
@@ -46,9 +46,9 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/netprint.html)
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
 | :black_square_button:      | :black_square_button:       | `*Configure PS` |
-| :black_square_button:      | :black_square_button:       | `*ListPS` |
-| :black_square_button:      | :black_square_button:       | `*PS` |
-| :black_square_button:      | :black_square_button:       | `*SetPS` |
+| :white_check_mark:      | :black_square_button:       | `*ListPS` |
+| :white_check_mark:      | :black_square_button:       | `*PS` |
+| :white_check_mark:      | :black_square_button:       | `*SetPS` |
 
 
 ### SWIs
@@ -56,15 +56,15 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/netprint.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `NetPrint_ReadPSNumber` (&40200) |
-| :black_square_button:      | :black_square_button:       | `NetPrint_SetPSNumber` (&40201) |
-| :black_square_button:      | :black_square_button:       | `NetPrint_ReadPSName` (&40202) |
-| :black_square_button:      | :black_square_button:       | `NetPrint_SetPSName` (&40203) |
-| :black_square_button:      | :black_square_button:       | `NetPrint_ReadPSTimeouts` (&40204) |
-| :black_square_button:      | :black_square_button:       | `NetPrint_SetPSTimeouts` (&40205) |
-| :black_square_button:      | :black_square_button:       | `NetPrint_BindPSName` (&40206) |
-| :black_square_button:      | :black_square_button:       | `NetPrint_ListServers` (&40207) |
-| :black_square_button:      | :black_square_button:       | `NetPrint_ConvertStatusToString` (&40208) |
+| :white_check_mark:      | :white_check_mark:       | `NetPrint_ReadPSNumber` (&40200) |
+| :white_check_mark:      | :white_check_mark:       | `NetPrint_SetPSNumber` (&40201) |
+| :white_check_mark:      | :white_check_mark:       | `NetPrint_ReadPSName` (&40202) |
+| :white_check_mark:      | :white_check_mark:       | `NetPrint_SetPSName` (&40203) |
+| :white_check_mark:      | :white_check_mark:       | `NetPrint_ReadPSTimeouts` (&40204) |
+| :white_check_mark:      | :white_check_mark:       | `NetPrint_SetPSTimeouts` (&40205) |
+| :white_check_mark:      | :white_check_mark:       | `NetPrint_BindPSName` (&40206) |
+| :white_check_mark:      | :white_check_mark:       | `NetPrint_ListServers` (&40207) |
+| :white_check_mark:      | :white_check_mark:       | `NetPrint_ConvertStatusToString` (&40208) |
 
 
 ### Services

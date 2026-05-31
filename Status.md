@@ -116,7 +116,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | BASIC64                   | Asm   |           |           |
 | [BASICTrans](Module_BASICTrans)                | Asm   |           |           |
 | [Obey](Module_Obey)                      | Asm   | Complete<sup><a name="footnotereturn-20"></a>[note 10](#foodnote-jstamp)</sup>       |           |
-| [DDEUtils](Module_DDEUtils)                  | Asm   |           |           |
+| [DDEUtils](Module_DDEUtils)                  | Asm   | Internals | Internals |
 | [PathUtils](Module_PathUtils)                 | C     | -         | Functional |
 | [SysLog](Module_SysLog)                    | C     | -         |           |
 | [BootCommands](Module_BootCommands)              | C     | -         | Functional<sup><a name="footnotereturn-21"></a>[note 13](#foodnote-bootcmds)</sup>  |
@@ -218,7 +218,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [DragASprite](Module_DragASprite)               | Asm   |           |           |
 | [DragAnObject](Module_DragAnObject)              | Asm   |           |           |
 | [Filer](Module_Filer)                     | Asm/C |           |           |
-| [FilerSWIs](Module_FilerSWIs)                 | Asm   |           |           |
+| [FilerSWIs](Module_FilerSWIs)                 | Asm   | Internals | Internals |
 | [Filer_Action](Module_Filer_Action)              | C     | -         |           |
 | [Free](Module_Free)                      | Asm   | Investigate | Investigate |
 | [Pinboard](Module_Pinboard)                  | Asm   |           |           |
@@ -230,7 +230,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [NetFS](Module_NetFS)                     | Asm   |           |           |
 | [NetStatus](Module_NetStatus)                 | Asm   | Functional | Functional |
 | [NetFiler](Module_NetFiler)                  | Asm   |           |           |
-| [NetPrint](Module_NetPrint)                  | Asm   |           |           |
+| [NetPrint](Module_NetPrint)                  | Asm   | Internals | Internals  |
 | [MbufManager](Module_MbufManager)               | Asm   |           |           |
 | [Internet](Module_Internet)                  | C     | -         |           |
 | [InetServices](Module_InetServices)              | C     | -         |           |
@@ -264,7 +264,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | TextGadgets               | C     | -         |           |
 | ImageFileGadget           | C     | -         |           |
 | CDFSResources             | Asm   |           |           |
-| [CDFSdriver](Module_CDFSdriver)                | Asm   |           |           |
+| [CDFSdriver](Module_CDFSdriver)                | Asm   | Internals | Internals |
 | [CDFSSoftATAPI](Module_CDFSSoftATAPI)             | Asm   |           |           |
 | CDFSSoftChinonEESOX       | Asm   |           |           |
 | CDFSSoftHitachiEESOX      | Asm   |           |           |

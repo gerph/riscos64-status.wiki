@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_FilerSWIs](https://ro64status.riscos.online/Module_FilerSWIs-01-4a063d7e4220b906.png)
+![Diagram from Module_FilerSWIs](https://ro64status.riscos.online/Module_FilerSWIs-01-53102f2011037f25.png)
 
 
 
@@ -10,7 +10,7 @@
 
 | SWIs | Services | TOTAL |
 | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |
+| 100.00% | 100.00% | 100.00% |
 
 
 
@@ -47,9 +47,9 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/fileraction.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `FilerAction_SendSelectedDirectory` (&40F80) |
-| :black_square_button:      | :black_square_button:       | `FilerAction_SendSelectedFile` (&40F81) |
-| :black_square_button:      | :black_square_button:       | `FilerAction_SendStartOperation` (&40F82) |
+| :white_check_mark:      | :white_check_mark:       | `FilerAction_SendSelectedDirectory` (&40F80) |
+| :white_check_mark:      | :white_check_mark:       | `FilerAction_SendSelectedFile` (&40F81) |
+| :white_check_mark:      | :white_check_mark:       | `FilerAction_SendStartOperation` (&40F82) |
 
 
 ### Services
@@ -57,7 +57,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/fileraction.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | `Service_WimpCloseDown` |
+| :white_check_mark:      | :white_check_mark:       | `Service_WimpCloseDown` |
 
 
 ### Vectors
