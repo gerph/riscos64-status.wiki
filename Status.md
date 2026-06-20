@@ -33,10 +33,9 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [Kernel:Modules](Module_Kernel_Modules)            | Asm   | Stub          | Stub          |
 | [Kernel:Vectors](Module_Kernel_Vectors)            | Asm   |               |               |
 | [Kernel:Heap](Module_Kernel_Heap)               | Asm   | Internals     | Internals     |
-| [Kernel:VDU](Module_Kernel_VDU)                | Asm   |               |               |
-| Kernel:MemManagement      | Asm   |               |               |
+| Kernel:MemManagement      | Asm   | Stub          | Stub          |
 | Kernel:DAs                | Asm   |               |               |
-| [Kernel:VDU](Module_Kernel_VDU)                | Asm   |               |               |
+| [Kernel:VDU](Module_Kernel_VDU)                | Asm   | Stub          | Stub          |
 | Kernel:Graphics           | Asm   |               |               |
 | [Kernel:Sprites](Module_Kernel_Sprites)            | Asm   | Internals     | Internals<sup><a name="footnotereturn-0"></a>[note 1](#foodnote-1)</sup>  |
 | Kernel:Exceptions         | Asm   |               |               |
@@ -83,7 +82,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [OSPointer](Module_OSPointer)                 | Asm   | Functional | Internals<sup><a name="footnotereturn-12"></a>[note 1](#foodnote-1)</sup>  |
 | [Hourglass](Module_Hourglass)                 | Asm   | Functional<sup><a name="footnotereturn-13"></a>[note 8](#foodnote-hourglass)</sup>  | Functional<sup><a name="footnotereturn-14"></a>[note 8](#foodnote-hourglass)</sup>  |
 | [Portable](Module_Portable)                  | Asm   | Prototype | Prototype |
-| [FileSwitch](Module_FileSwitch)                | Asm   |           |           |
+| [FileSwitch](Module_FileSwitch)                | Asm   | Stub      | Stub      |
 | [Squash](Module_Squash)                    | Asm/C |           |           |
 | [ResourceFS](Module_ResourceFS)                | Asm   | Internals | Internals |
 | [ResourceFiler](Module_ResourceFiler)             | Asm   |           |           |
@@ -134,10 +133,10 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [SystemBell](Module_SystemBell)                | Asm   | Functional | Functional |
 | [DeviceFS](Module_DeviceFS)                  | Asm   |           |           |
 | [ParallelDeviceDriver](Module_ParallelDeviceDriver)      | Asm   |           |           |
-| [ColourTrans](Module_ColourTrans)               | Asm   |           |           |
+| [ColourTrans](Module_ColourTrans)               | Asm   | Stub      | Stub      |
 | [Draw](Module_Draw)                      | Asm   | Stub      | Stub      |
 | [SpriteExtend](Module_SpriteExtend)              | Asm/C |           |           |
-| [ColourMap](Module_ColourMap)                 | C     | -         |           |
+| [ColourMap](Module_ColourMap)                 | C     | -         | Stub      |
 | [BlendTable](Module_BlendTable)                | C     | -         | Built     |
 | [InverseTable](Module_InverseTable)              | Asm   | Functional | Internals |
 | [DrawFile](Module_DrawFile)                  | C     | -         | Built<sup><a name="footnotereturn-22"></a>[note 14](#foodnote-drawfile)</sup>  |

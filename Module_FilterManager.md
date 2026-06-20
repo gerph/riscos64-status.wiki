@@ -10,7 +10,7 @@
 
 | Functionality | Commands | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- | --- |
-|   0.00% | 100.00% | 100.00% |   0.00% | 100.00% |  65.38% |
+|   0.00% |   0.00% | 100.00% |   0.00% | 100.00% |  59.26% |
 
 
 
@@ -35,21 +35,23 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/filterman.html)
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Registration with the WindowManager |
-| :black_square_button:      | :black_square_button:       | Dispatch of the PreFilters |
-| :black_square_button:      | :black_square_button:       | Dispatch of the PostFilters |
-| :black_square_button:      | :black_square_button:       | Dispatch of the RectFilters |
-| :black_square_button:      | :black_square_button:       | Dispatch of the CopyFilters |
-| :black_square_button:      | :black_square_button:       | Dispatch of the PostRectFilters |
-| :black_square_button:      | :black_square_button:       | Dispatch of the PostIconFilters |
-| :black_square_button:      | :black_square_button:       | Dispatch of the IconBorderFilters |
+| :black_square_button:      | :black_square_button:       | Registers with the Wimp |
+| :black_square_button:      | :black_square_button:       | Re-registers on WimpFilters service |
+| :black_square_button:      | :black_square_button:       | Dispatches Pre-filters |
+| :black_square_button:      | :black_square_button:       | Dispatches Post-filters |
+| :black_square_button:      | :black_square_button:       | Dispatches Rect-filters |
+| :black_square_button:      | :black_square_button:       | Dispatches Copy-filters |
+| :black_square_button:      | :black_square_button:       | Dispatches PostRect-filters |
+| :black_square_button:      | :black_square_button:       | Dispatches PostIcon-filters |
+| :black_square_button:      | :black_square_button:       | Dispatches IconBorder-filters |
+
 
 ### Commands
 
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :white_check_mark:       | `*Filters` |
+| :black_square_button:      | :black_square_button:       | `*Filters` |
 
 
 ### SWIs

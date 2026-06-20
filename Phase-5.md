@@ -105,4 +105,4 @@ The faded sections indicate the intended scope of the phase.
 
 The marked sections indicate completed functionality of components.
 
-![Diagram from Phase-5](https://ro64status.riscos.online/Phase-5-01-97fe67a16a3735ac.png)
+![Diagram from Phase-5](https://ro64status.riscos.online/Phase-5-01-1d95d5aa647474e0.png)

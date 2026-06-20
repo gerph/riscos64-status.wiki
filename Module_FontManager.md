@@ -47,7 +47,7 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/fontmanager.html)
 | :black_square_button:      | :black_square_button:       | Sub-pixel positioning |
 | :black_square_button:      | :black_square_button:       | Internal millipoint precision (1/72000 inch) |
 | :black_square_button:      | :black_square_button:       | Understands font qualifiers |
-| :black_square_button:      | :black_square_button:       | Supports Encodings |
+| :arrow_forward:      | :black_square_button:       | Supports Encodings |
 | :black_square_button:      | :black_square_button:       | Parses Paint control sequences |
 | :black_square_button:      | :black_square_button:       | Executes Paint control sequences |
 | :black_square_button:      | :black_square_button:       | Control: Move (9) |
@@ -83,11 +83,11 @@ URL: [PRM](http://www.riscos.com/support/developers/prm/fontmanager.html)
 | :black_square_button:      | :black_square_button:       | Reads RISC OS fonts |
 | :black_square_button:      | :black_square_button:       | Supports outline fonts |
 | :black_square_button:      | :black_square_button:       | Supports bitmap fonts |
-| :black_square_button:      | :black_square_button:       | Creates font menus |
+| :arrow_forward:      | :black_square_button:       | Creates font menus |
 | :black_square_button:      | :black_square_button:       | Decodes font menus |
 | :black_square_button:      | :black_square_button:       | Convert font path to draw paths |
 | :black_square_button:      | :black_square_button:       | Font redirection to memory (Draw format) |
-| :black_square_button:      | :black_square_button:       | Font caret rendering |
+| :arrow_forward:      | :black_square_button:       | Font caret rendering |
 | :black_square_button:      | :black_square_button:       | Character bounding box calculations |
 | :black_square_button:      | :black_square_button:       | String bounding box calculations |
 | :black_square_button:      | :black_square_button:       | Supports font substitution |

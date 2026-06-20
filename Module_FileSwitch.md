@@ -2,7 +2,7 @@
 
 ## Development status
 
-![Diagram from Module_FileSwitch](https://ro64status.riscos.online/Module_FileSwitch-01-cd12729a824a375f.png)
+![Diagram from Module_FileSwitch](https://ro64status.riscos.online/Module_FileSwitch-01-cb3bb2da1ae28da1.png)
 
 
 
@@ -10,7 +10,7 @@
 
 | Functionality | Commands | Services | Vectors | Uses Services | Uses UpCalls | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+|   1.19% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.80% |
 
 
 
@@ -63,11 +63,10 @@
 | :black_square_button:      | :black_square_button:       | Public: Object information |
 | :black_square_button:      | :black_square_button:       | Public: `*Info` date format from `Sys$DateFormat` |
 | :black_square_button:      | :black_square_button:       | Public: `*Cat` field width variable |
-| :black_square_button:      | :black_square_button:       | FS: Object information |
+| :white_check_mark:      | :black_square_button:       | FS: Object information |
 | :black_square_button:      | :black_square_button:       | FS: `*Info`/`*Ex`/`*LEx` dispatch |
 | :black_square_button:      | :black_square_button:       | FS: `*FileInfo` dispatch |
-| :black_square_button:      | :black_square_button:       | FS: `*Cat`/`*LCat` dispatch |
-| :black_square_button:      | :black_square_button:       | FS: `*Cat`/`*LCat` dispatch |
+| :white_check_mark:      | :black_square_button:       | FS: `*Cat`/`*LCat` dispatch |
 | :black_square_button:      | :black_square_button:       | Public: Open/close streams |
 | :black_square_button:      | :black_square_button:       | Public: Open directories |
 | :black_square_button:      | :black_square_button:       | Public: Open faulted for already open for write |
@@ -117,6 +116,7 @@
 | :black_square_button:      | :black_square_button:       | Public: Change CSD/Lib/URD |
 | :black_square_button:      | :black_square_button:       | Public: Change CSD/Lib/URD sets variables |
 | :black_square_button:      | :black_square_button:       | Public: System variables updated on context changes |
+| :black_square_button:      | :black_square_button:       | Public: Rename |
 | :black_square_button:      | :black_square_button:       | Public: Rename across filesystems faulted |
 | :black_square_button:      | :black_square_button:       | FS: Rename files |
 | :black_square_button:      | :black_square_button:       | Public: Read/Set boot options |
@@ -125,7 +125,10 @@
 | :black_square_button:      | :black_square_button:       | FS: Free space calls |
 | :black_square_button:      | :black_square_button:       | Public: Readonly filesystems |
 | :black_square_button:      | :black_square_button:       | Public: Interactive filesystems |
-| :black_square_button:      | :black_square_button:       | Public: Null length filenames |
+| :arrow_forward:      | :arrow_forward:       | Public: Wipe files |
+| :arrow_forward:      | :arrow_forward:       | Public: Count files |
+| :arrow_forward:      | :arrow_forward:       | Public: Copy files |
+
 
 ... and all the image FS extensions
 
