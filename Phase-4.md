@@ -32,7 +32,7 @@ implementation (if any should even be produced).
 |---------------------------|----------------|---------------|
 | [Kernel:Introspection](Module_Kernel_Introspection)      | Kernel         | Functional |
 | Kernel:SystemInit         | Kernel         | Functional |
-| Kernel:MemManagement      | Kernel         | Functional |
+| [Kernel:MemManagement](Module_Kernel_MemManagement)      | Kernel         | Functional |
 | Kernel:DAs                | Kernel         | Functional |
 | [Kernel:VDU](Module_Kernel_VDU)                | Kernel         | Functional |
 | Kernel:Graphics           | Kernel         | Functional |

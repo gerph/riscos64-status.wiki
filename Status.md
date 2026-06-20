@@ -33,7 +33,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [Kernel:Modules](Module_Kernel_Modules)            | Asm   | Stub          | Stub          |
 | [Kernel:Vectors](Module_Kernel_Vectors)            | Asm   |               |               |
 | [Kernel:Heap](Module_Kernel_Heap)               | Asm   | Internals     | Internals     |
-| Kernel:MemManagement      | Asm   | Stub          | Stub          |
+| [Kernel:MemManagement](Module_Kernel_MemManagement)      | Asm   | Stub          | Stub          |
 | Kernel:DAs                | Asm   |               |               |
 | [Kernel:VDU](Module_Kernel_VDU)                | Asm   | Stub          | Stub          |
 | Kernel:Graphics           | Asm   |               |               |
