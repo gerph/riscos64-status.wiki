@@ -1,8 +1,18 @@
 # Module: ShareFS
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ShareFS | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ShareFS](https://ro64status.riscos.online/Module_ShareFS-01-a04f775c0c04cfb5.png)
+![Diagram from Module_ShareFS](https://ro64status.riscos.online/Module_ShareFS-01-e086ebb262ff4a77.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Vectors | Events | Uses Services | Uses Vectors | Uses UpCalls | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

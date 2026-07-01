@@ -1,8 +1,18 @@
 # Module: RamFS
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| RamFS | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_RamFS](https://ro64status.riscos.online/Module_RamFS-01-1e73149cdba30752.png)
+![Diagram from Module_RamFS](https://ro64status.riscos.online/Module_RamFS-01-2f49fef96a8b26b2.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Documentation

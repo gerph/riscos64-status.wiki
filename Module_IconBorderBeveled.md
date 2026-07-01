@@ -1,5 +1,15 @@
 # Module: IconBorderBeveled
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| IconBorderBeveled | ROM modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+| IconBorderBeveled | Additional modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
 ## Discovered features
 
 

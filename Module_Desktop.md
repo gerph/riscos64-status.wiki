@@ -1,8 +1,19 @@
 # Module: Desktop
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Desktop | ROM modules | Internals | Internals | Gerph |  | not built in repo, not tested in repo |
+| Desktop | Boot utilities |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Desktop](https://ro64status.riscos.online/Module_Desktop-01-56cc6e9d903fb845.png)
+![Diagram from Module_Desktop](https://ro64status.riscos.online/Module_Desktop-01-3c150e1f51eca146.png)
 
 
 
@@ -11,7 +22,6 @@
 | Functionality | Commands | Uses Services | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |   0.00% |  28.57% |
-
 
 
 ## Documentation

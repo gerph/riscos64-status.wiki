@@ -1,8 +1,18 @@
 # Module: FileTypes
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| FileTypes | ROM modules | Complete | Complete | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_FileTypes](https://ro64status.riscos.online/Module_FileTypes-01-492b568d1dbe6ac2.png)
+![Diagram from Module_FileTypes](https://ro64status.riscos.online/Module_FileTypes-01-2c86fddfe42d6102.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | TOTAL |
 | --- | --- |
 | 100.00% | 100.00% |
-
 
 
 ## Discovered features

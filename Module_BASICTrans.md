@@ -1,6 +1,15 @@
 # Module: BASICTrans
 
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| BASICTrans | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/basic.html)

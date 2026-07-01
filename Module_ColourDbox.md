@@ -1,8 +1,18 @@
 # Module: ColourDbox
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ColourDbox | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ColourDbox](https://ro64status.riscos.online/Module_ColourDbox-01-3c1013c65c875571.png)
+![Diagram from Module_ColourDbox](https://ro64status.riscos.online/Module_ColourDbox-01-ab82c4eb01125aec.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

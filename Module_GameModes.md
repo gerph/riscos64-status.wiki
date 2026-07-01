@@ -1,8 +1,18 @@
 # Module: GameModes
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| GameModes | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_GameModes](https://ro64status.riscos.online/Module_GameModes-01-27d40a71d4869220.png)
+![Diagram from Module_GameModes](https://ro64status.riscos.online/Module_GameModes-01-76242f31d1cd103d.png)
 
 
 
@@ -11,7 +21,6 @@
 |
 |
 |
-
 
 
 ## Discovered features

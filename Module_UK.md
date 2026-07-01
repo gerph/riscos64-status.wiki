@@ -1,8 +1,18 @@
 # Module: UK
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| UK | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_UK](https://ro64status.riscos.online/Module_UK-01-dffa8f4cd07ea899.png)
+![Diagram from Module_UK](https://ro64status.riscos.online/Module_UK-01-0a7352797c1ec979.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | TOTAL |
 | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

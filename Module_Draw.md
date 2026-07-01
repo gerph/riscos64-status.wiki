@@ -1,8 +1,18 @@
 # Module: Draw
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Draw | ROM modules | Stub | Stub | Gerph | [GitHub](https://github.com/gerph/riscos-draw-c) | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Draw](https://ro64status.riscos.online/Module_Draw-01-0ee8a3d77306edb0.png)
+![Diagram from Module_Draw](https://ro64status.riscos.online/Module_Draw-01-a77261de729e075d.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | Vectors | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |   0.00% |  50.00% |   0.00% |   0.00% |   0.00% |  14.55% |
-
 
 
 ## Documentation

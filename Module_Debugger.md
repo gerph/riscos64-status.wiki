@@ -1,8 +1,18 @@
 # Module: Debugger
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Debugger | ROM modules | Functional | Functional | Gerph | [GitHub](https://github.com/gerph/riscos-debugger-c) | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Debugger](https://ro64status.riscos.online/Module_Debugger-01-36c8cb502e36c842.png)
+![Diagram from Module_Debugger](https://ro64status.riscos.online/Module_Debugger-01-c17a239bcf15fc13.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |  19.64% |  77.27% |  50.00% |   0.00% |  36.96% |
-
 
 
 ## Documentation

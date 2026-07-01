@@ -1,8 +1,18 @@
 # Module: Portable
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Portable | ROM modules | Prototype | Prototype | Gerph | [GitHub](https://github.com/gerph/riscos-portable-prototype) | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Portable](https://ro64status.riscos.online/Module_Portable-01-79953b8ab2d56ea0.png)
+![Diagram from Module_Portable](https://ro64status.riscos.online/Module_Portable-01-f13d5113bfa27920.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Vectors | Events | Uses Services | Uses Vectors | Uses Events | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |  50.00% |   0.00% |   0.00% |  50.00% |   0.00% |  50.00% |  28.95% |
-
 
 
 ## Documentation

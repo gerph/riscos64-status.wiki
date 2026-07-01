@@ -1,8 +1,18 @@
 # Module: Freeway
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Freeway | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Freeway](https://ro64status.riscos.online/Module_Freeway-01-dffd97dc419708a7.png)
+![Diagram from Module_Freeway](https://ro64status.riscos.online/Module_Freeway-01-098b4352ceb8d293.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Vectors | Uses Services | Uses UpCalls | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

@@ -1,8 +1,18 @@
 # Module: SerialDeviceDriver
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| SerialDeviceDriver | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_SerialDeviceDriver](https://ro64status.riscos.online/Module_SerialDeviceDriver-01-651d2b322e67b530.png)
+![Diagram from Module_SerialDeviceDriver](https://ro64status.riscos.online/Module_SerialDeviceDriver-01-1a1f0f3c3b7bc4b0.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | Uses Services | Uses Vectors | Uses Events | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Documentation

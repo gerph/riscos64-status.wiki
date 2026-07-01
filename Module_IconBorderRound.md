@@ -1,8 +1,18 @@
 # Module: IconBorderRound
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| IconBorderRound | ROM modules | - |  | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_IconBorderRound](https://ro64status.riscos.online/Module_IconBorderRound-01-ea4ec75b086d64d5.png)
+![Diagram from Module_IconBorderRound](https://ro64status.riscos.online/Module_IconBorderRound-01-efafa8204d7b5ce9.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | Services | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

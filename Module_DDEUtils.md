@@ -1,8 +1,18 @@
 # Module: DDEUtils
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| DDEUtils | ROM modules | Internals | Internals | Gerph | Private | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_DDEUtils](https://ro64status.riscos.online/Module_DDEUtils-01-410cb7749cbdfd6c.png)
+![Diagram from Module_DDEUtils](https://ro64status.riscos.online/Module_DDEUtils-01-3aaf5c6da8328a0d.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |  81.82% |   0.00% |   0.00% |  47.37% |
-
 
 
 ## Discovered features

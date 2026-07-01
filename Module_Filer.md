@@ -1,8 +1,18 @@
 # Module: Filer
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Filer | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Filer](https://ro64status.riscos.online/Module_Filer-01-8bedb091d2509459.png)
+![Diagram from Module_Filer](https://ro64status.riscos.online/Module_Filer-01-684a9b5f86b887a0.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | Services | Vectors | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Documentation

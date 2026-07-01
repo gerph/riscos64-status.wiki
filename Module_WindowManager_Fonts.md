@@ -1,8 +1,18 @@
 # Module: WindowManager (Fonts)
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Wimp:Fonts | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_WindowManager_Fonts](https://ro64status.riscos.online/Module_WindowManager_Fonts-01-602f2c3aa4465aaf.png)
+![Diagram from Module_WindowManager_Fonts](https://ro64status.riscos.online/Module_WindowManager_Fonts-01-27e4050c2829acd5.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Summary

@@ -1,8 +1,18 @@
 # Module: CLIV
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| CLIV | ROM modules | Internals | Internals | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_CLIV](https://ro64status.riscos.online/Module_CLIV-01-809d1a119f2e9a7d.png)
+![Diagram from Module_CLIV](https://ro64status.riscos.online/Module_CLIV-01-051734775396f85d.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | Vectors | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |  20.83% |   0.00% |  50.00% |   0.00% |  19.64% |
-
 
 
 ## Summary

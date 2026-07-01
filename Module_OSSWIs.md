@@ -1,8 +1,18 @@
 # Module: OSSWIs
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| OSSWIs | ROM modules | Functional | Functional | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_OSSWIs](https://ro64status.riscos.online/Module_OSSWIs-01-b1478a7bf5048824.png)
+![Diagram from Module_OSSWIs](https://ro64status.riscos.online/Module_OSSWIs-01-8e117a583df65d9c.png)
 
 
 
@@ -10,8 +20,7 @@
 
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
-|  66.67% |  55.56% |  64.29% |
-
+|  68.57% |  55.56% |  65.91% |
 
 
 ## Discovered features
@@ -57,10 +66,10 @@
 | :white_check_mark:      | :white_check_mark:       | `OS_ReadArgs` S flag (boolean switch) |
 | :white_check_mark:      | :white_check_mark:       | `OS_ReadArgs` G flag (GSTrans) |
 | :white_check_mark:      | :white_check_mark:       | `OS_ReadArgs` handles quoted strings |
-| [x]      | :white_check_mark:       | `OS_SubstituteArgs` handles `%<number>` |
-| [x]      | :white_check_mark:       | `OS_SubstituteArgs` handles `%*<number>` |
-| [x]      | :white_check_mark:       | `OS_SubstituteArgs` appended unused arguments |
-| [x]      | :white_check_mark:       | `OS_SubstituteArgs` handles quoted strings |
+| :white_check_mark:      | :white_check_mark:       | `OS_SubstituteArgs` handles `%<number>` |
+| :white_check_mark:      | :white_check_mark:       | `OS_SubstituteArgs` handles `%*<number>` |
+| :white_check_mark:      | :white_check_mark:       | `OS_SubstituteArgs` appended unused arguments |
+| :white_check_mark:      | :white_check_mark:       | `OS_SubstituteArgs` handles quoted strings |
 | :white_check_mark:      | :white_check_mark:       | `OS_CRC` calculates correct checksums compared to Classic |
 | :black_square_button:      | :black_square_button:       | `OS_CRC` handles positive increments other than 1 |
 | :black_square_button:      | :black_square_button:       | `OS_CRC` handles negative increments |

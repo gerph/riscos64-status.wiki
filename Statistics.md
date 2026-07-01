@@ -2,8 +2,8 @@
 
 | Name | No work | Investigate | Stub | Prototype | Built | Internals | Functional | Complete | Tested | Automated | Total |
 |----|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 32bit | 115 | 1 | 14 | 5 | 2 | 13 | 23 | 86 |  | 2 | 261 |
-| 64bit | 175 | 2 | 14 | 4 | 21 | 18 | 23 | 2 |  | 2 | 261 |
+| 32bit | 113 | 1 | 13 | 5 | 3 | 13 | 23 | 86 |  | 2 | 259 |
+| 64bit | 173 | 2 | 13 | 4 | 22 | 18 | 23 | 2 |  | 2 | 259 |
 
 ## New ROM modules
 
@@ -37,15 +37,22 @@
 
 | Name | No work | Investigate | Stub | Prototype | Built | Internals | Functional | Complete | Tested | Automated | Total |
 |----|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 32bit | 6 |  |  |  |  |  |  | 14 |  |  | 20 |
-| 64bit | 10 |  |  |  | 10 |  |  |  |  |  | 20 |
+| 32bit | 6 |  |  |  |  |  |  | 13 |  |  | 19 |
+| 64bit | 10 |  |  |  | 9 |  |  |  |  |  | 19 |
 
 ## Boot utilities
 
 | Name | No work | Investigate | Stub | Prototype | Built | Internals | Functional | Complete | Tested | Automated | Total |
 |----|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 32bit | 10 |  |  |  |  |  |  | 59 |  |  | 69 |
-| 64bit | 38 |  |  |  | 28 |  | 2 | 1 |  |  | 69 |
+| 32bit | 5 |  |  |  |  |  |  | 10 |  |  | 15 |
+| 64bit | 9 |  |  |  | 5 |  | 1 |  |  |  | 15 |
+
+## Libraries
+
+| Name | No work | Investigate | Stub | Prototype | Built | Internals | Functional | Complete | Tested | Automated | Total |
+|----|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 32bit | 4 |  |  |  |  |  | 1 | 48 |  |  | 53 |
+| 64bit | 29 |  |  |  | 22 |  | 1 | 1 |  |  | 53 |
 
 ## Primary toolchain
 
@@ -60,4 +67,3 @@
 |----|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 32bit | 3 |  |  |  |  |  |  | 15 |  |  | 18 |
 | 64bit | 8 |  |  |  | 3 |  | 5 |  |  |  | 16 |
-

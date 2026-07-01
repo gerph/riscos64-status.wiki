@@ -1,8 +1,18 @@
 # Module: Percussion
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Percussion | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Percussion](https://ro64status.riscos.online/Module_Percussion-01-b8dce5da6de04ca2.png)
+![Diagram from Module_Percussion](https://ro64status.riscos.online/Module_Percussion-01-d2019771b7394dbe.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | TOTAL |
 | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

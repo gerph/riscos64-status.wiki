@@ -1,8 +1,18 @@
 # Module: ScreenBlanker
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ScreenBlanker | ROM modules |  | Investigate | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ScreenBlanker](https://ro64status.riscos.online/Module_ScreenBlanker-01-e8b758a68c6774e3.png)
+![Diagram from Module_ScreenBlanker](https://ro64status.riscos.online/Module_ScreenBlanker-01-dc6b00452bbcb26a.png)
 
 
 
@@ -11,7 +21,6 @@
 | Commands | SWIs | Services | Vectors | Events | Uses Services | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

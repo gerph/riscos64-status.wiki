@@ -1,8 +1,18 @@
 # Module: Display
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| DisplayManager | ROM modules | Built | Built | macpato82 | [GitHub](https://github.com/macpato82/DisplayManager) | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_DisplayManager](https://ro64status.riscos.online/Module_DisplayManager-01-c2bad6efa40c100c.png)
+![Diagram from Module_DisplayManager](https://ro64status.riscos.online/Module_DisplayManager-01-67edd18f9991e784.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | Services | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

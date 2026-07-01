@@ -1,8 +1,18 @@
 # Module: FileCore
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| FileCore | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_FileCore](https://ro64status.riscos.online/Module_FileCore-01-c5364c7077412b06.png)
+![Diagram from Module_FileCore](https://ro64status.riscos.online/Module_FileCore-01-544ac9bc2bb389b9.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Vectors | Uses Services | Uses UpCalls | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Documentation

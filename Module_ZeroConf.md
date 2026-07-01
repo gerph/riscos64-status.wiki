@@ -1,8 +1,18 @@
 # Module: ZeroConf
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ZeroConf | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ZeroConf](https://ro64status.riscos.online/Module_ZeroConf-01-3c490b917f06a632.png)
+![Diagram from Module_ZeroConf](https://ro64status.riscos.online/Module_ZeroConf-01-b0809e26b4c76954.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | Vectors | Events | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

@@ -1,8 +1,18 @@
 # Module: ShellCLI
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ShellCLI | ROM modules | Internals | Internals | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ShellCLI](https://ro64status.riscos.online/Module_ShellCLI-01-699d2ad5a8ab63f2.png)
+![Diagram from Module_ShellCLI](https://ro64status.riscos.online/Module_ShellCLI-01-979792121c77ff7c.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |   8.33% |  50.00% |  50.00% |   0.00% |  16.67% |
-
 
 
 ## Documentation

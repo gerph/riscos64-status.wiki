@@ -1,8 +1,19 @@
 # Module: PNG
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| PNG | ROM modules | - |  | Gerph |  | not built in repo, not tested in repo |
+| PNG | Libraries | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_PNG](https://ro64status.riscos.online/Module_PNG-01-a1af80159d3a8473.png)
+![Diagram from Module_PNG](https://ro64status.riscos.online/Module_PNG-01-b61fac6b325c2a13.png)
 
 
 
@@ -11,7 +22,6 @@
 | Functionality | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

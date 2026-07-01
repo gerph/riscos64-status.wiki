@@ -1,8 +1,18 @@
 # Module: SaveAs
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| SaveAs | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_SaveAs](https://ro64status.riscos.online/Module_SaveAs-01-041b794d58f5cfb5.png)
+![Diagram from Module_SaveAs](https://ro64status.riscos.online/Module_SaveAs-01-d33388bb13904937.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

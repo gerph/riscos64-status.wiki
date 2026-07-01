@@ -1,8 +1,18 @@
 # Module: LegacyBBC
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| LegacyBBC | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_LegacyBBC](https://ro64status.riscos.online/Module_LegacyBBC-01-951c13b9f0b3ba28.png)
+![Diagram from Module_LegacyBBC](https://ro64status.riscos.online/Module_LegacyBBC-01-5c5de3bdde570345.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | Vectors | Uses Services | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

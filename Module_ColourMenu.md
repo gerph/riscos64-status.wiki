@@ -1,8 +1,18 @@
 # Module: ColourMenu
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ColourMenu | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ColourMenu](https://ro64status.riscos.online/Module_ColourMenu-01-1021355204d74403.png)
+![Diagram from Module_ColourMenu](https://ro64status.riscos.online/Module_ColourMenu-01-0a3a78af9ed18478.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

@@ -1,8 +1,18 @@
 # Module: NetFS
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| NetFS | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_NetFS](https://ro64status.riscos.online/Module_NetFS-01-9035907dee9f9449.png)
+![Diagram from Module_NetFS](https://ro64status.riscos.online/Module_NetFS-01-bae1c965c50aaf58.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Vectors | Events | Uses Services | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Documentation

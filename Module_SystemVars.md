@@ -1,8 +1,18 @@
 # Module: SystemVars
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| SystemVars | ROM modules | Automated | Automated | Gerph | [GitHub](https://github.com/gerph/riscos-systemvars) | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_SystemVars](https://ro64status.riscos.online/Module_SystemVars-01-7eac66074ec4649d.png)
+![Diagram from Module_SystemVars](https://ro64status.riscos.online/Module_SystemVars-01-69e8de5fa7e713b7.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 | 100.00% |  40.00% |  80.00% |
-
 
 
 ## Overview

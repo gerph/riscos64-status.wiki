@@ -1,8 +1,18 @@
 # Module: OwnerBanner
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| OwnerBanner | ROM modules | Functional | Functional | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_OwnerBanner](https://ro64status.riscos.online/Module_OwnerBanner-01-032e4eb68c800e0e.png)
+![Diagram from Module_OwnerBanner](https://ro64status.riscos.online/Module_OwnerBanner-01-393da7afad5139c7.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | TOTAL |
 | --- | --- | --- |
 | 100.00% | 100.00% | 100.00% |
-
 
 
 ## Discovered features

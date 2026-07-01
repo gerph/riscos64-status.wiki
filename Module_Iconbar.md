@@ -1,8 +1,18 @@
 # Module: Iconbar
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Iconbar | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Iconbar](https://ro64status.riscos.online/Module_Iconbar-01-3188dbd7c659e7a5.png)
+![Diagram from Module_Iconbar](https://ro64status.riscos.online/Module_Iconbar-01-94f9834725a1bf53.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

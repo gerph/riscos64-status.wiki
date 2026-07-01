@@ -1,8 +1,18 @@
 # Module: Internet
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Internet | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Internet](https://ro64status.riscos.online/Module_Internet-01-4e04b1cdd64dc517.png)
+![Diagram from Module_Internet](https://ro64status.riscos.online/Module_Internet-01-98a1f33b57e0a221.png)
 
 
 
@@ -11,7 +21,6 @@
 | Commands | SWIs | Services | Vectors | Uses Services | Uses Events | Uses UpCalls | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Documentation

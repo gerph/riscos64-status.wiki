@@ -1,8 +1,18 @@
 # Module: Hourglass
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Hourglass | ROM modules | Functional | Functional | Gerph | [GitHub](https://github.com/gerph/riscos-hourglass-maker) | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Hourglass](https://ro64status.riscos.online/Module_Hourglass-01-6cde3312bbc17b3b.png)
+![Diagram from Module_Hourglass](https://ro64status.riscos.online/Module_Hourglass-01-be91c2464423781d.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |  76.92% | 100.00% |  71.43% |   0.00% |  73.91% |
-
 
 
 ## Documentation

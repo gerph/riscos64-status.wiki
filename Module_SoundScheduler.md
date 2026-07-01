@@ -1,8 +1,18 @@
 # Module: SoundScheduler
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| SoundScheduler | ROM modules | Internals | Internals | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_SoundScheduler](https://ro64status.riscos.online/Module_SoundScheduler-01-c2ec8c6731664c8e.png)
+![Diagram from Module_SoundScheduler](https://ro64status.riscos.online/Module_SoundScheduler-01-016605ffb342c747.png)
 
 
 
@@ -11,7 +21,6 @@
 | Commands | SWIs | Services | Uses Services | Uses Events | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

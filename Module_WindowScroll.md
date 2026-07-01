@@ -1,8 +1,18 @@
 # Module: WindowScroll
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| WindowScroll | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_WindowScroll](https://ro64status.riscos.online/Module_WindowScroll-01-722608953e2bd08f.png)
+![Diagram from Module_WindowScroll](https://ro64status.riscos.online/Module_WindowScroll-01-a50ff7ae9bcd5978.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | Services | Vectors | Events | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

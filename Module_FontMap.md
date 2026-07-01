@@ -1,8 +1,18 @@
 # Module: FontMap
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| FontMap | ROM modules | - |  | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_FontMap](https://ro64status.riscos.online/Module_FontMap-01-17d2d069e8c8098e.png)
+![Diagram from Module_FontMap](https://ro64status.riscos.online/Module_FontMap-01-35f917aa4e3ffaab.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

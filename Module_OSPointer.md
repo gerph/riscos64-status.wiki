@@ -1,8 +1,18 @@
 # Module: OSPointer
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| OSPointer | ROM modules | Functional | Internals | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_OSPointer](https://ro64status.riscos.online/Module_OSPointer-01-7ca9acbcc1bb217a.png)
+![Diagram from Module_OSPointer](https://ro64status.riscos.online/Module_OSPointer-01-d649e6b7f41183d9.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | Vectors | Events | Uses Vectors | Uses Events | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
 | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
-
 
 
 ## Discovered features

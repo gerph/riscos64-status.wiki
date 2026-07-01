@@ -1,8 +1,19 @@
 # Module: Zipper
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Zipper | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+| Zipper | Libraries | - | Built | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Zipper](https://ro64status.riscos.online/Module_Zipper-01-24d2d16e44c43d82.png)
+![Diagram from Module_Zipper](https://ro64status.riscos.online/Module_Zipper-01-aa46389fe156ab75.png)
 
 
 
@@ -11,7 +22,6 @@
 | Functionality | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

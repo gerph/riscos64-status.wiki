@@ -1,8 +1,18 @@
 # Module: CDFSdriver
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| CDFSdriver | ROM modules | Internals | Internals | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_CDFSdriver](https://ro64status.riscos.online/Module_CDFSdriver-01-5f140d0674ca9ce8.png)
+![Diagram from Module_CDFSdriver](https://ro64status.riscos.online/Module_CDFSdriver-01-82ef1ff830111681.png)
 
 
 
@@ -10,8 +20,7 @@
 
 | SWIs | Vectors | TOTAL |
 | --- | --- | --- |
-|   0.00% |   0.00% |   0.00% |
-
+|  95.24% |   0.00% |  93.02% |
 
 
 ## Discovered features
@@ -43,48 +52,48 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| [x]      | [x]       | `CD_ReadData` (&41241) |
-| [x]      | [x]       | `CD_SeekTo` (&41242) |
-| [x]      | [x]       | `CD_DriveStatus` (&41243) |
-| [x]      | [x]       | `CD_DriveReady` (&41244) |
-| [x]      | [x]       | `CD_GetParameters` (&41245) |
-| [x]      | [x]       | `CD_SetParameters` (&41246) |
-| [x]      | [x]       | `CD_OpenDrawer` (&41247) |
-| [x]      | [x]       | `CD_EjectButton` (&41248) |
-| [x]      | [x]       | `CD_EnquireAddress` (&41249) |
-| [x]      | [x]       | `CD_EnquireDataMode` (&4124A) |
-| [x]      | [x]       | `CD_PlayAudio` (&4124B) |
-| [x]      | [x]       | `CD_PlayTrack` (&4124C) |
-| [x]      | [x]       | `CD_AudioPause` (&4124D) |
-| [x]      | [x]       | `CD_EnquireTrack` (&4124E) |
-| [x]      | [x]       | `CD_ReadSubChannel` (&4124F) |
-| [x]      | [x]       | `CD_CheckDrive` (&41250) |
-| [x]      | [x]       | `CD_DiscChanged` (&41251) |
-| [x]      | [x]       | `CD_StopDisc` (&41252) |
-| [x]      | [x]       | `CD_DiscUsed` (&41253) |
-| [x]      | [x]       | `CD_AudioStatus` (&41254) |
-| [x]      | [x]       | `CD_Inquiry` (&41255) |
-| [x]      | [x]       | `CD_DiscHasChanged` (&41256) |
-| [x]      | [x]       | `CD_Control` (&41257) |
-| [x]      | [x]       | `CD_Supported` (&41258) |
-| [x]      | [x]       | `CD_Prefetch` (&41259) |
-| [x]      | [x]       | `CD_Reset` (&4125A) |
-| [x]      | [x]       | `CD_CloseDrawer` (&4125B) |
-| [x]      | [x]       | `CD_IsDrawerLocked` (&4125C) |
-| [x]      | [x]       | `CD_AudioControl` (&4125D) |
+| :white_check_mark:      | :white_check_mark:       | `CD_ReadData` (&41241) |
+| :white_check_mark:      | :white_check_mark:       | `CD_SeekTo` (&41242) |
+| :white_check_mark:      | :white_check_mark:       | `CD_DriveStatus` (&41243) |
+| :white_check_mark:      | :white_check_mark:       | `CD_DriveReady` (&41244) |
+| :white_check_mark:      | :white_check_mark:       | `CD_GetParameters` (&41245) |
+| :white_check_mark:      | :white_check_mark:       | `CD_SetParameters` (&41246) |
+| :white_check_mark:      | :white_check_mark:       | `CD_OpenDrawer` (&41247) |
+| :white_check_mark:      | :white_check_mark:       | `CD_EjectButton` (&41248) |
+| :white_check_mark:      | :white_check_mark:       | `CD_EnquireAddress` (&41249) |
+| :white_check_mark:      | :white_check_mark:       | `CD_EnquireDataMode` (&4124A) |
+| :white_check_mark:      | :white_check_mark:       | `CD_PlayAudio` (&4124B) |
+| :white_check_mark:      | :white_check_mark:       | `CD_PlayTrack` (&4124C) |
+| :white_check_mark:      | :white_check_mark:       | `CD_AudioPause` (&4124D) |
+| :white_check_mark:      | :white_check_mark:       | `CD_EnquireTrack` (&4124E) |
+| :white_check_mark:      | :white_check_mark:       | `CD_ReadSubChannel` (&4124F) |
+| :white_check_mark:      | :white_check_mark:       | `CD_CheckDrive` (&41250) |
+| :white_check_mark:      | :white_check_mark:       | `CD_DiscChanged` (&41251) |
+| :white_check_mark:      | :white_check_mark:       | `CD_StopDisc` (&41252) |
+| :white_check_mark:      | :white_check_mark:       | `CD_DiscUsed` (&41253) |
+| :white_check_mark:      | :white_check_mark:       | `CD_AudioStatus` (&41254) |
+| :white_check_mark:      | :white_check_mark:       | `CD_Inquiry` (&41255) |
+| :white_check_mark:      | :white_check_mark:       | `CD_DiscHasChanged` (&41256) |
+| :white_check_mark:      | :white_check_mark:       | `CD_Control` (&41257) |
+| :white_check_mark:      | :white_check_mark:       | `CD_Supported` (&41258) |
+| :white_check_mark:      | :white_check_mark:       | `CD_Prefetch` (&41259) |
+| :white_check_mark:      | :white_check_mark:       | `CD_Reset` (&4125A) |
+| :white_check_mark:      | :white_check_mark:       | `CD_CloseDrawer` (&4125B) |
+| :white_check_mark:      | :white_check_mark:       | `CD_IsDrawerLocked` (&4125C) |
+| :white_check_mark:      | :white_check_mark:       | `CD_AudioControl` (&4125D) |
 | :black_square_button:      | :black_square_button:       | `CD_LastError` (&4125E) |
-| [x]      | [x]       | `CD_AudioLevel` (&4125F) |
-| [x]      | [x]       | `CD_Register` (&41260) |
-| [x]      | [x]       | `CD_Unregister` (&41261) |
+| :white_check_mark:      | :white_check_mark:       | `CD_AudioLevel` (&4125F) |
+| :white_check_mark:      | :white_check_mark:       | `CD_Register` (&41260) |
+| :white_check_mark:      | :white_check_mark:       | `CD_Unregister` (&41261) |
 | :black_square_button:      | :black_square_button:       | `CD_ByteCopy` (&41262) |
-| [x]      | [x]       | `CD_Identify` (&41263) |
-| [x]      | [x]       | `CD_ConvertToLBA` (&41264) |
-| [x]      | [x]       | `CD_ConvertToMSF` (&41265) |
-| [x]      | [x]       | `CD_ReadAudio` (&41266) |
-| [x]      | [x]       | `CD_ReadUserData` (&41267) |
-| [x]      | [x]       | `CD_SeekUserData` (&41268) |
-| [x]      | [x]       | `CD_GetAudioParms` (&41269) |
-| [x]      | [x]       | `CD_SetAudioParms` (&4126A) |
+| :white_check_mark:      | :white_check_mark:       | `CD_Identify` (&41263) |
+| :white_check_mark:      | :white_check_mark:       | `CD_ConvertToLBA` (&41264) |
+| :white_check_mark:      | :white_check_mark:       | `CD_ConvertToMSF` (&41265) |
+| :white_check_mark:      | :white_check_mark:       | `CD_ReadAudio` (&41266) |
+| :white_check_mark:      | :white_check_mark:       | `CD_ReadUserData` (&41267) |
+| :white_check_mark:      | :white_check_mark:       | `CD_SeekUserData` (&41268) |
+| :white_check_mark:      | :white_check_mark:       | `CD_GetAudioParms` (&41269) |
+| :white_check_mark:      | :white_check_mark:       | `CD_SetAudioParms` (&4126A) |
 
 
 ### Services

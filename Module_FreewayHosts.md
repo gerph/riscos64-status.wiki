@@ -1,8 +1,18 @@
 # Module: FreewayHosts
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| FreewayHosts | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_FreewayHosts](https://ro64status.riscos.online/Module_FreewayHosts-01-4313112e4eaf4d10.png)
+![Diagram from Module_FreewayHosts](https://ro64status.riscos.online/Module_FreewayHosts-01-ab7bbf965b0158e0.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

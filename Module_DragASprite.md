@@ -1,8 +1,18 @@
 # Module: DragASprite
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| DragASprite | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_DragASprite](https://ro64status.riscos.online/Module_DragASprite-01-bb5c5576d5a53388.png)
+![Diagram from Module_DragASprite](https://ro64status.riscos.online/Module_DragASprite-01-10d19d6b93e4bd47.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Documentation

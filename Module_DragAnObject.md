@@ -1,8 +1,18 @@
 # Module: DragAnObject
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| DragAnObject | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_DragAnObject](https://ro64status.riscos.online/Module_DragAnObject-01-6b9f7654c7fb14a2.png)
+![Diagram from Module_DragAnObject](https://ro64status.riscos.online/Module_DragAnObject-01-f30f0a471af01e6b.png)
 
 
 
@@ -11,7 +21,6 @@
 | SWIs | TOTAL |
 | --- | --- |
 |   0.00% |   0.00% |
-
 
 
 ## Documentation

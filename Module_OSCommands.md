@@ -1,8 +1,18 @@
 # Module: OSCommands
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| OSCommands | ROM modules | Stub | Stub | Gerph | [GitHub](https://github.com/gerph/riscos-gos) | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_OSCommands](https://ro64status.riscos.online/Module_OSCommands-01-f3d5e2c04cd6e51a.png)
+![Diagram from Module_OSCommands](https://ro64status.riscos.online/Module_OSCommands-01-3aff57623cef8ca1.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | Uses Services | TOTAL |
 | --- | --- | --- | --- |
 |   0.00% |  53.57% |   0.00% |  44.12% |
-
 
 
 ## Discovered features

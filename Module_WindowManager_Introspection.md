@@ -1,8 +1,18 @@
 # Module: WindowManager (Introspection)
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Wimp:Introspection | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_WindowManager_Introspection](https://ro64status.riscos.online/Module_WindowManager_Introspection-01-a17c7afc7140124d.png)
+![Diagram from Module_WindowManager_Introspection](https://ro64status.riscos.online/Module_WindowManager_Introspection-01-00652c8a7a935fe9.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |
-
 
 
 The WindowManager provides a few calls for reading information about itself

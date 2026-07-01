@@ -1,8 +1,18 @@
 # Module: International
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| International | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_International](https://ro64status.riscos.online/Module_International-01-f6ee9c897e959d7d.png)
+![Diagram from Module_International](https://ro64status.riscos.online/Module_International-01-cc99e63813a3555a.png)
 
 
 
@@ -11,7 +21,6 @@
 | Commands | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Documentation

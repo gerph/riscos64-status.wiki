@@ -1,8 +1,18 @@
 # Module: FontManager
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| FontManager | ROM modules | Stub | Stub | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_FontManager](https://ro64status.riscos.online/Module_FontManager-01-ec09cd121921e6c1.png)
+![Diagram from Module_FontManager](https://ro64status.riscos.online/Module_FontManager-01-b6abba03b4f7b3ef.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Vectors | Uses Services | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Documentation

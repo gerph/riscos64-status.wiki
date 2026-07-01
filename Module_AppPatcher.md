@@ -1,8 +1,19 @@
 # Module: AppPatcher
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| AppPatcher | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+| AppPatcher | Boot utilities | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_AppPatcher](https://ro64status.riscos.online/Module_AppPatcher-01-ef9eab7dc0c28012.png)
+![Diagram from Module_AppPatcher](https://ro64status.riscos.online/Module_AppPatcher-01-535a087bb4f27705.png)
 
 
 
@@ -11,7 +22,6 @@
 | Functionality | Commands | Services | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

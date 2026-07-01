@@ -1,8 +1,18 @@
 # Module: FileSwitch
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| FileSwitch | ROM modules | Stub | Stub | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_FileSwitch](https://ro64status.riscos.online/Module_FileSwitch-01-cb3bb2da1ae28da1.png)
+![Diagram from Module_FileSwitch](https://ro64status.riscos.online/Module_FileSwitch-01-d5df3228d9329a5c.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | Services | Vectors | Uses Services | Uses UpCalls | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
 |   1.19% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.80% |
-
 
 
 ## Documentation

@@ -1,5 +1,15 @@
 # Module: IconBorderFob
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| IconBorderFob | ROM modules | - | Built | Gerph | [GitHub](https://github.com/gerph/iconborders-fob) | 32-bit built, 64-bit built, tested in repo |
+| IconBorderFob | Additional modules | - | Built | Gerph | [GitHub](https://github.com/gerph/iconborders-fob) | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
 ## Discovered features
 
 

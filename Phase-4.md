@@ -83,7 +83,7 @@ implementation (if any should even be produced).
 | [ShellCLI](Module_ShellCLI)                  | Desktop        | Functional |
 | [DragAnObject](Module_DragAnObject)              | Desktop        | Stub |
 | [Pinboard](Module_Pinboard)                  | Desktop        | Investigate |
-| [Econet](Module_Econet)                    | Network        | Prototype |
+| Econet                    | Network        | Prototype |
 | [MbufManager](Module_MbufManager)               | Network        | Investigate |
 | [Internet](Module_Internet)                  | Network        | Functional |
 | [InetServices](Module_InetServices)              | Network        | Functional |
@@ -101,3 +101,4 @@ The faded sections indicate the intended scope of the phase.
 The marked sections indicate completed functionality of components.
 
 ![Diagram from Phase-4](https://ro64status.riscos.online/Phase-4-01-a3575f7d91dbca3e.png)
+

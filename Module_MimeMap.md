@@ -1,8 +1,18 @@
 # Module: MimeMap
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| MimeMap | ROM modules | Built | Built | Gerph |  | 32-bit built, 64-bit built, tests disabled in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_MimeMap](https://ro64status.riscos.online/Module_MimeMap-01-4e6cf7bf31f2c601.png)
+![Diagram from Module_MimeMap](https://ro64status.riscos.online/Module_MimeMap-01-b9336e64451bf101.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |  96.15% | 100.00% | 100.00% | 100.00% |  97.22% |
-
 
 
 ## Discovered features

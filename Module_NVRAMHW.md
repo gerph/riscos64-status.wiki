@@ -1,8 +1,18 @@
 # Module: NVRAMHW
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| NVRAMHW | ROM modules | Prototype | Prototype | Gerph | [GitHub](https://github.com/gerph/riscos-nvramhw) | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_NVRAMHW](https://ro64status.riscos.online/Module_NVRAMHW-01-7ea71fa9e7e97742.png)
+![Diagram from Module_NVRAMHW](https://ro64status.riscos.online/Module_NVRAMHW-01-e4672202949ddfba.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Vectors | TOTAL |
 | --- | --- | --- |
 |  25.00% |  50.00% |  33.33% |
-
 
 
 ## Discovered features

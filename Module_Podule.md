@@ -1,8 +1,18 @@
 # Module: Podule
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Podule | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Podule](https://ro64status.riscos.online/Module_Podule-01-a57b741c1e093ba6.png)
+![Diagram from Module_Podule](https://ro64status.riscos.online/Module_Podule-01-b998ab86a62425f9.png)
 
 
 
@@ -11,7 +21,6 @@
 | Commands | SWIs | Services | TOTAL |
 | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

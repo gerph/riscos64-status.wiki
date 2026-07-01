@@ -1,8 +1,18 @@
 # Module: DeviceFS
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| DeviceFS | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_DeviceFS](https://ro64status.riscos.online/Module_DeviceFS-01-a85d435ee3a25683.png)
+![Diagram from Module_DeviceFS](https://ro64status.riscos.online/Module_DeviceFS-01-0ef632629fa72288.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | Vectors | Uses Services | Uses Vectors | Uses Events | Uses UpCalls | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Documentation

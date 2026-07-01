@@ -1,8 +1,19 @@
 # Module: IconBorderPlain
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| IconBorderPlain | ROM modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+| IconBorderPlain | Additional modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_IconBorderPlain](https://ro64status.riscos.online/Module_IconBorderPlain-01-e5e61360379b5774.png)
+![Diagram from Module_IconBorderPlain](https://ro64status.riscos.online/Module_IconBorderPlain-01-a3197bafd6f8c040.png)
 
 
 
@@ -11,7 +22,6 @@
 | Functionality | Services | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

@@ -1,8 +1,19 @@
 # Module: Resolver
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Resolver | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+| Resolver | Libraries | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Resolver](https://ro64status.riscos.online/Module_Resolver-01-f28ab5b5effd0343.png)
+![Diagram from Module_Resolver](https://ro64status.riscos.online/Module_Resolver-01-65a582aa4041c4ce.png)
 
 
 
@@ -11,7 +22,6 @@
 | Functionality | Commands | SWIs | Services | Vectors | Uses Services | Uses Events | Uses UpCalls | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

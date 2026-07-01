@@ -41,7 +41,7 @@ whether they need to be perpetuated.
 | [Obey](Module_Obey)                      | Core           | Functional |
 | [DDEUtils](Module_DDEUtils)                  | Core           | Functional |
 | [OwnerBanner](Module_OwnerBanner)               | Core           | Stub |
-| [FileSwitch](Module_FileSwitch)                | FS             | Stub | (split out components?)
+| [FileSwitch](Module_FileSwitch)                | FS             | Stub | (split out components?)|
 | CDFSResources             | FS             | Stub |
 | [CDFS](Module_CDFS)                      | FS             | Internals |
 | [MimeMap](Module_MimeMap)                   | FS             | Functional |
@@ -82,7 +82,7 @@ whether they need to be perpetuated.
 | [DragASprite](Module_DragASprite)               | Desktop        | Internals |
 | [Free](Module_Free)                      | Desktop        | Stub |
 | [Desktop](Module_Desktop)                   | Desktop        | Internals |
-| [Econet](Module_Econet)                    | Network        | Stub |
+| Econet                    | Network        | Stub |
 | [NetI](Module_NetI)                      | Network        | Investigate |
 | [NetStatus](Module_NetStatus)                 | Network        | Functional |
 | [Freeway](Module_Freeway)                   | Network        | Functional |
@@ -97,4 +97,5 @@ The faded sections indicate the intended scope of the phase.
 
 The marked sections indicate completed functionality of components.
 
-![Diagram from Phase-2](https://ro64status.riscos.online/Phase-2-01-5cd360c88b37b239.png)
+![Diagram from Phase-2](https://ro64status.riscos.online/Phase-2-01-be35ca26404f1e68.png)
+

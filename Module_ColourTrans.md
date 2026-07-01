@@ -1,8 +1,19 @@
 # Module: ColourTrans
 
+
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ColourTrans | ROM modules | Stub | Stub | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ColourTrans](https://ro64status.riscos.online/Module_ColourTrans-01-d93480893c5e5478.png)
+![Diagram from Module_ColourTrans](https://ro64status.riscos.online/Module_ColourTrans-01-b5bf25deb2d7aa75.png)
 
 
 
@@ -11,8 +22,6 @@
 | Functionality | Commands | SWIs | Services | Vectors | Uses Services | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
-
 
 
 ## Documentation

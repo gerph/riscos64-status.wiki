@@ -1,8 +1,18 @@
 # Module: ConvertICO
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ConvertICO | ROM modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ConvertICO](https://ro64status.riscos.online/Module_ConvertICO-01-45fde29878273adf.png)
+![Diagram from Module_ConvertICO](https://ro64status.riscos.online/Module_ConvertICO-01-70f3a19f67c35ede.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

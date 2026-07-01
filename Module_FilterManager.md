@@ -1,8 +1,18 @@
 # Module: FilterManager
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| FilterManager | ROM modules | Internals | Internals | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_FilterManager](https://ro64status.riscos.online/Module_FilterManager-01-de5768fe06d5044d.png)
+![Diagram from Module_FilterManager](https://ro64status.riscos.online/Module_FilterManager-01-c43ffef02591406a.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% | 100.00% |   0.00% | 100.00% |  59.26% |
-
 
 
 ## Documentation

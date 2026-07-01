@@ -1,8 +1,18 @@
 # Module: NetPrint
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| NetPrint | ROM modules | Internals | Internals | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_NetPrint](https://ro64status.riscos.online/Module_NetPrint-01-801852878ad62a9a.png)
+![Diagram from Module_NetPrint](https://ro64status.riscos.online/Module_NetPrint-01-aad0b53ad69085da.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Uses Services | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
 |   0.00% |  37.50% | 100.00% |   0.00% |   0.00% |   0.00% |  55.26% |
-
 
 
 ## Documentation

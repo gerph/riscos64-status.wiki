@@ -1,8 +1,18 @@
 # Module: TransientUtility
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| TransientUtility | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_TransientUtility](https://ro64status.riscos.online/Module_TransientUtility-01-cd15bc0c1a116269.png)
+![Diagram from Module_TransientUtility](https://ro64status.riscos.online/Module_TransientUtility-01-b4c15835cfcbeffb.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | Services | Vectors | TOTAL |
 | --- | --- | --- | --- | --- |
 |   0.00% |  50.00% |  50.00% |  50.00% |  16.67% |
-
 
 
 ## Discovered features

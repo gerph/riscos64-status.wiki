@@ -1,8 +1,18 @@
 # Module: RTC
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| RTC | ROM modules | Functional | Internals | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_RTC](https://ro64status.riscos.online/Module_RTC-01-51010d7aecad46b2.png)
+![Diagram from Module_RTC](https://ro64status.riscos.online/Module_RTC-01-3f900cf734d61944.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Vectors | Uses Services | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- |
 |   0.00% |  94.44% |   0.00% |   0.00% |  60.71% |
-
 
 
 ## Discovered features

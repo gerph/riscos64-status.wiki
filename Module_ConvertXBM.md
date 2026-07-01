@@ -1,8 +1,18 @@
 # Module: ConvertXBM
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ConvertXBM | ROM modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ConvertXBM](https://ro64status.riscos.online/Module_ConvertXBM-01-4f46587297591603.png)
+![Diagram from Module_ConvertXBM](https://ro64status.riscos.online/Module_ConvertXBM-01-3cceae8682139570.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | TOTAL |
 | --- | --- |
 |  50.00% |  50.00% |
-
 
 
 ## Discovered features

@@ -1,8 +1,18 @@
 # Module: Kernel (Modules)
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Kernel:Modules | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Kernel_Modules](https://ro64status.riscos.online/Module_Kernel_Modules-01-0ffb0e4ab3428357.png)
+![Diagram from Module_Kernel_Modules](https://ro64status.riscos.online/Module_Kernel_Modules-01-cafca9ea48b85e20.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Uses Services | TOTAL |
 | --- | --- | --- | --- |
 |   7.50% |   0.00% |   0.00% |   4.48% |
-
 
 
 ## Overview

@@ -1,8 +1,18 @@
 # Module: PathUtils
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| PathUtils | ROM modules | - | Functional | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_PathUtils](https://ro64status.riscos.online/Module_PathUtils-01-85cb60cdbe96c6d0.png)
+![Diagram from Module_PathUtils](https://ro64status.riscos.online/Module_PathUtils-01-45514eeb5e02675a.png)
 
 
 
@@ -11,7 +21,6 @@
 | Commands | SWIs | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

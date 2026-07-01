@@ -1,8 +1,18 @@
 # Module: FSCommands
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| FSCommands | ROM modules | Functional | Functional | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_FSCommands](https://ro64status.riscos.online/Module_FSCommands-01-d3d1083c6b3f3ddb.png)
+![Diagram from Module_FSCommands](https://ro64status.riscos.online/Module_FSCommands-01-5ba1a06707cded34.png)
 
 
 
@@ -11,7 +21,6 @@
 | Commands | TOTAL |
 | --- | --- |
 |  95.24% |  95.24% |
-
 
 
 ## Discovered features

@@ -1,8 +1,18 @@
 # Module: ConvertGIF
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ConvertGIF | ROM modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ConvertGIF](https://ro64status.riscos.online/Module_ConvertGIF-01-25c5c040fc7c345c.png)
+![Diagram from Module_ConvertGIF](https://ro64status.riscos.online/Module_ConvertGIF-01-4d378963c51dfdcc.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

@@ -1,8 +1,18 @@
 # Module: Squash
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Squash | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Squash](https://ro64status.riscos.online/Module_Squash-01-86dd27b71a1f8da6.png)
+![Diagram from Module_Squash](https://ro64status.riscos.online/Module_Squash-01-a4901c74741bd5fb.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Documentation

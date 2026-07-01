@@ -1,8 +1,18 @@
 # Module: MessageTrans
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| MessageTrans | ROM modules | Functional | Functional | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_MessageTrans](https://ro64status.riscos.online/Module_MessageTrans-01-3ea9fc4cf3915000.png)
+![Diagram from Module_MessageTrans](https://ro64status.riscos.online/Module_MessageTrans-01-ef8f8e6aa37e2d4f.png)
 
 
 
@@ -11,7 +21,6 @@
 | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- |
 |  45.00% |   0.00% |  50.00% |  35.71% |
-
 
 
 ## Documentation

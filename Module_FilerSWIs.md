@@ -1,8 +1,18 @@
 # Module: FilerSWIs
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| FilerSWIs | ROM modules | Internals | Internals | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_FilerSWIs](https://ro64status.riscos.online/Module_FilerSWIs-01-53102f2011037f25.png)
+![Diagram from Module_FilerSWIs](https://ro64status.riscos.online/Module_FilerSWIs-01-3fcabd6c4bc59875.png)
 
 
 
@@ -11,7 +21,6 @@
 | SWIs | Services | TOTAL |
 | --- | --- | --- |
 | 100.00% | 100.00% | 100.00% |
-
 
 
 ## Documentation

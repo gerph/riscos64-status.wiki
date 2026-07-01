@@ -1,8 +1,18 @@
 # Module: WindowManager (Icon Rendering)
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Wimp:IconRender | ROM modules | Functional | Functional | Gerph | [GitHub](https://github.com/gerph/riscos-wimp-iconrender) | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_WindowManager_IconRender](https://ro64status.riscos.online/Module_WindowManager_IconRender-01-25be06bdc5f290b5.png)
+![Diagram from Module_WindowManager_IconRender](https://ro64status.riscos.online/Module_WindowManager_IconRender-01-6cfcc9e89e525193.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 |  76.67% |  50.00% |  75.81% |
-
 
 
 ## Summary

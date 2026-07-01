@@ -1,8 +1,18 @@
 # Module: ARM
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ARM | ROM modules | Stub | Stub | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ARM](https://ro64status.riscos.online/Module_ARM-01-a45807ebfd3aa5dd.png)
+![Diagram from Module_ARM](https://ro64status.riscos.online/Module_ARM-01-e87197977b172609.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | TOTAL |
 | --- | --- | --- |
 |   0.00% |  50.00% |  25.00% |
-
 
 
 ## Discovered features

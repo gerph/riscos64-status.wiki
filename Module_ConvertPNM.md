@@ -1,8 +1,18 @@
 # Module: ConvertPNM
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ConvertPNM | ROM modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ConvertPNM](https://ro64status.riscos.online/Module_ConvertPNM-01-605202e1f8a0d2ea.png)
+![Diagram from Module_ConvertPNM](https://ro64status.riscos.online/Module_ConvertPNM-01-4ddec4d1191f3023.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

@@ -1,8 +1,18 @@
 # Module: WindowManager (SWIs)
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Wimp:SWIs | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_WindowManager_SWIs](https://ro64status.riscos.online/Module_WindowManager_SWIs-01-3165fa79ffc71c61.png)
+![Diagram from Module_WindowManager_SWIs](https://ro64status.riscos.online/Module_WindowManager_SWIs-01-1bee36d51e71d136.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Summary

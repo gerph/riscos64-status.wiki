@@ -1,8 +1,18 @@
 # Module: PrinterBuffer
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| PrinterBuffer | ROM modules | Functional | Functional | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_PrinterBuffer](https://ro64status.riscos.online/Module_PrinterBuffer-01-9b75abbb403c258e.png)
+![Diagram from Module_PrinterBuffer](https://ro64status.riscos.online/Module_PrinterBuffer-01-2b56a7433b85cedc.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

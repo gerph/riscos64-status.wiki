@@ -1,8 +1,18 @@
 # Module: LegacyScreen
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| LegacyScreen | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_LegacyScreen](https://ro64status.riscos.online/Module_LegacyScreen-01-178b65605b078838.png)
+![Diagram from Module_LegacyScreen](https://ro64status.riscos.online/Module_LegacyScreen-01-a20616d548244060.png)
 
 
 
@@ -11,7 +21,6 @@
 | Services | Vectors | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

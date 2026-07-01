@@ -1,8 +1,18 @@
 # Module: AUNMsgs
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| AUNMsgs | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_AUNMsgs](https://ro64status.riscos.online/Module_AUNMsgs-01-5508e0b44f848b9b.png)
+![Diagram from Module_AUNMsgs](https://ro64status.riscos.online/Module_AUNMsgs-01-5ebd259f39fb79cd.png)
 
 
 
@@ -11,7 +21,6 @@
 |
 |
 |
-
 
 
 ## Discovered features

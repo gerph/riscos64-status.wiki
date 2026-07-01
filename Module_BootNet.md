@@ -1,8 +1,18 @@
 # Module: BootNet
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| BootNet | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_BootNet](https://ro64status.riscos.online/Module_BootNet-01-1e15be6c4f47f3c2.png)
+![Diagram from Module_BootNet](https://ro64status.riscos.online/Module_BootNet-01-020246ded57c79bb.png)
 
 
 
@@ -11,7 +21,6 @@
 |
 |
 |
-
 
 
 ## Discovered features

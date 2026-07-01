@@ -1,8 +1,18 @@
 # Module: MakePSFont
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| MakePSFont | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_MakePSFont](https://ro64status.riscos.online/Module_MakePSFont-01-696243ae0a37dabe.png)
+![Diagram from Module_MakePSFont](https://ro64status.riscos.online/Module_MakePSFont-01-36f98404b8963880.png)
 
 
 
@@ -11,7 +21,6 @@
 | SWIs | TOTAL |
 | --- | --- |
 |  50.00% |  50.00% |
-
 
 
 ## Documentation

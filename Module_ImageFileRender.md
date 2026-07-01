@@ -1,8 +1,18 @@
 # Module: ImageFileRender
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ImageFileRender | ROM modules | - | Functional | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ImageFileRender](https://ro64status.riscos.online/Module_ImageFileRender-01-4f31d48c77b81ca0.png)
+![Diagram from Module_ImageFileRender](https://ro64status.riscos.online/Module_ImageFileRender-01-6c704074ac78c5ab.png)
 
 
 
@@ -11,7 +21,6 @@
 | Commands | SWIs | Uses Services | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

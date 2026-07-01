@@ -1,8 +1,18 @@
 # Module: UtilityModule
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| UtilityModule | ROM modules | Functional | Functional | Gerph | [GitHub](https://github.com/gerph/riscos-gos) | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_UtilityModule](https://ro64status.riscos.online/Module_UtilityModule-01-ba1ca66801004840.png)
+![Diagram from Module_UtilityModule](https://ro64status.riscos.online/Module_UtilityModule-01-e36fbc38297493e9.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | Services | TOTAL |
 | --- | --- | --- | --- |
 |  83.33% | 100.00% |   0.00% |  66.67% |
-
 
 
 ## Summary

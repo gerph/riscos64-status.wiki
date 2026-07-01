@@ -1,8 +1,18 @@
 # Module: Scale
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Scale | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Scale](https://ro64status.riscos.online/Module_Scale-01-404b0ff4aff681bf.png)
+![Diagram from Module_Scale](https://ro64status.riscos.online/Module_Scale-01-ac3fcba37e825438.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

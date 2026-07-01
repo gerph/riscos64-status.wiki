@@ -1,8 +1,18 @@
 # Module: SoundDMA
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| SoundDMA | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_SoundDMA](https://ro64status.riscos.online/Module_SoundDMA-01-61eaab9465dab244.png)
+![Diagram from Module_SoundDMA](https://ro64status.riscos.online/Module_SoundDMA-01-ebac2bea4985f91e.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

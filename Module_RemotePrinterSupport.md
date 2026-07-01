@@ -1,8 +1,18 @@
 # Module: RemotePrinterSupport
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| RemotePrinterSupport | ROM modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tests disabled in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_RemotePrinterSupport](https://ro64status.riscos.online/Module_RemotePrinterSupport-01-2f7e60759c8c649c.png)
+![Diagram from Module_RemotePrinterSupport](https://ro64status.riscos.online/Module_RemotePrinterSupport-01-e591e4979a015d96.png)
 
 
 
@@ -11,7 +21,6 @@
 | SWIs | Services | Vectors | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

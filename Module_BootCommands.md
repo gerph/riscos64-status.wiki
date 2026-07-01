@@ -1,8 +1,18 @@
 # Module: BootCommands
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| BootCommands | ROM modules | - | Functional | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_BootCommands](https://ro64status.riscos.online/Module_BootCommands-01-3f2274ac3b6956ab.png)
+![Diagram from Module_BootCommands](https://ro64status.riscos.online/Module_BootCommands-01-90344d6af8bdc9ee.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

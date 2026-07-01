@@ -1,8 +1,18 @@
 # Module: ReadLine
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ReadLine | ROM modules | Functional | Internals | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ReadLine](https://ro64status.riscos.online/Module_ReadLine-01-ad7c2d04eefd3625.png)
+![Diagram from Module_ReadLine](https://ro64status.riscos.online/Module_ReadLine-01-cff0ed21aebc2822.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Vectors | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

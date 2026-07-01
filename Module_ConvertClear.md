@@ -1,8 +1,18 @@
 # Module: ConvertClear
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ConvertClear | ROM modules | Functional | Functional | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ConvertClear](https://ro64status.riscos.online/Module_ConvertClear-01-8292d4426896e50d.png)
+![Diagram from Module_ConvertClear](https://ro64status.riscos.online/Module_ConvertClear-01-d001d04210c62b99.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | TOTAL |
 | --- | --- |
 | 100.00% | 100.00% |
-
 
 
 ## Discovered features

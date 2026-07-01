@@ -1,8 +1,18 @@
 # Module: Pinboard
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Pinboard | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Pinboard](https://ro64status.riscos.online/Module_Pinboard-01-8ceec940a207be53.png)
+![Diagram from Module_Pinboard](https://ro64status.riscos.online/Module_Pinboard-01-db5f64e7d8ab6c4e.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | Services | TOTAL |
 | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Documentation

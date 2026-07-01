@@ -1,8 +1,18 @@
 # Module: VideoSW
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| VideoSW | ROM modules | Stub | Stub | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_VideoSW](https://ro64status.riscos.online/Module_VideoSW-01-9952191f6c1cd687.png)
+![Diagram from Module_VideoSW](https://ro64status.riscos.online/Module_VideoSW-01-f0d6ab0c34d7aae1.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Vectors | TOTAL |
 | --- | --- | --- |
 |   0.00% |  50.00% |   2.38% |
-
 
 
 ## Discovered features

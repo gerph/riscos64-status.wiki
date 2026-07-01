@@ -1,8 +1,18 @@
 # Module: ConvertSprite
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ConvertSprite | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ConvertSprite](https://ro64status.riscos.online/Module_ConvertSprite-01-171f1f4703a6fadb.png)
+![Diagram from Module_ConvertSprite](https://ro64status.riscos.online/Module_ConvertSprite-01-79aa45ea1e7a0c14.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

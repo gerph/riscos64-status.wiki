@@ -1,8 +1,18 @@
 # Module: ConvertPNG
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ConvertPNG | ROM modules | - |  |  |  | 32-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ConvertPNG](https://ro64status.riscos.online/Module_ConvertPNG-01-3ebf255dc4483622.png)
+![Diagram from Module_ConvertPNG](https://ro64status.riscos.online/Module_ConvertPNG-01-d56106b58000159f.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

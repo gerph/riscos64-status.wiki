@@ -1,8 +1,18 @@
 # Module: RouterDiscovery
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| RouterDiscovery | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_RouterDiscovery](https://ro64status.riscos.online/Module_RouterDiscovery-01-0cfc63c18c6c7b3c.png)
+![Diagram from Module_RouterDiscovery](https://ro64status.riscos.online/Module_RouterDiscovery-01-4bdadcc962263489.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Vectors | Events | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

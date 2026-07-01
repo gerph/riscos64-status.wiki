@@ -1,8 +1,18 @@
 # Module: WindowManager (Text rendering)
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Wimp:TextRender | ROM modules | Functional | Functional | Gerph | [GitHub](https://github.com/gerph/riscos-wimp-textrender) | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_WindowManager_TextRender](https://ro64status.riscos.online/Module_WindowManager_TextRender-01-b1b87bc4a0e03138.png)
+![Diagram from Module_WindowManager_TextRender](https://ro64status.riscos.online/Module_WindowManager_TextRender-01-08b1e93cdc1cb195.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 |  58.82% | 100.00% |  66.67% |
-
 
 
 ## Summary

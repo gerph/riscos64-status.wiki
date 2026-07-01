@@ -1,8 +1,19 @@
 # Module: ZLib
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ZLib | ROM modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+| ZLib | Libraries | - |  |  |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ZLib](https://ro64status.riscos.online/Module_ZLib-01-c0abaf26f4433146.png)
+![Diagram from Module_ZLib](https://ro64status.riscos.online/Module_ZLib-01-1154b78124713518.png)
 
 
 
@@ -11,7 +22,6 @@
 | Functionality | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

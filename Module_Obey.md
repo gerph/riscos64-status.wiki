@@ -1,8 +1,18 @@
 # Module: Obey
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Obey | ROM modules | Complete |  | Julie Stamp | [RISC OS Open](https://gitlab.riscosopen.org/jstamp/Obey/-/tree/CObey) | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Obey](https://ro64status.riscos.online/Module_Obey-01-8383b15f5bfaeace.png)
+![Diagram from Module_Obey](https://ro64status.riscos.online/Module_Obey-01-b570e659b1bb9cb4.png)
 
 
 
@@ -11,7 +21,6 @@
 | Commands | Services | Vectors | TOTAL |
 | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

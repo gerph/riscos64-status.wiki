@@ -1,8 +1,18 @@
 # Module: WindowManager
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Wimp:CommandWindow | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_WindowManager_CommandWindow](https://ro64status.riscos.online/Module_WindowManager_CommandWindow-01-f478ad93a4eb39c2.png)
+![Diagram from Module_WindowManager_CommandWindow](https://ro64status.riscos.online/Module_WindowManager_CommandWindow-01-14a1636803526f1b.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | Vectors | Events | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Documentation

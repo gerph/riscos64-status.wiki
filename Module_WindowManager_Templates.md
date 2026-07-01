@@ -1,8 +1,18 @@
 # Module: WindowManager (Templates)
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Wimp:Templates | ROM modules | Functional | Functional | Gerph | [GitHub](https://github.com/gerph/riscos-wimp-templates) | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_WindowManager_Templates](https://ro64status.riscos.online/Module_WindowManager_Templates-01-b44658031a86a810.png)
+![Diagram from Module_WindowManager_Templates](https://ro64status.riscos.online/Module_WindowManager_Templates-01-9b4481af5580efaa.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 | 100.00% | 100.00% | 100.00% |
-
 
 
 ## Summary

@@ -1,8 +1,18 @@
 # Module: CDFS
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| CDFS | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_CDFS](https://ro64status.riscos.online/Module_CDFS-01-7bd03a0b342ba2ca.png)
+![Diagram from Module_CDFS](https://ro64status.riscos.online/Module_CDFS-01-6c69b69d120d0732.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Uses Services | Uses UpCalls | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

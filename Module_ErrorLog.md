@@ -1,8 +1,19 @@
 # Module: ErrorLog
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ErrorLog | ROM modules | - | Functional | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+| ErrorLog | Boot utilities | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ErrorLog](https://ro64status.riscos.online/Module_ErrorLog-01-3b27411b88870ba7.png)
+![Diagram from Module_ErrorLog](https://ro64status.riscos.online/Module_ErrorLog-01-b45bf1072e681a1e.png)
 
 
 
@@ -11,7 +22,6 @@
 | Functionality | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- |
 | 100.00% | 100.00% | 100.00% | 100.00% |
-
 
 
 ## Discovered features

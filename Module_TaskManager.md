@@ -1,8 +1,18 @@
 # Module: Switcher
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| TaskManager | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_TaskManager](https://ro64status.riscos.online/Module_TaskManager-01-a9cffff475fa4d03.png)
+![Diagram from Module_TaskManager](https://ro64status.riscos.online/Module_TaskManager-01-4d16a6031e37d895.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Vectors | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

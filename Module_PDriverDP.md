@@ -1,8 +1,18 @@
 # Module: PDriverDP
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| PDriverDP | ROM modules | Prototype |  | Piers Wombwell |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_PDriverDP](https://ro64status.riscos.online/Module_PDriverDP-01-3c3b3be7fd1860d8.png)
+![Diagram from Module_PDriverDP](https://ro64status.riscos.online/Module_PDriverDP-01-8f13a7bac4fd1e1e.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | Vectors | Uses Services | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

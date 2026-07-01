@@ -1,8 +1,18 @@
 # Module: DMAManager
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| DMAManager | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_DMAManager](https://ro64status.riscos.online/Module_DMAManager-01-184f0a748c57ff92.png)
+![Diagram from Module_DMAManager](https://ro64status.riscos.online/Module_DMAManager-01-cd5798d2e537ada1.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | TOTAL |
 | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

@@ -1,8 +1,18 @@
 # Module: ResourceFS
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ResourceFS | ROM modules | Internals | Internals | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ResourceFS](https://ro64status.riscos.online/Module_ResourceFS-01-8796366e5c0db300.png)
+![Diagram from Module_ResourceFS](https://ro64status.riscos.online/Module_ResourceFS-01-467a78f350ac99ec.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Uses Services | Uses UpCalls | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
 |  15.38% |   0.00% |  50.00% |   0.00% |  50.00% |   0.00% |  20.45% |
-
 
 
 ## Documentation

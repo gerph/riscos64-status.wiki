@@ -1,8 +1,19 @@
 # Module: BBCEconet
 
+
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| BBCEconet | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_BBCEconet](https://ro64status.riscos.online/Module_BBCEconet-01-b7d519a1f87428c3.png)
+![Diagram from Module_BBCEconet](https://ro64status.riscos.online/Module_BBCEconet-01-af2ddcf5a1cf2d56.png)
 
 
 
@@ -11,8 +22,6 @@
 | Vectors | TOTAL |
 | --- | --- |
 |   0.00% |   0.00% |
-
-
 
 
 ## Documentation

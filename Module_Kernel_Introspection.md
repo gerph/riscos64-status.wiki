@@ -1,8 +1,18 @@
 # Module: Kernel (Introspection)
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Kernel:Introspection | ROM modules | Stub | Stub | Gerph | [GitHub](https://github.com/gerph/riscos-kernel-introspection) | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Kernel_Introspection](https://ro64status.riscos.online/Module_Kernel_Introspection-01-ad97e821b2827611.png)
+![Diagram from Module_Kernel_Introspection](https://ro64status.riscos.online/Module_Kernel_Introspection-01-403e404b92deac4a.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Vectors | TOTAL |
 | --- | --- | --- | --- |
 |  40.18% | 100.00% |  50.00% |  45.24% |
-
 
 
 ## Overview

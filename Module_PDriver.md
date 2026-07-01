@@ -1,8 +1,18 @@
 # Module: PDriver
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| PDriver | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_PDriver](https://ro64status.riscos.online/Module_PDriver-01-1f2cc7716e4ba54f.png)
+![Diagram from Module_PDriver](https://ro64status.riscos.online/Module_PDriver-01-3fe427a9a9d40f9d.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

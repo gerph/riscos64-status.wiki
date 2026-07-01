@@ -1,5 +1,15 @@
 # Module: IconBorderPlainPopping
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| IconBorderPlainPopping | ROM modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+| IconBorderPlainPopping | Additional modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
 ## Discovered features
 
 

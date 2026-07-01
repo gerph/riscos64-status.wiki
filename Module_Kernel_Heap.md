@@ -1,8 +1,18 @@
 # Module: Kernel (Modules)
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Kernel:Heap | ROM modules | Internals | Internals | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Kernel_Heap](https://ro64status.riscos.online/Module_Kernel_Heap-01-ef8e4a080e354fcb.png)
+![Diagram from Module_Kernel_Heap](https://ro64status.riscos.online/Module_Kernel_Heap-01-1aade73199969afc.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 |  21.88% |  50.00% |  25.00% |
-
 
 
 ## Overview

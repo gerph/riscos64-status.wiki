@@ -1,8 +1,18 @@
 # Module: VideoGuard
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| VideoGuard | ROM modules | Built | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_VideoGuard](https://ro64status.riscos.online/Module_VideoGuard-01-3c4c9a0046a8010f.png)
+![Diagram from Module_VideoGuard](https://ro64status.riscos.online/Module_VideoGuard-01-7e2d97bdf25d4f8b.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | Vectors | TOTAL |
 | --- | --- | --- | --- |
 | 100.00% | 100.00% | 100.00% | 100.00% |
-
 
 
 ## Discovered features

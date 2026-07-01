@@ -1,8 +1,18 @@
 # Module: ITable
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| InverseTable | ROM modules | Functional | Internals | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_InverseTable](https://ro64status.riscos.online/Module_InverseTable-01-6eb96e10b922bfb1.png)
+![Diagram from Module_InverseTable](https://ro64status.riscos.online/Module_InverseTable-01-6940c396b8176404.png)
 
 
 
@@ -11,7 +21,6 @@
 | SWIs | Services | Vectors | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |   8.33% |   0.00% |  16.67% |
-
 
 
 ## Discovered features

@@ -1,8 +1,19 @@
 # Module: LibraryHelp
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| LibraryHelp | ROM modules | - | Functional | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+| LibraryHelp | Boot utilities | - | Functional | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_LibraryHelp](https://ro64status.riscos.online/Module_LibraryHelp-01-ae9fbac61c7a3b87.png)
+![Diagram from Module_LibraryHelp](https://ro64status.riscos.online/Module_LibraryHelp-01-605f89ea80a79998.png)
 
 
 
@@ -11,7 +22,6 @@
 | Functionality | Services | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

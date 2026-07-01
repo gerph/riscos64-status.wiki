@@ -1,8 +1,19 @@
 # Module: BASIC
 
+
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| BASIC | ROM modules | Stub |  | Steve Revill |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_BASIC](https://ro64status.riscos.online/Module_BASIC-01-6fc43868fd703341.png)
+![Diagram from Module_BASIC](https://ro64status.riscos.online/Module_BASIC-01-f7ea780595dcdf44.png)
 
 
 
@@ -11,8 +22,6 @@
 | Functionality | Commands | Services | TOTAL |
 | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |
-
-
 
 
 ## Documentation

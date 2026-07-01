@@ -1,8 +1,18 @@
 # Module: EvaluateExpression
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| EvaluateExpression | ROM modules | Automated | Automated | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_EvaluateExpression](https://ro64status.riscos.online/Module_EvaluateExpression-01-c9d5aba684f7a1e8.png)
+![Diagram from Module_EvaluateExpression](https://ro64status.riscos.online/Module_EvaluateExpression-01-7d6ee8791aa3d818.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | TOTAL |
 | --- | --- | --- | --- |
 | 100.00% | 100.00% | 100.00% | 100.00% |
-
 
 
 ## Summary

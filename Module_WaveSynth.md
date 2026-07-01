@@ -1,8 +1,18 @@
 # Module: WaveSynth
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| WaveSynth | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_WaveSynth](https://ro64status.riscos.online/Module_WaveSynth-01-cd8f91b25c794d83.png)
+![Diagram from Module_WaveSynth](https://ro64status.riscos.online/Module_WaveSynth-01-c61b7e4de0f1ae79.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | TOTAL |
 | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Documentation

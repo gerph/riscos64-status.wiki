@@ -1,8 +1,18 @@
 # Module: FilerAct
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Filer_Action | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Filer_Action](https://ro64status.riscos.online/Module_Filer_Action-01-67a256dbccaf1260.png)
+![Diagram from Module_Filer_Action](https://ro64status.riscos.online/Module_Filer_Action-01-fbe91f6a0a27fa41.png)
 
 
 
@@ -11,7 +21,6 @@
 | Commands | Services | Uses UpCalls | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

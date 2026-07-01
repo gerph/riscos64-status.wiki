@@ -1,8 +1,18 @@
 # Module: Joystick
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Joystick | ROM modules | Prototype | Prototype | Gerph | [GitHub](https://github.com/gerph/riscos-joystick-ai) | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Joystick](https://ro64status.riscos.online/Module_Joystick-01-87322803ab4ca772.png)
+![Diagram from Module_Joystick](https://ro64status.riscos.online/Module_Joystick-01-a94ceaa47c58bd21.png)
 
 
 
@@ -11,7 +21,6 @@
 | SWIs | Vectors | Events | TOTAL |
 | --- | --- | --- | --- |
 |  33.33% |   0.00% |   0.00% |  20.00% |
-
 
 
 ## Documentation

@@ -1,8 +1,18 @@
 # Module: PipeFS
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| PipeFS | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_PipeFS](https://ro64status.riscos.online/Module_PipeFS-01-6e1e0dfb89af1695.png)
+![Diagram from Module_PipeFS](https://ro64status.riscos.online/Module_PipeFS-01-0f005fe50d68b998.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | Services | Uses UpCalls | TOTAL |
 | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Documentation

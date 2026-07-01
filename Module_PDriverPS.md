@@ -1,8 +1,18 @@
 # Module: PDriverPS
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| PDriverPS | ROM modules | Functional |  | Piers Wombwell |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_PDriverPS](https://ro64status.riscos.online/Module_PDriverPS-01-31ff7bafbe84ac88.png)
+![Diagram from Module_PDriverPS](https://ro64status.riscos.online/Module_PDriverPS-01-74a3df21087a4013.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | Vectors | Uses Services | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

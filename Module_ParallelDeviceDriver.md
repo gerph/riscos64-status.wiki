@@ -1,8 +1,18 @@
 # Module: ParallelDeviceDriver
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ParallelDeviceDriver | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ParallelDeviceDriver](https://ro64status.riscos.online/Module_ParallelDeviceDriver-01-eddc52e9a220d073.png)
+![Diagram from Module_ParallelDeviceDriver](https://ro64status.riscos.online/Module_ParallelDeviceDriver-01-abeaf0bfd08a7a07.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | Vectors | Uses UpCalls | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

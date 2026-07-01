@@ -1,8 +1,18 @@
 # Module: PS2Driver
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| PS2Driver | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_PS2Driver](https://ro64status.riscos.online/Module_PS2Driver-01-4fc13ae6c9977ae2.png)
+![Diagram from Module_PS2Driver](https://ro64status.riscos.online/Module_PS2Driver-01-02e3fbdb13c0958f.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Services | Vectors | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

@@ -1,8 +1,18 @@
 # Module: Kernel (OS_Word)
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Kernel:OSWord | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Kernel_OSWord](https://ro64status.riscos.online/Module_Kernel_OSWord-01-6c343e61655c08e6.png)
+![Diagram from Module_Kernel_OSWord](https://ro64status.riscos.online/Module_Kernel_OSWord-01-750a271bddc9eeff.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Vectors | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Overview

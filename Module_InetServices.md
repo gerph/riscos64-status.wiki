@@ -1,8 +1,18 @@
 # Module: InetServices
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| InetServices | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_InetServices](https://ro64status.riscos.online/Module_InetServices-01-ef22dec938dc9a6a.png)
+![Diagram from Module_InetServices](https://ro64status.riscos.online/Module_InetServices-01-1c7c618127d5db6e.png)
 
 
 
@@ -11,7 +21,6 @@
 | Commands | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

@@ -1,8 +1,18 @@
 # Module: ColourPicker
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ColourPicker | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ColourPicker](https://ro64status.riscos.online/Module_ColourPicker-01-0c15af2a53ae8c9a.png)
+![Diagram from Module_ColourPicker](https://ro64status.riscos.online/Module_ColourPicker-01-ffad2c8dae534872.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

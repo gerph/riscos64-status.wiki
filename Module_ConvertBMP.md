@@ -1,8 +1,18 @@
 # Module: ConvertBMP
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ConvertBMP | ROM modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ConvertBMP](https://ro64status.riscos.online/Module_ConvertBMP-01-28d835f03b7bf18f.png)
+![Diagram from Module_ConvertBMP](https://ro64status.riscos.online/Module_ConvertBMP-01-a418958c7343c0c4.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

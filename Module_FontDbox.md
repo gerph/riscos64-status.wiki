@@ -1,8 +1,18 @@
 # Module: FontDbox
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| FontDbox | ROM modules | - |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_FontDbox](https://ro64status.riscos.online/Module_FontDbox-01-23a7a52b760f4836.png)
+![Diagram from Module_FontDbox](https://ro64status.riscos.online/Module_FontDbox-01-4c79608e040c2fe0.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

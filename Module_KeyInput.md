@@ -1,8 +1,18 @@
 # Module: KeyInput
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| KeyInput | ROM modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_KeyInput](https://ro64status.riscos.online/Module_KeyInput-01-39024a86fec86a9b.png)
+![Diagram from Module_KeyInput](https://ro64status.riscos.online/Module_KeyInput-01-0f86c047247fc429.png)
 
 
 
@@ -11,7 +21,6 @@
 | SWIs | Vectors | Uses Vectors | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

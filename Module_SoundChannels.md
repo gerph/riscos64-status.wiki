@@ -1,8 +1,18 @@
 # Module: SoundChannels
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| SoundChannels | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_SoundChannels](https://ro64status.riscos.online/Module_SoundChannels-01-11f4940618f70c6a.png)
+![Diagram from Module_SoundChannels](https://ro64status.riscos.online/Module_SoundChannels-01-9f29e4a3b4c0d76a.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

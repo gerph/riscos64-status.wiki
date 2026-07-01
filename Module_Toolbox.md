@@ -1,8 +1,18 @@
 # Module: Toolbox
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Toolbox | ROM modules | - |  | Gerph | [GitHub](https://github.com/gerph/riscos-toolbox) | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Toolbox](https://ro64status.riscos.online/Module_Toolbox-01-bc11bcada02b6b8a.png)
+![Diagram from Module_Toolbox](https://ro64status.riscos.online/Module_Toolbox-01-d7ce98a4e91982d3.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

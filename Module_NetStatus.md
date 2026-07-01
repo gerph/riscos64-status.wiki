@@ -1,8 +1,18 @@
 # Module: NetStatus
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| NetStatus | ROM modules | Functional | Functional | Gerph | [GitHub](https://github.com/gerph/riscos-netstatus) | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_NetStatus](https://ro64status.riscos.online/Module_NetStatus-01-791575b8836e08fc.png)
+![Diagram from Module_NetStatus](https://ro64status.riscos.online/Module_NetStatus-01-420f6a1d7ffce5c6.png)
 
 
 
@@ -11,7 +21,6 @@
 | Services | Vectors | TOTAL |
 | --- | --- | --- |
 |   0.00% | 100.00% |  50.00% |
-
 
 
 ## Documentation

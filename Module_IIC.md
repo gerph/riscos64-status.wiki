@@ -1,8 +1,18 @@
 # Module: IIC
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| IIC | ROM modules | Stub | Stub | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_IIC](https://ro64status.riscos.online/Module_IIC-01-d8574db7f0ba7529.png)
+![Diagram from Module_IIC](https://ro64status.riscos.online/Module_IIC-01-e610e778d9052009.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 | 100.00% | 100.00% | 100.00% |
-
 
 
 ## Discovered features

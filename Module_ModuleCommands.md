@@ -1,8 +1,18 @@
 # Module: ModuleCommands
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| ModuleCommands | ROM modules | Functional | Functional | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_ModuleCommands](https://ro64status.riscos.online/Module_ModuleCommands-01-fa618481864b1476.png)
+![Diagram from Module_ModuleCommands](https://ro64status.riscos.online/Module_ModuleCommands-01-7a973e4059b93073.png)
 
 
 
@@ -11,7 +21,6 @@
 | Commands | TOTAL |
 | --- | --- |
 |  84.62% |  84.62% |
-
 
 
 ## Discovered features

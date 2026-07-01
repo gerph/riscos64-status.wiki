@@ -1,8 +1,18 @@
 # Module: SharedSound
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| SharedSound | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_SharedSound](https://ro64status.riscos.online/Module_SharedSound-01-1554dacf92c93fa5.png)
+![Diagram from Module_SharedSound](https://ro64status.riscos.online/Module_SharedSound-01-8d0bc908b93c98d1.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Discovered features

@@ -1,8 +1,18 @@
 # Module: Kernel (Sprites)
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Kernel:Sprites | ROM modules | Internals | Internals | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Kernel_Sprites](https://ro64status.riscos.online/Module_Kernel_Sprites-01-ecdc047cc6f9e7ae.png)
+![Diagram from Module_Kernel_Sprites](https://ro64status.riscos.online/Module_Kernel_Sprites-01-0209c027eb663c01.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Vectors | TOTAL |
 | --- | --- | --- |
 |  62.75% |  50.00% |  62.50% |
-
 
 
 ## Overview

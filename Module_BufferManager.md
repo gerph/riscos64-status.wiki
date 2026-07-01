@@ -1,8 +1,19 @@
 # Module: BufferManager
 
+
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| BufferManager | ROM modules | Internals | Internals | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_BufferManager](https://ro64status.riscos.online/Module_BufferManager-01-8aa2d07c9e4e59f9.png)
+![Diagram from Module_BufferManager](https://ro64status.riscos.online/Module_BufferManager-01-032c81e012e4a11f.png)
 
 
 
@@ -11,8 +22,6 @@
 | SWIs | Services | Vectors | Others | Uses Services | Uses Vectors | Uses Events | Uses UpCalls | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  95.00% |   0.00% |  50.00% |  80.00% | 100.00% | 100.00% | 100.00% | 100.00% |  82.86% |
-
-
 
 
 ## Documentation

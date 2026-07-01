@@ -1,8 +1,18 @@
 # Module: Kernel (OS_Byte)
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Kernel:OSByte | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Kernel_OSByte](https://ro64status.riscos.online/Module_Kernel_OSByte-01-8f3e454b08c2c2a1.png)
+![Diagram from Module_Kernel_OSByte](https://ro64status.riscos.online/Module_Kernel_OSByte-01-a9f25a636bda67a2.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | Vectors | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Overview

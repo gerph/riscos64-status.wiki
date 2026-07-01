@@ -1,8 +1,18 @@
 # Module: Conversions
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Conversions | ROM modules | Complete | Complete | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Conversions](https://ro64status.riscos.online/Module_Conversions-01-66e7b004eba77b88.png)
+![Diagram from Module_Conversions](https://ro64status.riscos.online/Module_Conversions-01-8708f26b052900b1.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 | 100.00% | 100.00% | 100.00% |
-
 
 
 ## Discovered features

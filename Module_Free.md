@@ -1,8 +1,18 @@
 # Module: Free
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Free | ROM modules | Investigate | Investigate | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Free](https://ro64status.riscos.online/Module_Free-01-19c58b7a4735d069.png)
+![Diagram from Module_Free](https://ro64status.riscos.online/Module_Free-01-d78fa058c3aa33e8.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | SWIs | Services | Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |   7.14% |   0.00% |   0.00% |   0.00% |   0.00% |   4.35% |
-
 
 
 ## Documentation

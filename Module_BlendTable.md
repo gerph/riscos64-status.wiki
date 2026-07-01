@@ -1,8 +1,18 @@
 # Module: BlendTable
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| BlendTable | ROM modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_BlendTable](https://ro64status.riscos.online/Module_BlendTable-01-301418e1414cf158.png)
+![Diagram from Module_BlendTable](https://ro64status.riscos.online/Module_BlendTable-01-243e2dfa041ad2ba.png)
 
 
 
@@ -11,7 +21,6 @@
 | Commands | SWIs | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
-
 
 
 ## Discovered features

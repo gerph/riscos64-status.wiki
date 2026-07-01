@@ -1,8 +1,18 @@
 # Module: SpriteUtils
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| SpriteUtils | ROM modules | Stub | Stub | Gerph |  | 32-bit built, 64-bit built, tests disabled in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_SpriteUtils](https://ro64status.riscos.online/Module_SpriteUtils-01-5a79ee89dc3b074d.png)
+![Diagram from Module_SpriteUtils](https://ro64status.riscos.online/Module_SpriteUtils-01-3c71e471e932eb41.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | Commands | Vectors | TOTAL |
 | --- | --- | --- | --- |
 |   0.00% | 100.00% |   0.00% |  88.24% |
-
 
 
 ## Discovered features

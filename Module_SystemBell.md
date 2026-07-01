@@ -1,8 +1,18 @@
 # Module: SystemBell
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| SystemBell | ROM modules | Functional | Functional | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_SystemBell](https://ro64status.riscos.online/Module_SystemBell-01-19e081c7ea70e789.png)
+![Diagram from Module_SystemBell](https://ro64status.riscos.online/Module_SystemBell-01-70dbd2d8767fa942.png)
 
 
 
@@ -11,7 +21,6 @@
 | Services | TOTAL |
 | --- | --- |
 | 100.00% | 100.00% |
-
 
 
 ## Discovered features

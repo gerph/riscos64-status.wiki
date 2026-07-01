@@ -1,8 +1,18 @@
 # Module: Kernel (Vectors)
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| Kernel:Vectors | ROM modules |  |  | Gerph |  | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_Kernel_Vectors](https://ro64status.riscos.online/Module_Kernel_Vectors-01-bc66c5b4a070a26c.png)
+![Diagram from Module_Kernel_Vectors](https://ro64status.riscos.online/Module_Kernel_Vectors-01-5ded06796b1a3cc2.png)
 
 
 
@@ -11,7 +21,6 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Overview

@@ -1,8 +1,18 @@
 # Module: TerritoryManager
 
+<!-- GENERATED STATUS HEADER BEGIN -->
+
+## Status summary
+
+| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+|-----------|---------|--------|--------|-------|--------|--------------|
+| TerritoryManager | ROM modules | Functional | Functional | macpato82 | [GitHub](https://github.com/macpato82/TerritoryManager/) | not built in repo, not tested in repo |
+
+<!-- GENERATED STATUS HEADER END -->
+
 ## Development status
 
-![Diagram from Module_TerritoryManager](https://ro64status.riscos.online/Module_TerritoryManager-01-d65778644554174e.png)
+![Diagram from Module_TerritoryManager](https://ro64status.riscos.online/Module_TerritoryManager-01-3df244be9843b0e2.png)
 
 
 
@@ -11,7 +21,6 @@
 | Commands | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
-
 
 
 ## Documentation
