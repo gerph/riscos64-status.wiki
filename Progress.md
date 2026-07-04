@@ -28,7 +28,7 @@ This document is automatically generated.
 
 ## Phase 3: Stack wiring / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-03-803ef48495c4ca94.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-03-2bf963e03de92892.png)
 
 
 ## Phase 4: Desktop / Networking / advancing functionality

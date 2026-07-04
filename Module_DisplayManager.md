@@ -6,7 +6,7 @@
 
 | Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
-| DisplayManager | ROM modules | Built | Built | macpato82 | [GitHub](https://github.com/macpato82/DisplayManager) | not built in repo, not tested in repo |
+| DisplayManager | ROM modules | Built | Built | Martin Eastwood | [GitHub](https://github.com/macpato82/DisplayManager) | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
 

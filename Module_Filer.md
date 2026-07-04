@@ -6,13 +6,13 @@
 
 | Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
-| Filer | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+| Filer | ROM modules | Internals | Stub | Martin Eastwood |  | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
 
 ## Development status
 
-![Diagram from Module_Filer](https://ro64status.riscos.online/Module_Filer-01-684a9b5f86b887a0.png)
+![Diagram from Module_Filer](https://ro64status.riscos.online/Module_Filer-01-badd8d99ad5426c1.png)
 
 
 
