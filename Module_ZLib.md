@@ -7,7 +7,6 @@
 | Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
 | ZLib | ROM modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
-| ZLib | Libraries | - |  |  |  | 32-bit built, 64-bit built, tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
 

@@ -7,7 +7,6 @@
 | Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
 | Zipper | ROM modules | - |  |  |  | not built in repo, not tested in repo |
-| Zipper | Libraries | - | Built | Gerph |  | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
 

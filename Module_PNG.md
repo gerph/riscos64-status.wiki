@@ -7,7 +7,6 @@
 | Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
 | PNG | ROM modules | - |  | Gerph |  | not built in repo, not tested in repo |
-| PNG | Libraries | - |  |  |  | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
 
