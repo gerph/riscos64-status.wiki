@@ -211,10 +211,10 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [IconBorderRound](Module_IconBorderRound) | C | - |  | Gerph |  |
 | [TaskManager](Module_TaskManager) | Asm |  |  |  |  |
 | [ShellCLI](Module_ShellCLI) | Asm | Internals | Internals | Gerph |  |
-| [DisplayManager](Module_DisplayManager) | Asm | Built | Built | Martin Eastwood | [GitHub](https://github.com/macpato82/DisplayManager) |
+| [DisplayManager](Module_DisplayManager) | C | Built | Built | Martin Eastwood | [GitHub](https://github.com/macpato82/DisplayManager) |
 | [DragASprite](Module_DragASprite) | Asm |  |  |  |  |
 | [DragAnObject](Module_DragAnObject) | Asm |  |  |  |  |
-| [Filer](Module_Filer) | Asm/C | Internals | Stub | Martin Eastwood |  |
+| [Filer](Module_Filer) | C | Internals | Stub | Martin Eastwood |  |
 | [FilerSWIs](Module_FilerSWIs) | Asm | Internals | Internals | Gerph |  |
 | [Filer_Action](Module_Filer_Action) | C | - |  |  |  |
 | [Free](Module_Free) | Asm | Investigate | Investigate | Gerph |  |
