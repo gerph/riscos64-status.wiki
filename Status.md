@@ -242,7 +242,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [FreewayHosts](Module_FreewayHosts) | C | - |  |  |  |
 | [ShareFS](Module_ShareFS) | C | - |  |  |  |
 | LanManFS | C | - |  |  |  |
-| [Toolbox](Module_Toolbox) | C | - |  | Gerph | [GitHub](https://github.com/gerph/riscos-toolbox) |
+| [Toolbox](Module_Toolbox) | C | - |  |  |  |
 | [Window](Module_Window) | C | - |  |  |  |
 | [Menu](Module_Menu) | C | - |  |  |  |
 | [Iconbar](Module_Iconbar) | C | - |  |  |  |
@@ -283,6 +283,22 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [LibraryHelp](Module_LibraryHelp) | C | - | Functional | Gerph |  |
 | [ErrorLog](Module_ErrorLog) | C | - | Functional | Gerph |  |
 
+<sup><a name="status-note-1"></a>note 1</sup>: Vector claims are not supported yet in 64-bit in RISC OS Pyromaniac or CMunge.
+<sup><a name="status-note-cmungehelp"></a>note 2</sup>: CMunge does not support help code yet.
+<sup><a name="status-note-arm"></a>note 5</sup>: Stub created which has a dummy *Command and that's it.
+<sup><a name="status-note-buffermanager"></a>note 6</sup>: Buffer vectors InsV, RemV, CnPV have very poor interfaces, which should not be propagated into RISC OS 64.
+<sup><a name="status-note-debugger"></a>note 4</sup>: Debugger Functional in 32bit and 64bit, and decodes ARM, Thumb and AArch64.
+<sup><a name="status-note-hourglass"></a>note 8</sup>: Hourglass still has assembler code, but this has been ported to AArch64 (within a Python generation process).
+<sup><a name="status-note-messagetrans"></a>note 12</sup>: Missing dictionary calls.
+<sup><a name="status-note-territory"></a>note 15</sup>: The TerritoryManager has been converted to C according to RISC OS Open's announcement in March 2026.
+<sup><a name="status-note-srevill"></a>note 9</sup>: Being worked on by Steve Revill.
+<sup><a name="status-note-jstamp"></a>note 10</sup>: Completed by Julie Stamp.
+<sup><a name="status-note-bootcmds"></a>note 13</sup>: BootCommands works, but its implementation isn't sane for the `AppSize` command at all - it manipulates the RMA, not the application slot size.
+<sup><a name="status-note-drawfile"></a>note 14</sup>: Built but doesn't work as the structures are not the right sizes in memory. Also doesn't have any colour mapping or IFC support.
+<sup><a name="status-note-pdriverdp"></a>note 17</sup>: Piers Wombwell has built this, but it's not been properly tested yet.
+<sup><a name="status-note-pdriverps"></a>note 16</sup>: Piers Wombwell has code which will manage the [PDriverPS](https://www.riscosopen.org/forum/forums/13/topics/20400) and others on the way; no build yes.
+<sup><a name="status-note-spriteutils"></a>note 7</sup>: Does not support the vector handling yet.
+
 ### New ROM modules
 
 | Name | C-state | 64-state | Owner | Source |
@@ -313,6 +329,9 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | BootMenu | Absolute | C | - | Functional<sup>[note 18](#status-note-network)</sup><sup>[note 19](#status-note-link)</sup> | Gerph |  |
 | Repeat | Absolute | C | - |  |  |  |
 
+<sup><a name="status-note-network"></a>note 18</sup>: Network libraries are not currently implemented, so no networking is available.
+<sup><a name="status-note-link"></a>note 19</sup>: Linking isn't available so dynamic loaded entries are not possible.
+
 ### Library files
 
 | Name | Filetype | Lang | C-state | 64-state | Owner | Source |
@@ -341,6 +360,10 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | SysPaths | Absolute | C | - | <sup>[note 20](#status-note-libsupport)</sup> | Gerph |  |
 | X | Utility | Asm |  |  |  |  |
 
+<sup><a name="status-note-libsupport"></a>note 20</sup>: The support library doesn't currently build for 64-bit.
+<sup><a name="status-note-libzlib"></a>note 26</sup>: Requires ZLib library.
+<sup><a name="status-note-csystem"></a>note 21</sup>: The system() call is not currently implemented for 64-bit.
+
 ### Boot utilities
 
 | Name | Filetype | Lang | C-state | 64-state | Owner | Source |
@@ -366,6 +389,9 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | Softload | Absolute | C | - |  |  |  |
 | UnplugTbox | BASIC | Script | - |  |  |  |
 | VProtect | Module | Binary |  |  |  |  |
+
+<sup><a name="status-note-libsupport"></a>note 20</sup>: The support library doesn't currently build for 64-bit.
+<sup><a name="status-note-csystem"></a>note 21</sup>: The system() call is not currently implemented for 64-bit.
 
 ## Libraries
 
@@ -429,6 +455,14 @@ Libraries have a slightly different lifecycle, as they don't produce a tool or m
 | [ZLib](Module_ZLib) | C | - |  |  |  |
 | mDNSCore | C | - | Built | Gerph |  |
 
+<sup><a name="status-note-clib"></a>note 22</sup>: C library has been reimplemented, using open source and custom components.
+<sup><a name="status-note-oslib"></a>note 23</sup>: OSLib for RISC OS 64 is now complete.
+<sup><a name="status-note-aoflink"></a>note 24</sup>: AOFLink isn't relevant for 64-bit.
+<sup><a name="status-note-libtoolbox"></a>note 25</sup>: Requires Toolbox libraries.
+<sup><a name="status-note-network"></a>note 18</sup>: Network libraries are not currently implemented, so no networking is available.
+<sup><a name="status-note-architecture"></a>note 28</sup>: Isn't relevant for AArch64?
+<sup><a name="status-note-support"></a>note 27</sup>: Support library is mostly built with a few internal libs missing.
+
 ## Tools
 
 The tools for developing 64-bit components need to be created.
@@ -469,6 +503,24 @@ The table below shows information about various tools and their support:
 | Code compress | squeeze (Norcroft) | C | - | N/A<sup>[note 29](#status-note-norcroft)</sup><sup>[note 33](#status-note-squeeze)</sup> | N/A | N/A | N/A | Gerph |  |
 | Code compress | modsqz (Norcroft) | C | - | N/A<sup>[note 29](#status-note-norcroft)</sup><sup>[note 32](#status-note-modsqz)</sup> | N/A | N/A | N/A | Gerph |  |
 
+<sup><a name="status-note-norcroft"></a>note 29</sup>: The Norcroft toolchain only builds 32-bit binaries, so it is not useful to port this to RISC OS 64. As other compilers exist for AArch64 code, it is more sensible to use them instead of updating the aging Norcroft toolchain.
+<sup><a name="status-note-gcc"></a>note 35</sup>: GCC has not been ported to RISC OS 64.
+<sup><a name="status-note-riscos64-cc"></a>note 42</sup>: The `riscos64-cc` tool has been created as a wrapper around `gcc` which sets up the necessary environment for building RISC OS 64 binaries.
+<sup><a name="status-note-tcc"></a>note 36</sup>: TCC has been ported to RISC OS 64 and demonstrated to create objects that are linkable. It can be compiled for macOS and will create code suitable for use on RISC OS 64.
+<sup><a name="status-note-cfront"></a>note 30</sup>: CFront hasn't even been attempted, as it is ancient and doesn't really support modern C++. It also doesn't built itself with C++ compilers.
+<sup><a name="status-note-gas"></a>note 37</sup>: GAS has not been ported to RISC OS 64. GAS has an ugly syntax, but can be used to build AArch64 binaries on other platforms.
+<sup><a name="status-note-riscos64-objasm"></a>note 43</sup>: The `riscos64-objasm` tool has been created as a wrapper around `objasm2gas` and `as` which translates sources in `objasm` format to those that can be used by `as`, as ObjAsm is a much more familiar format for RISC OS users.
+<sup><a name="status-note-ld"></a>note 38</sup>: ld has not been ported to RISC OS 64.
+<sup><a name="status-note-riscos64-link"></a>note 44</sup>: The `riscos64-link` tool has been created as a wrapper around `ld` (with other tooling for function signatures and relocation code) to build RISC OS 64 binaries (AIF, RMF, Utility).
+<sup><a name="status-note-makealf"></a>note 39</sup>: MakeALF only operates on ALF files so has not been ported to RISC OS 64.
+<sup><a name="status-note-ar"></a>note 40</sup>: ar has not been ported to RISC OS 64.
+<sup><a name="status-note-riscos64-libfile"></a>note 45</sup>: The `riscos64-libfile` tool has been created as a wrapper around `ar`, which has `libfile` syntax to create libraries for RISC OS 64 (as a syntactic sugar).
+<sup><a name="status-note-cmhg"></a>note 31</sup>: CMHG constructs the module header from binary code fragments, which would need to have significant changes to make it work with AArch64. CMunge is a better solution as it creates assembler files which can be examined and modified easily.
+<sup><a name="status-note-cmunge"></a>note 34</sup>: CMunge has been updated to generate AArch64 module headers. Not all the interfaces are complete; in particular vector handlers cannot claim the vector as yet.
+<sup><a name="status-note-make"></a>note 41</sup>: GNU make has not been ported to RISC OS 64. It can be used to orchestrate the building of AArch64 binaries for use with RISC OS 64 on other platforms, as a native tool.
+<sup><a name="status-note-squeeze"></a>note 33</sup>: Code compression is redundant these days as disc is cheap and fast.
+<sup><a name="status-note-modsqz"></a>note 32</sup>: Code compression is redundant these days as disc is cheap and fast.
+
 ### Additional tools
 
 | Tool | Name | Lang | C-state | 64-state | Linux | Mac | Windows | Owner | Source |
@@ -492,63 +544,23 @@ The table below shows information about various tools and their support:
 | Resource mods | modgen | C | - | Functional<sup>[note 59](#status-note-modgen)</sup> | N/A | N/A | N/A | Gerph |  |
 | Resource includes | resgen | C | - | N/A<sup>[note 29](#status-note-norcroft)</sup><sup>[note 60](#status-note-resgen)</sup> | N/A | N/A | N/A | Gerph |  |
 
-<sup><a name="status-note-1"></a>note 1</sup>: Vector claims are not supported yet in 64-bit in RISC OS Pyromaniac or CMunge.
-<sup><a name="status-note-cmungehelp"></a>note 2</sup>: CMunge does not support help code yet.
-<sup><a name="status-note-debugger"></a>note 4</sup>: Debugger Functional in 32bit and 64bit, and decodes ARM, Thumb and AArch64.
-<sup><a name="status-note-arm"></a>note 5</sup>: Stub created which has a dummy *Command and that's it.
-<sup><a name="status-note-buffermanager"></a>note 6</sup>: Buffer vectors InsV, RemV, CnPV have very poor interfaces, which should not be propagated into RISC OS 64.
-<sup><a name="status-note-spriteutils"></a>note 7</sup>: Does not support the vector handling yet.
-<sup><a name="status-note-hourglass"></a>note 8</sup>: Hourglass still has assembler code, but this has been ported to AArch64 (within a Python generation process).
-<sup><a name="status-note-srevill"></a>note 9</sup>: Being worked on by Steve Revill.
-<sup><a name="status-note-jstamp"></a>note 10</sup>: Completed by Julie Stamp.
-<sup><a name="status-note-messagetrans"></a>note 12</sup>: Missing dictionary calls.
-<sup><a name="status-note-bootcmds"></a>note 13</sup>: BootCommands works, but its implementation isn't sane for the `AppSize` command at all - it manipulates the RMA, not the application slot size.
-<sup><a name="status-note-drawfile"></a>note 14</sup>: Built but doesn't work as the structures are not the right sizes in memory. Also doesn't have any colour mapping or IFC support.
-<sup><a name="status-note-territory"></a>note 15</sup>: The TerritoryManager has been converted to C according to RISC OS Open's announcement in March 2026.
-<sup><a name="status-note-pdriverps"></a>note 16</sup>: Piers Wombwell has code which will manage the [PDriverPS](https://www.riscosopen.org/forum/forums/13/topics/20400) and others on the way; no build yes.
-<sup><a name="status-note-pdriverdp"></a>note 17</sup>: Piers Wombwell has built this, but it's not been properly tested yet.
-<sup><a name="status-note-network"></a>note 18</sup>: Network libraries are not currently implemented, so no networking is available.
-<sup><a name="status-note-link"></a>note 19</sup>: Linking isn't available so dynamic loaded entries are not possible.
-<sup><a name="status-note-libsupport"></a>note 20</sup>: The support library doesn't currently build for 64-bit.
-<sup><a name="status-note-csystem"></a>note 21</sup>: The system() call is not currently implemented for 64-bit.
-<sup><a name="status-note-clib"></a>note 22</sup>: C library has been reimplemented, using open source and custom components.
-<sup><a name="status-note-oslib"></a>note 23</sup>: OSLib for RISC OS 64 is now complete.
-<sup><a name="status-note-aoflink"></a>note 24</sup>: AOFLink isn't relevant for 64-bit.
-<sup><a name="status-note-libtoolbox"></a>note 25</sup>: Requires Toolbox libraries.
-<sup><a name="status-note-libzlib"></a>note 26</sup>: Requires ZLib library.
-<sup><a name="status-note-support"></a>note 27</sup>: Support library is mostly built with a few internal libs missing.
-<sup><a name="status-note-architecture"></a>note 28</sup>: Isn't relevant for AArch64?
-<sup><a name="status-note-norcroft"></a>note 29</sup>: The Norcroft toolchain only builds 32-bit binaries, so it is not useful to port this to RISC OS 64. As other compilers exist for AArch64 code, it is more sensible to use them instead of updating the aging Norcroft toolchain.
-<sup><a name="status-note-cfront"></a>note 30</sup>: CFront hasn't even been attempted, as it is ancient and doesn't really support modern C++. It also doesn't built itself with C++ compilers.
-<sup><a name="status-note-cmhg"></a>note 31</sup>: CMHG constructs the module header from binary code fragments, which would need to have significant changes to make it work with AArch64. CMunge is a better solution as it creates assembler files which can be examined and modified easily.
-<sup><a name="status-note-modsqz"></a>note 32</sup>: Code compression is redundant these days as disc is cheap and fast.
-<sup><a name="status-note-squeeze"></a>note 33</sup>: Code compression is redundant these days as disc is cheap and fast.
-<sup><a name="status-note-cmunge"></a>note 34</sup>: CMunge has been updated to generate AArch64 module headers. Not all the interfaces are complete; in particular vector handlers cannot claim the vector as yet.
-<sup><a name="status-note-gcc"></a>note 35</sup>: GCC has not been ported to RISC OS 64.
-<sup><a name="status-note-tcc"></a>note 36</sup>: TCC has been ported to RISC OS 64 and demonstrated to create objects that are linkable. It can be compiled for macOS and will create code suitable for use on RISC OS 64.
-<sup><a name="status-note-gas"></a>note 37</sup>: GAS has not been ported to RISC OS 64. GAS has an ugly syntax, but can be used to build AArch64 binaries on other platforms.
-<sup><a name="status-note-ld"></a>note 38</sup>: ld has not been ported to RISC OS 64.
-<sup><a name="status-note-makealf"></a>note 39</sup>: MakeALF only operates on ALF files so has not been ported to RISC OS 64.
-<sup><a name="status-note-ar"></a>note 40</sup>: ar has not been ported to RISC OS 64.
-<sup><a name="status-note-make"></a>note 41</sup>: GNU make has not been ported to RISC OS 64. It can be used to orchestrate the building of AArch64 binaries for use with RISC OS 64 on other platforms, as a native tool.
-<sup><a name="status-note-riscos64-cc"></a>note 42</sup>: The `riscos64-cc` tool has been created as a wrapper around `gcc` which sets up the necessary environment for building RISC OS 64 binaries.
-<sup><a name="status-note-riscos64-objasm"></a>note 43</sup>: The `riscos64-objasm` tool has been created as a wrapper around `objasm2gas` and `as` which translates sources in `objasm` format to those that can be used by `as`, as ObjAsm is a much more familiar format for RISC OS users.
-<sup><a name="status-note-riscos64-link"></a>note 44</sup>: The `riscos64-link` tool has been created as a wrapper around `ld` (with other tooling for function signatures and relocation code) to build RISC OS 64 binaries (AIF, RMF, Utility).
-<sup><a name="status-note-riscos64-libfile"></a>note 45</sup>: The `riscos64-libfile` tool has been created as a wrapper around `ar`, which has `libfile` syntax to create libraries for RISC OS 64 (as a syntactic sugar).
 <sup><a name="status-note-perl"></a>note 46</sup>: Perl in RISC OS 64 is functional, but cannot invoke commands due to the lack of `system` in the C library.
 <sup><a name="status-note-riscos64-fortran"></a>note 47</sup>: GNU Fortran has not been ported to RISC OS 64. The Linux version can be used to build Fortran binaries to run on RISC OS 64.
 <sup><a name="status-note-riscos64-pascal"></a>note 48</sup>: P2C can be used to convert Pascal to C, which is then compiled by either the Norcroft or GNU compiler to create runnable code. Module code has been made work in the past but has not been tested.
 <sup><a name="status-note-rust"></a>note 49</sup>: Prototype code has been built into a RISC OS AIF file from within Rust, and run on RISC OS 64.
 <sup><a name="status-note-bison"></a>note 50</sup>: Bison has been built but not tested in its built form.
-<sup><a name="status-note-flex"></a>note 51</sup>: Flex has been built but not tested in its built form.
 <sup><a name="status-note-defmod"></a>note 52</sup>: Defmod relies on AArch32 output, so is not useful for AArch64.
+<sup><a name="status-note-flex"></a>note 51</sup>: Flex has been built but not tested in its built form.
 <sup><a name="status-note-kitten"></a>note 54</sup>: A small version of cat.
 <sup><a name="status-note-modservices"></a>note 55</sup>: Lists services used by modules. For AArch64 this is only dispatched through a table, so is trivial to decode.
 <sup><a name="status-note-sed"></a>note 56</sup>: SEd has been built but not tested in its built form.
 <sup><a name="status-note-vtranslate"></a>note 57</sup>: Version number translator has been built and works.
+<sup><a name="status-note-norcroft"></a>note 29</sup>: The Norcroft toolchain only builds 32-bit binaries, so it is not useful to port this to RISC OS 64. As other compilers exist for AArch64 code, it is more sensible to use them instead of updating the aging Norcroft toolchain.
 <sup><a name="status-note-binaof"></a>note 58</sup>: BinAOF creates AOF files directly, so isn't useful for non-32bit systems. Similar tools like `bin2c` might be a suitable alternative in the future.
 <sup><a name="status-note-modgen"></a>note 59</sup>: ModGen creates a module which just contains resources (like the Messages module).
 <sup><a name="status-note-resgen"></a>note 60</sup>: ResGen builds resource contents that we can register, but as an AOF file. It would be handy to replace this with a tool that created ELF as well.
+
+
 
 See also [Languages](https://github.com/gerph/riscos64-status/wiki/Languages)
 
