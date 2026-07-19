@@ -23,12 +23,12 @@ This document is automatically generated.
 
 ## Phase 2: Stub implemented / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-02-be35ca26404f1e68.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-02-1f4aedf6bf90492e.png)
 
 
 ## Phase 3: Stack wiring / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-03-2bf963e03de92892.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-03-86abb1d64fd8da41.png)
 
 
 ## Phase 4: Desktop / Networking / advancing functionality
@@ -38,7 +38,7 @@ This document is automatically generated.
 
 ## Phase 5: Hardware wiring / Printer / advancing functionality
 
-![Diagram from Progress](https://ro64status.riscos.online/Progress-05-1d95d5aa647474e0.png)
+![Diagram from Progress](https://ro64status.riscos.online/Progress-05-ece13606463ef4bd.png)
 
 
 ## Phase 6: Applications / advancing functionality

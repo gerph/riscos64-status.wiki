@@ -4,7 +4,7 @@
 
 ## Status summary
 
-| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+| Component | Section | 32-bit | 64-bit | Claimant | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
 | ConvertPNG | ROM modules | - |  |  |  | 32-bit built, tested in repo |
 

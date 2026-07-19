@@ -4,7 +4,7 @@
 
 ## Status summary
 
-| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+| Component | Section | 32-bit | 64-bit | Claimant | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
 | Wimp:IconRender | ROM modules | Functional | Functional | Gerph | [GitHub](https://github.com/gerph/riscos-wimp-iconrender) | not built in repo, not tested in repo |
 

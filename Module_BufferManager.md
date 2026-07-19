@@ -5,7 +5,7 @@
 
 ## Status summary
 
-| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+| Component | Section | 32-bit | 64-bit | Claimant | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
 | BufferManager | ROM modules | Internals | Internals | Gerph |  | 32-bit built, 64-bit built, tested in repo |
 

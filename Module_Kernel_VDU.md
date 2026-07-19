@@ -4,7 +4,7 @@
 
 ## Status summary
 
-| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+| Component | Section | 32-bit | 64-bit | Claimant | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
 | Kernel:VDU | ROM modules | Stub | Stub | Gerph |  | not built in repo, not tested in repo |
 

@@ -4,15 +4,15 @@
 
 ## Status summary
 
-| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+| Component | Section | 32-bit | 64-bit | Claimant | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
-| International | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+| International | ROM modules | Functional | Internals | Gerph | [GitHub](https://github.com/gerph/riscos-international/) | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
 
 ## Development status
 
-![Diagram from Module_International](https://ro64status.riscos.online/Module_International-01-cc99e63813a3555a.png)
+![Diagram from Module_International](https://ro64status.riscos.online/Module_International-01-0ea2ceb6e71869f5.png)
 
 
 

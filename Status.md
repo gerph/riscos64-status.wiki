@@ -21,8 +21,8 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 ### ROM modules
 
-| Name | Lang | C-state | 64-state | Owner | Source |
-|------|------|---------|----------|-------|--------|
+| Name | Lang | C-state | 64-state | Claimant | Source |
+|------|------|---------|----------|----------|--------|
 | Kernel:SystemInit | Asm |  |  |  |  |
 | [Kernel:Introspection](Module_Kernel_Introspection) | Asm | Stub | Stub | Gerph | [GitHub](https://github.com/gerph/riscos-kernel-introspection) |
 | [Kernel:Vectors](Module_Kernel_Vectors) | Asm |  |  | Gerph |  |
@@ -85,16 +85,16 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [ResourceFS](Module_ResourceFS) | Asm | Internals | Internals | Gerph |  |
 | [ResourceFiler](Module_ResourceFiler) | Asm |  |  |  |  |
 | [Messages](Module_Messages) | Asm |  |  |  |  |
-| [MessageTrans](Module_MessageTrans) | Asm | Functional<sup>[note 12](#status-note-messagetrans)</sup> | Functional<sup>[note 12](#status-note-messagetrans)</sup> | Gerph |  |
+| [MessageTrans](Module_MessageTrans) | Asm | Functional<sup>[note 12](#status-note-messagetrans)</sup> | Functional<sup>[note 12](#status-note-messagetrans)</sup> | Gerph | [GitHub](https://github.com/gerph/riscos-messagetrans) |
 | [FSLock](Module_FSLock) | Asm |  |  |  |  |
 | [TerritoryManager](Module_TerritoryManager) | Asm | Functional<sup>[note 15](#status-note-territory)</sup> | Functional<sup>[note 15](#status-note-territory)</sup> | macpato82 | [GitHub](https://github.com/macpato82/TerritoryManager/) |
 | [UK](Module_UK) | Asm |  |  |  |  |
-| [International](Module_International) | Asm |  |  |  |  |
+| [International](Module_International) | Asm | Functional | Internals | Gerph | [GitHub](https://github.com/gerph/riscos-international/) |
 | [SerialDeviceDriver](Module_SerialDeviceDriver) | Asm |  |  |  |  |
 | [SerialDeviceSupport](Module_SerialDeviceSupport) | Asm |  |  |  |  |
-| [Mouse](Module_Mouse) | Asm |  |  |  |  |
-| [SerialMouse](Module_SerialMouse) | Asm |  |  |  |  |
-| [PS2Driver](Module_PS2Driver) | Asm |  |  |  |  |
+| [Mouse](Module_Mouse) | Asm | Internals | Internals | Gerph | [GitHub](https://github.com/gerph/riscos-mouse) |
+| [SerialMouse](Module_SerialMouse) | Asm | Internals | Internals | Gerph | [GitHub](https://github.com/gerph/riscos-serialmouse) |
+| [PS2Driver](Module_PS2Driver) | Asm | Internals | Internals | Gerph | [GitHub](https://github.com/gerph/riscos-ps2driver) |
 | InternationalKeyboard | Asm |  |  |  |  |
 | [KeyInput](Module_KeyInput) | C | - | Built | Gerph |  |
 | [FileCore](Module_FileCore) | Asm |  |  |  |  |
@@ -316,20 +316,20 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 ### New ROM modules
 
-| Name | C-state | 64-state | Owner | Source |
-|------|---------|----------|-------|--------|
+| Name | C-state | 64-state | Claimant | Source |
+|------|---------|----------|----------|--------|
 | [SystemVarsDefaults](Module_SystemVarsDefaults) | Functional | Functional | Gerph |  |
 
 ### System modules
 
-| Name | Lang | C-state | 64-state | Owner | Source |
-|------|------|---------|----------|-------|--------|
+| Name | Lang | C-state | 64-state | Claimant | Source |
+|------|------|---------|----------|----------|--------|
 | [RateTracker](Module_RateTracker) | C | - | Built | Gerph |  |
 
 ### Additional modules
 
-| Name | Lang | C-state | 64-state | Owner | Source |
-|------|------|---------|----------|-------|--------|
+| Name | Lang | C-state | 64-state | Claimant | Source |
+|------|------|---------|----------|----------|--------|
 | [IconBorderBeveled](Module_IconBorderBeveled) | C | - | Built | Gerph |  |
 | [IconBorderCrossy](Module_IconBorderCrossy) | C | - | Built | Gerph |  |
 | [IconBorderFob](Module_IconBorderFob) | C | - | Built | Gerph | [GitHub](https://github.com/gerph/iconborders-fob) |
@@ -339,8 +339,8 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 ### ROM resources
 
-| Name | Filetype | Lang | C-state | 64-state | Owner | Source |
-|------|----------|------|---------|----------|-------|--------|
+| Name | Filetype | Lang | C-state | 64-state | Claimant | Source |
+|------|----------|------|---------|----------|----------|--------|
 | BootMenu | Absolute | C | - | Functional<sup>[note 18](#status-note-network)</sup><sup>[note 19](#status-note-link)</sup> | Gerph |  |
 | Repeat | Absolute | C | - |  |  |  |
 
@@ -351,8 +351,8 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 ### Library files
 
-| Name | Filetype | Lang | C-state | 64-state | Owner | Source |
-|------|----------|------|---------|----------|-------|--------|
+| Name | Filetype | Lang | C-state | 64-state | Claimant | Source |
+|------|----------|------|---------|----------|----------|--------|
 | ForHooks | Absolute | C | - | Built | Gerph |  |
 | ImgConvert | Absolute | C | - | Built | Gerph |  |
 | MiniJTran | Absolute | C | - | Built | Gerph |  |
@@ -386,8 +386,8 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 
 ### Boot utilities
 
-| Name | Filetype | Lang | C-state | 64-state | Owner | Source |
-|------|----------|------|---------|----------|-------|--------|
+| Name | Filetype | Lang | C-state | 64-state | Claimant | Source |
+|------|----------|------|---------|----------|----------|--------|
 | AddToRMA | Utility | Asm |  |  | Gerph |  |
 | BandLimit | Absolute | C | - | Built | Gerph |  |
 | [BootLog](Module_BootLog) | Module | C | - | Built | Gerph |  |
@@ -421,8 +421,8 @@ Libraries have a slightly different lifecycle, as they don't produce a tool or m
 
 ### Libraries
 
-| Name | Lang | C-state | 64-state | Owner | Source |
-|------|------|---------|----------|-------|--------|
+| Name | Lang | C-state | 64-state | Claimant | Source |
+|------|------|---------|----------|----------|--------|
 | C library | C/Asm | - | Functional<sup>[note 22](#status-note-clib)</sup> | Gerph | [GitHub](https://github.com/gerph/riscos64-clib) |
 | OSLib | DSL/Asm |  | Complete<sup>[note 23](#status-note-oslib)</sup> | Gerph | [GitHub](https://github.com/gerph/riscos64-oslib) |
 | Base64 | C | - | Built | Gerph |  |
@@ -508,8 +508,8 @@ The table below shows information about various tools and their support:
 
 ### Primary toolchain
 
-| Tool | Name | Lang | C-state | 64-state | Linux | Mac | Windows | Owner | Source |
-|------|------|------|---------|----------|-------|-----|---------|-------|--------|
+| Tool | Name | Lang | C-state | 64-state | Linux | Mac | Windows | Claimant | Source |
+|------|------|------|---------|----------|-------|-----|---------|----------|--------|
 | C Compiler | cc (Norcroft) | C | - | N/A<sup>[note 29](#status-note-norcroft)</sup> | N/A | N/A | N/A |  |  |
 | C Compiler | gcc (GCC) | C |  | N/A<sup>[note 35](#status-note-gcc)</sup> | Functional<sup>[note 42](#status-note-riscos64-cc)</sup> | Via Docker | Via WSL? |  |  |
 | C Compiler | tcc (as compiler) | C |  | Functional<sup>[note 36](#status-note-tcc)</sup> | No | Functional<sup>[note 36](#status-note-tcc)</sup> |  | Gerph |  |
@@ -569,8 +569,8 @@ The table below shows information about various tools and their support:
 
 ### Additional tools
 
-| Tool | Name | Lang | C-state | 64-state | Linux | Mac | Windows | Owner | Source |
-|------|------|------|---------|----------|-------|-----|---------|-------|--------|
+| Tool | Name | Lang | C-state | 64-state | Linux | Mac | Windows | Claimant | Source |
+|------|------|------|---------|----------|-------|-----|---------|----------|--------|
 | Perl | perl (5.001) | C | - | Functional<sup>[note 46](#status-note-perl)</sup> |  |  |  | Gerph |  |
 | Fortran | GNU Fortran | C | - |  | Functional<sup>[note 47](#status-note-riscos64-fortran)</sup> |  |  |  |  |
 | Pascal | P2C (Gillespie) | C | - |  | Functional<sup>[note 48](#status-note-riscos64-pascal)</sup> | Functional<sup>[note 48](#status-note-riscos64-pascal)</sup> |  | Gerph |  |

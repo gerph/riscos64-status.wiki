@@ -4,7 +4,7 @@
 
 ## Status summary
 
-| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+| Component | Section | 32-bit | 64-bit | Claimant | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
 | NVRAMHW | ROM modules | Prototype | Prototype | Gerph | [GitHub](https://github.com/gerph/riscos-nvramhw) | 32-bit built, 64-bit built, tested in repo |
 

@@ -4,7 +4,7 @@
 
 ## Status summary
 
-| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+| Component | Section | 32-bit | 64-bit | Claimant | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
 | Obey | ROM modules | Complete |  | Julie Stamp | [RISC OS Open](https://gitlab.riscosopen.org/jstamp/Obey/-/tree/CObey) | not built in repo, not tested in repo |
 

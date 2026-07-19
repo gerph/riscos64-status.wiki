@@ -4,7 +4,7 @@
 
 ## Status summary
 
-| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+| Component | Section | 32-bit | 64-bit | Claimant | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
 | ErrorLog | ROM modules | - | Functional | Gerph |  | 32-bit built, 64-bit built, tested in repo |
 | ErrorLog | Boot utilities | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |

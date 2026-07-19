@@ -4,15 +4,15 @@
 
 ## Status summary
 
-| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+| Component | Section | 32-bit | 64-bit | Claimant | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
-| PS2Driver | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+| PS2Driver | ROM modules | Internals | Internals | Gerph | [GitHub](https://github.com/gerph/riscos-ps2driver) | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
 
 ## Development status
 
-![Diagram from Module_PS2Driver](https://ro64status.riscos.online/Module_PS2Driver-01-02e3fbdb13c0958f.png)
+![Diagram from Module_PS2Driver](https://ro64status.riscos.online/Module_PS2Driver-01-f389442de2f315ab.png)
 
 
 

@@ -4,15 +4,15 @@
 
 ## Status summary
 
-| Component | Section | 32-bit | 64-bit | Owner | Source | Repo summary |
+| Component | Section | 32-bit | 64-bit | Claimant | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
-| SerialMouse | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+| SerialMouse | ROM modules | Internals | Internals | Gerph | [GitHub](https://github.com/gerph/riscos-serialmouse) | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
 
 ## Development status
 
-![Diagram from Module_SerialMouse](https://ro64status.riscos.online/Module_SerialMouse-01-21a731595f345232.png)
+![Diagram from Module_SerialMouse](https://ro64status.riscos.online/Module_SerialMouse-01-6825052224ec9069.png)
 
 
 
