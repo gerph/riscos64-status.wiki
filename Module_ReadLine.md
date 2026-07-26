@@ -6,7 +6,7 @@
 
 | Component | Section | 32-bit | 64-bit | Claimant | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
-| ReadLine | ROM modules | Functional | Internals | Gerph |  | 32-bit built, 64-bit built, tested in repo |
+| ReadLine | ROM modules | Functional | Internals | Gerph | [GitHub](https://github.com/gerph/riscos-readline) | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
 
