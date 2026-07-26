@@ -188,15 +188,15 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | Wimp:Pointer | Asm |  |  |  |  |
 | Wimp:Polling | Asm |  |  |  |  |
 | [Wimp:SWIs](Module_WindowManager_SWIs) | Asm |  |  |  |  |
-| Wimp:SpritePools | Asm |  |  |  |  |
+| Wimp:SpritePools | Asm |  |  | Gerph |  |
 | [Wimp:SpriteRender](Module_WindowManager_SpriteRender) | Asm | Functional | Functional | Gerph | [GitHub](https://github.com/gerph/riscos-wimp-spriterender) |
 | Wimp:Startup | Asm |  |  |  |  |
 | Wimp:TaskManagement | Asm |  |  |  |  |
 | [Wimp:Templates](Module_WindowManager_Templates) | Asm | Functional | Functional | Gerph | [GitHub](https://github.com/gerph/riscos-wimp-templates) |
 | [Wimp:TextRender](Module_WindowManager_TextRender) | Asm | Functional | Functional | Gerph | [GitHub](https://github.com/gerph/riscos-wimp-textrender) |
-| Wimp:Tiling | Asm/C |  |  |  |  |
+| Wimp:Tiling | Asm/C |  |  | Gerph |  |
 | Wimp:ValidationStrings | Asm |  |  | Gerph | [GitHub](https://github.com/gerph/riscos-wimp-validationstrings) |
-| Wimp:WindowManagement | Asm |  |  |  |  |
+| Wimp:WindowManagement | Asm |  |  | Gerph | [GitHub](https://github.com/gerph/riscos-wimp-window) |
 | Wimp:WindowRender | Asm/C |  |  |  |  |
 | Wimp:WindowStacking | Asm |  |  |  |  |
 | [FilterManager](Module_FilterManager) | Asm | Internals | Internals | Gerph |  |
