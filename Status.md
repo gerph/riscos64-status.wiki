@@ -61,7 +61,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [DiagnosticDump](Module_DiagnosticDump) | C | - |  |  |  |
 | [CFrontDemangler](Module_CFrontDemangler) | C | - |  |  |  |
 | [ReadLine](Module_ReadLine) | Asm | Functional | Internals<sup>[note 1](#status-note-1)</sup> | Gerph |  |
-| [CLIV](Module_CLIV) | Asm | Internals | Internals<sup>[note 1](#status-note-1)</sup> | Gerph |  |
+| [CLIV](Module_CLIV) | Asm | Internals | Internals<sup>[note 1](#status-note-1)</sup> | Gerph | [GitHub](https://github.com/gerph/riscos-cliv) |
 | [VideoTTX](Module_VideoTTX) | C | - | Functional | Gerph |  |
 | [VideoSW](Module_VideoSW) | Asm | Internals | Internals | Gerph | [GitHub](https://github.com/gerph/riscos-videosw) |
 | [VideoHWVIDC](Module_VideoHWVIDC) | Asm |  |  |  |  |

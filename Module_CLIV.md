@@ -6,7 +6,7 @@
 
 | Component | Section | 32-bit | 64-bit | Claimant | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
-| CLIV | ROM modules | Internals | Internals | Gerph |  | not built in repo, not tested in repo |
+| CLIV | ROM modules | Internals | Internals | Gerph | [GitHub](https://github.com/gerph/riscos-cliv) | 32-bit built, 64-bit built, tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
 
@@ -20,7 +20,7 @@
 
 | Functionality | Services | Vectors | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- |
-|  20.83% |   0.00% |  50.00% |   0.00% |  19.64% |
+|  25.00% |   0.00% |   0.00% |   0.00% |  21.43% |
 
 
 ## Summary
@@ -56,7 +56,7 @@ from modules, filesystems and aliases.
 | :black_square_button:      | :black_square_button:       | Redirection may be repeated within the `{}` string. |
 | :white_check_mark:      | :black_square_button:       | Filesystem name prefixes of -<fs>- or <fs>: change the temporary filesystem |
 | :black_square_button:      | :black_square_button:       | Module name prefix of `<module>:` directs to just that module. |
-| :black_square_button:      | :black_square_button:       | Module name prefix of `Module#<module>:` case insensitive. |
+| :white_check_mark:      | :black_square_button:       | Module name prefix of `Module#<module>:` case insensitive. |
 | :black_square_button:      | :black_square_button:       | Modules selected by prefix are made preferred. |
 | :black_square_button:      | :black_square_button:       | Leading `/` causes a file to be run. |
 | :white_check_mark:      | :black_square_button:       | Leading `%` skips alias checks. |
@@ -66,7 +66,7 @@ from modules, filesystems and aliases.
 | :black_square_button:      | :black_square_button:       | Look at the module table for all commands (non-FS commands) |
 | :black_square_button:      | :black_square_button:       | Look at the module table for the FS commands of the current FS |
 | :black_square_button:      | :black_square_button:       | Look at the module table for the FS commands of the secondary FS |
-| :black_square_button:      | :black_square_button:       | Issue `Service_UKCommand` |
+| :white_check_mark:      | :black_square_button:       | Issue `Service_UKCommand` |
 | :black_square_button:      | :black_square_button:       | `FSControl_RUN` to execute an actual command |
 | :black_square_button:      | :black_square_button:       | Report error for unknown command |
 | :black_square_button:      | :black_square_button:       | Handle module init/final to cache/uncache commands |
@@ -98,7 +98,7 @@ from modules, filesystems and aliases.
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :white_check_mark:      | :black_square_button:       | `CliV` |
+| :black_square_button:      | :black_square_button:       | `CliV` |
 
 
 ### Events
