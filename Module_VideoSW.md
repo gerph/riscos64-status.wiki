@@ -6,13 +6,13 @@
 
 | Component | Section | 32-bit | 64-bit | Claimant | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
-| VideoSW | ROM modules | Stub | Stub | Gerph |  | not built in repo, not tested in repo |
+| VideoSW | ROM modules | Internals | Internals | Gerph | [GitHub](https://github.com/gerph/riscos-videosw) | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
 
 ## Development status
 
-![Diagram from Module_VideoSW](https://ro64status.riscos.online/Module_VideoSW-01-f0d6ab0c34d7aae1.png)
+![Diagram from Module_VideoSW](https://ro64status.riscos.online/Module_VideoSW-01-097f08c74351a9f0.png)
 
 
 
@@ -20,7 +20,7 @@
 
 | Functionality | Vectors | TOTAL |
 | --- | --- | --- |
-|   0.00% |  50.00% |   2.38% |
+|  58.33% |  50.00% |  58.00% |
 
 
 ## Discovered features
@@ -36,26 +36,30 @@
 
 | In 32bit | In 64 bit | Interface |
 |----------|-----------|-----------|
-| :black_square_button:      | :black_square_button:       | Text character caching |
-| :black_square_button:      | :black_square_button:       | Text rendering |
+| :white_check_mark:      | :white_check_mark:       | Text character caching |
+| :white_check_mark:      | :white_check_mark:       | Text colour selection |
+| :white_check_mark:      | :white_check_mark:       | Text rendering |
 | :black_square_button:      | :black_square_button:       | Text box clear |
 | :black_square_button:      | :black_square_button:       | Text cursor rendering |
-| :black_square_button:      | :black_square_button:       | Graphics base change |
-| :black_square_button:      | :black_square_button:       | Graphics rectangle |
-| :black_square_button:      | :black_square_button:       | Graphics triangle |
-| :black_square_button:      | :black_square_button:       | Graphics parallelogram |
+| :white_check_mark:      | :white_check_mark:       | Graphics base change |
+| :white_check_mark:      | :white_check_mark:       | Graphics colour selection |
+| :black_square_button:      | :black_square_button:       | Graphics colour selection with patterns |
+| :black_square_button:      | :black_square_button:       | Graphics primitives |
+| :white_check_mark:      | :white_check_mark:       | Graphics rectangle |
+| :white_check_mark:      | :white_check_mark:       | Graphics triangle |
+| :white_check_mark:      | :white_check_mark:       | Graphics parallelogram |
 | :black_square_button:      | :black_square_button:       | Graphics block copy |
-| :black_square_button:      | :black_square_button:       | Graphics circle outline |
-| :black_square_button:      | :black_square_button:       | Graphics circle fill |
-| :black_square_button:      | :black_square_button:       | Graphics circle arc |
-| :black_square_button:      | :black_square_button:       | Graphics circle segment |
-| :black_square_button:      | :black_square_button:       | Graphics circle sector |
+| :white_check_mark:      | :white_check_mark:       | Graphics circle outline |
+| :white_check_mark:      | :white_check_mark:       | Graphics circle fill |
+| :white_check_mark:      | :white_check_mark:       | Graphics circle arc |
+| :white_check_mark:      | :white_check_mark:       | Graphics circle segment |
+| :white_check_mark:      | :white_check_mark:       | Graphics circle sector |
 | :black_square_button:      | :black_square_button:       | Graphics ellipse outline |
 | :black_square_button:      | :black_square_button:       | Graphics ellipse fill |
-| :black_square_button:      | :black_square_button:       | Graphics fill right |
-| :black_square_button:      | :black_square_button:       | Graphics fill left/right |
+| :black_square_button:      | :black_square_button:       | Graphics line fill right |
+| :black_square_button:      | :black_square_button:       | Graphics line fill left/right |
 | :black_square_button:      | :black_square_button:       | Graphics flood fill |
-| :black_square_button:      | :black_square_button:       | Graphics poly-HLine |
+| :white_check_mark:      | :white_check_mark:       | Graphics poly-HLine |
 
 
 ### Commands

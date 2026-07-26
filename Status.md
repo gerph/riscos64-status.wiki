@@ -63,7 +63,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [ReadLine](Module_ReadLine) | Asm | Functional | Internals<sup>[note 1](#status-note-1)</sup> | Gerph |  |
 | [CLIV](Module_CLIV) | Asm | Internals | Internals<sup>[note 1](#status-note-1)</sup> | Gerph |  |
 | [VideoTTX](Module_VideoTTX) | C | - | Functional | Gerph |  |
-| [VideoSW](Module_VideoSW) | Asm | Stub | Stub | Gerph |  |
+| [VideoSW](Module_VideoSW) | Asm | Internals | Internals | Gerph | [GitHub](https://github.com/gerph/riscos-videosw) |
 | [VideoHWVIDC](Module_VideoHWVIDC) | Asm |  |  |  |  |
 | VideoHWVF | Asm |  |  |  |  |
 | [VideoGuard](Module_VideoGuard) | C | Built | Built | Gerph |  |
