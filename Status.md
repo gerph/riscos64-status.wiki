@@ -98,7 +98,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | InternationalKeyboard | Asm |  |  |  |  |
 | [KeyInput](Module_KeyInput) | C | - | Built | Gerph |  |
 | [FileCore](Module_FileCore) | Asm |  |  |  |  |
-| [ADFS](Module_ADFS) | Asm |  |  |  |  |
+| [ADFS](Module_ADFS) | Asm | Functional |  | macpato82 | [GitHub](https://github.com/macpato82/ADFS) |
 | [ADFSFiler](Module_ADFSFiler) | Asm |  |  |  |  |
 | [RamFS](Module_RamFS) | Asm |  |  |  |  |
 | [RAMFSFiler](Module_RAMFSFiler) | Asm |  |  |  |  |

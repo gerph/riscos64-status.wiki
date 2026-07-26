@@ -7,7 +7,7 @@
 
 | Component | Section | 32-bit | 64-bit | Claimant | Source | Repo summary |
 |-----------|---------|--------|--------|-------|--------|--------------|
-| ADFS | ROM modules |  |  |  |  | not built in repo, not tested in repo |
+| ADFS | ROM modules | Functional |  | macpato82 | [GitHub](https://github.com/macpato82/ADFS) | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
 ## Documentation
