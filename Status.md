@@ -77,7 +77,7 @@ Details of the terminology can be found in the [Terminology document](Terminolog
 | [DMAManager](Module_DMAManager) | Asm |  |  |  |  |
 | [RTCAdjust](Module_RTCAdjust) | Asm |  |  |  |  |
 | [RTCHW](Module_RTCHW) | Asm |  |  |  |  |
-| [OSPointer](Module_OSPointer) | Asm | Functional | Internals<sup>[note 1](#status-note-1)</sup> | Gerph |  |
+| [OSPointer](Module_OSPointer) | Asm | Functional | Internals<sup>[note 1](#status-note-1)</sup> | Gerph | [GitHub](https://github.com/gerph/riscos-ospointer) |
 | [Hourglass](Module_Hourglass) | Asm | Functional<sup>[note 8](#status-note-hourglass)</sup> | Functional<sup>[note 8](#status-note-hourglass)</sup> | Gerph | [GitHub](https://github.com/gerph/riscos-hourglass-maker) |
 | [Portable](Module_Portable) | Asm | Prototype | Prototype | Gerph | [GitHub](https://github.com/gerph/riscos-portable-prototype) |
 | [FileSwitch](Module_FileSwitch) | Asm | Stub | Stub | Gerph |  |
