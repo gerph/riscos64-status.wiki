@@ -1,5 +1,6 @@
 # Module: RTC
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,11 @@
 | Functionality | Vectors | Uses Services | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- |
 |   0.00% |  94.44% |   0.00% |   0.00% |  60.71% |
+
+
+## Relationships
+
+_Relationship diagram not yet generated._
 
 
 ## Discovered features

@@ -23,9 +23,22 @@
 |   0.00% |  50.00% |   0.00% |   0.00% |   0.00% |  14.55% |
 
 
+## Summary
+
+DrawMod is the Draw graphics module implementation: it interprets and renders RISC OS Draw vector graphics, with the separate DrawFile module exposing its public rendering SWIs.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/draw.html)
+
+
+## Relationships
+
+![Diagram from Module_Draw](https://ro64status.riscos.online/Module_Draw-02-f802f2ea306b4121.png)
+
+![Diagram from Module_Draw](https://ro64status.riscos.online/Module_Draw-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

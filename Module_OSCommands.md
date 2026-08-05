@@ -23,6 +23,19 @@
 |   0.00% |  53.57% |   0.00% |  44.12% |
 
 
+## Summary
+
+OSCommands supplies general built-in star commands that are separated from the Kernel image but use its OS services.
+
+
+
+## Relationships
+
+![Diagram from Module_OSCommands](https://ro64status.riscos.online/Module_OSCommands-02-fda6bdaee379b001.png)
+
+![Diagram from Module_OSCommands](https://ro64status.riscos.online/Module_OSCommands-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

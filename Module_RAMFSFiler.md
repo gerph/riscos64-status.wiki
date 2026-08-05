@@ -9,6 +9,19 @@
 | RAMFSFiler | ROM modules |  |  |  |  | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Summary
+
+RAMFSFiler is the desktop Filer companion for RAMFS. It supplies RAMFS volume icons, menu actions and Filer message handling; RAMFS owns the in-memory filesystem implementation.
+
+
+
+## Relationships
+
+![Diagram from Module_RAMFSFiler](https://ro64status.riscos.online/Module_RAMFSFiler-01-ef1dcd0476b6300c.png)
+
+![Diagram from Module_RAMFSFiler](https://ro64status.riscos.online/Module_RAMFSFiler-02-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

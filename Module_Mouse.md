@@ -23,9 +23,22 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+Mouse is the platform mouse driver. It samples/decodes the physical mouse and feeds movement/button changes into the RISC OS pointer/input path, with device-specific configuration and ResourceFS messages.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/kbdmouse.html)
+
+
+## Relationships
+
+![Diagram from Module_Mouse](https://ro64status.riscos.online/Module_Mouse-02-14e44975a19cedf8.png)
+
+![Diagram from Module_Mouse](https://ro64status.riscos.online/Module_Mouse-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

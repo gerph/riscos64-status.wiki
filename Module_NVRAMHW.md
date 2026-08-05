@@ -1,5 +1,6 @@
 # Module: NVRAMHW
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,11 @@
 | Functionality | Vectors | TOTAL |
 | --- | --- | --- |
 |  25.00% |  50.00% |  33.33% |
+
+
+## Relationships
+
+_Relationship diagram not yet generated._
 
 
 ## Discovered features

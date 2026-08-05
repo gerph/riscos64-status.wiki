@@ -1,5 +1,6 @@
 # Module: FreewayHosts
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | Services | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
+
+
+## Relationships
+
+![Diagram from Module_FreewayHosts](https://ro64status.riscos.online/Module_FreewayHosts-02-0ebce6e98a92370c.png)
+
+![Diagram from Module_FreewayHosts](https://ro64status.riscos.online/Module_FreewayHosts-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

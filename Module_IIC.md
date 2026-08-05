@@ -23,6 +23,19 @@
 | 100.00% | 100.00% | 100.00% |
 
 
+## Summary
+
+IIC is the low-level I²C bus controller module. Its Control SWI performs transfers to supported on-board peripherals including the RTC/CMOS and portable battery-management microcontrollers.
+
+
+
+## Relationships
+
+![Diagram from Module_IIC](https://ro64status.riscos.online/Module_IIC-02-c550a236004768ca.png)
+
+![Diagram from Module_IIC](https://ro64status.riscos.online/Module_IIC-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

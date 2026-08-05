@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+ZLib is the shared RISC OS wrapper for the zlib lossless in-memory compression library. It offers a simple Squash-compatible SWI interface as well as a direct zlib replacement interface, so clients need not link their own copy.
+
+
+
+## Relationships
+
+![Diagram from Module_ZLib](https://ro64status.riscos.online/Module_ZLib-02-4bb7d735bbe4a160.png)
+
+![Diagram from Module_ZLib](https://ro64status.riscos.online/Module_ZLib-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

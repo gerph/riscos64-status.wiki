@@ -1,5 +1,6 @@
 # Module: PDriver
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | SWIs | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+
+
+## Relationships
+
+![Diagram from Module_PDriver](https://ro64status.riscos.online/Module_PDriver-02-dec61229dd03d897.png)
+
+![Diagram from Module_PDriver](https://ro64status.riscos.online/Module_PDriver-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

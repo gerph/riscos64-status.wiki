@@ -1,5 +1,6 @@
 # Module: IconBorderLoop
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -9,6 +10,13 @@
 | IconBorderLoop | ROM modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Relationships
+
+![Diagram from Module_IconBorderLoop](https://ro64status.riscos.online/Module_IconBorderLoop-01-1312851df7ff3362.png)
+
+![Diagram from Module_IconBorderLoop](https://ro64status.riscos.online/Module_IconBorderLoop-02-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

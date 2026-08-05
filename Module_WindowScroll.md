@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+WindowScroll is an EventV-based desktop helper that converts configured scrollable gadgets/windows into Wimp scroll requests. It remembers pending scroll state and understands parent/front/behind Wimp window relationships rather than providing a new window system.
+
+
+
+## Relationships
+
+![Diagram from Module_WindowScroll](https://ro64status.riscos.online/Module_WindowScroll-02-9a277176c42df439.png)
+
+![Diagram from Module_WindowScroll](https://ro64status.riscos.online/Module_WindowScroll-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+DMAManager arbitrates IOMD DMA channels for podules, floppy, parallel, sound and network transfers. Clients register logical channels and queue/suspend/terminate transfers; it claims device interrupt vectors and pauses unsafe memory transfers across the PagesUnsafe/PagesSafe protocol.
+
+
+
+## Relationships
+
+![Diagram from Module_DMAManager](https://ro64status.riscos.online/Module_DMAManager-02-8c7e3f86cfbb6b03.png)
+
+![Diagram from Module_DMAManager](https://ro64status.riscos.online/Module_DMAManager-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

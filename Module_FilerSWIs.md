@@ -23,9 +23,22 @@
 | 100.00% | 100.00% | 100.00% |
 
 
+## Summary
+
+FilerSWIs is the programmatic façade for driving the desktop Filer. It exposes Filer-oriented operations to modules and applications and cleans up its Wimp-side state at Service_WimpCloseDown.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/fileraction.html)
+
+
+## Relationships
+
+![Diagram from Module_FilerSWIs](https://ro64status.riscos.online/Module_FilerSWIs-02-1d3f4e602b74a758.png)
+
+![Diagram from Module_FilerSWIs](https://ro64status.riscos.online/Module_FilerSWIs-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

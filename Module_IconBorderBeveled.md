@@ -1,5 +1,6 @@
 # Module: IconBorderBeveled
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -10,6 +11,13 @@
 | IconBorderBeveled | Additional modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Relationships
+
+![Diagram from Module_IconBorderBeveled](https://ro64status.riscos.online/Module_IconBorderBeveled-01-84813353e977b340.png)
+
+![Diagram from Module_IconBorderBeveled](https://ro64status.riscos.online/Module_IconBorderBeveled-02-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

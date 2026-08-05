@@ -9,6 +9,19 @@
 | FPEmulator | ROM modules |  |  |  |  | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Summary
+
+FPEmulator is the floating-point accelerator/emulator support module. It handles unsupported floating-point instructions and supplies the legacy floating-point environment on hardware without an appropriate coprocessor.
+
+
+
+## Relationships
+
+![Diagram from Module_FPEmulator](https://ro64status.riscos.online/Module_FPEmulator-01-02ab493a52811a56.png)
+
+![Diagram from Module_FPEmulator](https://ro64status.riscos.online/Module_FPEmulator-02-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

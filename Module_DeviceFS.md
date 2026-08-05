@@ -23,9 +23,22 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+DeviceFS is a pseudo-filesystem and device registry for character and block devices. Drivers register devices/objects with it; it implements FileSwitch-facing stream operations, manages buffers and thresholds, and translates buffer/device activity into device callbacks, upcalls and events.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/devicefs.html)
+
+
+## Relationships
+
+![Diagram from Module_DeviceFS](https://ro64status.riscos.online/Module_DeviceFS-02-195cd15432dcbcc4.png)
+
+![Diagram from Module_DeviceFS](https://ro64status.riscos.online/Module_DeviceFS-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

@@ -1,5 +1,6 @@
 # Module: IconBorderFob
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -10,6 +11,13 @@
 | IconBorderFob | Additional modules | - | Built | Gerph | [GitHub](https://github.com/gerph/iconborders-fob) | 32-bit built, 64-bit built, tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Relationships
+
+![Diagram from Module_IconBorderFob](https://ro64status.riscos.online/Module_IconBorderFob-01-124b0b8ee6de15e1.png)
+
+![Diagram from Module_IconBorderFob](https://ro64status.riscos.online/Module_IconBorderFob-02-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

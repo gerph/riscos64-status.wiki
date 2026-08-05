@@ -1,5 +1,6 @@
 # Module: IconBorderRound
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | Commands | Services | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
+
+
+## Relationships
+
+![Diagram from Module_IconBorderRound](https://ro64status.riscos.online/Module_IconBorderRound-02-6bcd82e167e324ab.png)
+
+![Diagram from Module_IconBorderRound](https://ro64status.riscos.online/Module_IconBorderRound-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

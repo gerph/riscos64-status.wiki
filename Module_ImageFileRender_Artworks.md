@@ -1,5 +1,6 @@
 # Module: ImageFileRender_Artworks
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -9,6 +10,13 @@
 | ImageFileRender_Artworks | ROM modules | - |  |  |  | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Relationships
+
+![Diagram from Module_ImageFileRender_Artworks](https://ro64status.riscos.online/Module_ImageFileRender_Artworks-01-db4a915e52c401b5.png)
+
+![Diagram from Module_ImageFileRender_Artworks](https://ro64status.riscos.online/Module_ImageFileRender_Artworks-02-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

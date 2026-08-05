@@ -1,5 +1,6 @@
 # Module: LibraryHelp
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -22,6 +23,13 @@
 | Functionality | Services | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
+
+
+## Relationships
+
+![Diagram from Module_LibraryHelp](https://ro64status.riscos.online/Module_LibraryHelp-02-7e225925675ad301.png)
+
+![Diagram from Module_LibraryHelp](https://ro64status.riscos.online/Module_LibraryHelp-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

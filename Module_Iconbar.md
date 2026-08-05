@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+Iconbar is the Toolbox object class for an application's Wimp icon-bar icon and its menu/event interaction.
+
+
+
+## Relationships
+
+![Diagram from Module_Iconbar](https://ro64status.riscos.online/Module_Iconbar-02-455338e916a0dd8c.png)
+
+![Diagram from Module_Iconbar](https://ro64status.riscos.online/Module_Iconbar-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

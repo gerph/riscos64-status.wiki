@@ -27,6 +27,14 @@
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/netstatus.html)
 
+
+## Relationships
+
+![Diagram from Module_NetStatus](https://ro64status.riscos.online/Module_NetStatus-02-fb2e657aac994a32.png)
+
+![Diagram from Module_NetStatus](https://ro64status.riscos.online/Module_NetStatus-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

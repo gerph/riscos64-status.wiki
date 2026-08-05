@@ -29,6 +29,14 @@ The command line interpreter provides an interface for the execution of commands
 from modules, filesystems and aliases.
 
 
+
+## Relationships
+
+![Diagram from Module_CLIV](https://ro64status.riscos.online/Module_CLIV-02-96a3fa602370898c.png)
+
+![Diagram from Module_CLIV](https://ro64status.riscos.online/Module_CLIV-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

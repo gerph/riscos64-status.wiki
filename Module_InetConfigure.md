@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+InetConfigure is the configuration/UI companion for Internet networking. It watches DCI protocol and driver state and applies or presents interface configuration rather than implementing an IP stack itself.
+
+
+
+## Relationships
+
+![Diagram from Module_InetConfigure](https://ro64status.riscos.online/Module_InetConfigure-02-cb783387ce2c11a7.png)
+
+![Diagram from Module_InetConfigure](https://ro64status.riscos.online/Module_InetConfigure-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

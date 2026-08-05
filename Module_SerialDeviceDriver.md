@@ -23,9 +23,22 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+SerialDeviceDriver implements the standard serial port using supported 6551 and 710 controller variants. It registers serial streams with DeviceFS and uses BufferManager for interrupt-driven receive/transmit.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/serparpt.html)
+
+
+## Relationships
+
+![Diagram from Module_SerialDeviceDriver](https://ro64status.riscos.online/Module_SerialDeviceDriver-02-7eebfd7d262e7815.png)
+
+![Diagram from Module_SerialDeviceDriver](https://ro64status.riscos.online/Module_SerialDeviceDriver-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

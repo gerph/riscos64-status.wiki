@@ -24,9 +24,22 @@
 |  50.00% |  50.00% |   0.00% |  28.57% |
 
 
+## Summary
+
+The Desktop module is the session-level desktop coordinator. Its service handler is deliberately small: it mediates the Service_Serviced protocol used while the desktop is being assembled, rather than implementing the Wimp itself. It belongs above Wimp, Filer and Pinboard in the boot-time desktop stack.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/desktop.html)
+
+
+## Relationships
+
+![Diagram from Module_Desktop](https://ro64status.riscos.online/Module_Desktop-02-ddd663d8c9fad86d.png)
+
+![Diagram from Module_Desktop](https://ro64status.riscos.online/Module_Desktop-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

@@ -1,5 +1,6 @@
 # Module: VideoTTX
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,11 @@
 | Functionality | Vectors | TOTAL |
 | --- | --- | --- |
 |  93.94% | 100.00% |  94.12% |
+
+
+## Relationships
+
+_Relationship diagram not yet generated._
 
 
 ## Discovered features

@@ -23,9 +23,22 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+FileCore is RISC OS's core disc-format and block-filesystem engine. It manages FileCore-format maps, directories, allocation, mounting, formatting, sector I/O/cache and disc records while delegating actual media operations to ADFS/SCSIFS-compatible drivers.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/filecorenew.html)
+
+
+## Relationships
+
+![Diagram from Module_FileCore](https://ro64status.riscos.online/Module_FileCore-02-68ba6c92c8567117.png)
+
+![Diagram from Module_FileCore](https://ro64status.riscos.online/Module_FileCore-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

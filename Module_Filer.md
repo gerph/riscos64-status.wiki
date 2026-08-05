@@ -23,9 +23,22 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+Filer is the interactive file-system browser. It opens and manages directory windows, displays objects and invokes file actions; it also participates in disc-dismount, territory/message-resource and renderer protocols so directory windows remain valid when the surrounding system changes.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/filers.html)
+
+
+## Relationships
+
+![Diagram from Module_Filer](https://ro64status.riscos.online/Module_Filer-02-2269cdc03f914a36.png)
+
+![Diagram from Module_Filer](https://ro64status.riscos.online/Module_Filer-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

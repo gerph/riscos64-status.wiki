@@ -1,6 +1,5 @@
 # Module: BASICTrans
 
-
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -10,9 +9,23 @@
 | BASICTrans | ROM modules |  |  |  |  | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Summary
+
+BASICTrans is BASIC's token/message translation service: it maps BASIC keywords/tokens and reports translated messages for tools that need to read or present BASIC source.
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/basic.html)
+
+
+## Relationships
+
+![Diagram from Module_BASICTrans](https://ro64status.riscos.online/Module_BASICTrans-01-b2c2345103ae3f82.png)
+
+![Diagram from Module_BASICTrans](https://ro64status.riscos.online/Module_BASICTrans-02-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

@@ -1,5 +1,6 @@
 # Module: BootLog
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -9,6 +10,13 @@
 | BootLog | Boot utilities | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Relationships
+
+![Diagram from Module_BootLog](https://ro64status.riscos.online/Module_BootLog-01-ef68aca99e102aa8.png)
+
+![Diagram from Module_BootLog](https://ro64status.riscos.online/Module_BootLog-02-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

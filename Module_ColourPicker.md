@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+ColourPicker is the system colour-selection service. It lets applications register colour models, open/read/update/close dialogues and set colours; it reacts to Wimp, mode, palette, territory and resource changes and advertises its availability by service call.
+
+
+
+## Relationships
+
+![Diagram from Module_ColourPicker](https://ro64status.riscos.online/Module_ColourPicker-02-334ca9fa86fa330b.png)
+
+![Diagram from Module_ColourPicker](https://ro64status.riscos.online/Module_ColourPicker-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

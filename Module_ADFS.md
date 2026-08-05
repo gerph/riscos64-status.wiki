@@ -1,6 +1,5 @@
 # Module: ADFS
 
-
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -10,9 +9,23 @@
 | ADFS | ROM modules | Functional |  | macpato82 | [GitHub](https://github.com/macpato82/ADFS) | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Summary
+
+ADFS is the Acorn Disc Filing System hardware/filesystem driver. It exposes FileCore-compatible low-level disc operations for floppy and IDE/ATA hard drives, mediates controller-specific operations (including podule IDE), and is the principal physical-disc backend used by FileCore.
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/adfsnew.html)
+
+
+## Relationships
+
+![Diagram from Module_ADFS](https://ro64status.riscos.online/Module_ADFS-01-914c94e178b1128f.png)
+
+![Diagram from Module_ADFS](https://ro64status.riscos.online/Module_ADFS-02-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

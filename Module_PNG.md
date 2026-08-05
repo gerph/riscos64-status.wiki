@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+PNG is the RISC OS PNG codec module, exposing SWIs to inspect PNG signatures/chunks/metadata, configure decoding and process image data. It requires ZLib for deflate compression and integrates with Wimp task lifecycle for task-associated processing.
+
+
+
+## Relationships
+
+![Diagram from Module_PNG](https://ro64status.riscos.online/Module_PNG-02-5e5adf24ccf258b2.png)
+
+![Diagram from Module_PNG](https://ro64status.riscos.online/Module_PNG-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

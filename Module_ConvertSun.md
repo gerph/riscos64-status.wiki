@@ -1,5 +1,6 @@
 # Module: ConvertSun
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
+
+
+## Relationships
+
+![Diagram from Module_ConvertSun](https://ro64status.riscos.online/Module_ConvertSun-02-aa801b0a09c4c40f.png)
+
+![Diagram from Module_ConvertSun](https://ro64status.riscos.online/Module_ConvertSun-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

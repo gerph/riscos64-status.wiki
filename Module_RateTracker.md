@@ -9,6 +9,19 @@
 | RateTracker | System modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Summary
+
+RateTracker is a policy module for SharedSound: once per second it enumerates active SharedSound handlers and sets the global sound-system rate to the highest requested rate, avoiding needless upsampling and protecting the best active source's quality.
+
+
+
+## Relationships
+
+![Diagram from Module_RateTracker](https://ro64status.riscos.online/Module_RateTracker-01-49b4fc8744ebded7.png)
+
+![Diagram from Module_RateTracker](https://ro64status.riscos.online/Module_RateTracker-02-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

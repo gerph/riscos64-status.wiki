@@ -1,5 +1,6 @@
 # Module: VideoSW
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,11 @@
 | Functionality | Vectors | TOTAL |
 | --- | --- | --- |
 |  58.33% |  50.00% |  58.00% |
+
+
+## Relationships
+
+_Relationship diagram not yet generated._
 
 
 ## Discovered features

@@ -23,6 +23,19 @@
 |   0.00% |  50.00% |  25.00% |
 
 
+## Summary
+
+ARM is the early ARM processor support module. It exposes processor/cache configuration commands and supplies the processor-specific support expected by the kernel on non-ARM3 machines.
+
+
+
+## Relationships
+
+![Diagram from Module_ARM](https://ro64status.riscos.online/Module_ARM-02-e227ca52d6bcdd13.png)
+
+![Diagram from Module_ARM](https://ro64status.riscos.online/Module_ARM-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

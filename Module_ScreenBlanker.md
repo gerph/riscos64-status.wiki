@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+ScreenBlanker is the low-level screen blanking controller. It performs the blank/restore transition and broadcasts the matching lifecycle services for saver/user-interface components.
+
+
+
+## Relationships
+
+![Diagram from Module_ScreenBlanker](https://ro64status.riscos.online/Module_ScreenBlanker-02-08397e5a6fd3868d.png)
+
+![Diagram from Module_ScreenBlanker](https://ro64status.riscos.online/Module_ScreenBlanker-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

@@ -1,5 +1,6 @@
 # Module: LegacyBBC
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | Services | Vectors | Uses Services | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+
+
+## Relationships
+
+![Diagram from Module_LegacyBBC](https://ro64status.riscos.online/Module_LegacyBBC-02-4048c8ef717a851f.png)
+
+![Diagram from Module_LegacyBBC](https://ro64status.riscos.online/Module_LegacyBBC-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

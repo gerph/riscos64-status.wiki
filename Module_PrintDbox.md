@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+PrintDbox is the Toolbox printing dialogue object. It supplies standard printer/options UI and passes the application's decision back through Toolbox events.
+
+
+
+## Relationships
+
+![Diagram from Module_PrintDbox](https://ro64status.riscos.online/Module_PrintDbox-02-3b48244a399ea82d.png)
+
+![Diagram from Module_PrintDbox](https://ro64status.riscos.online/Module_PrintDbox-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

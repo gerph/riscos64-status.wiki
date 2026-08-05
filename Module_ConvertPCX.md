@@ -1,5 +1,6 @@
 # Module: ConvertPCX
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
+
+
+## Relationships
+
+![Diagram from Module_ConvertPCX](https://ro64status.riscos.online/Module_ConvertPCX-02-a9ad22fcdd2a47bb.png)
+
+![Diagram from Module_ConvertPCX](https://ro64status.riscos.online/Module_ConvertPCX-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

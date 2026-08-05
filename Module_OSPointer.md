@@ -23,6 +23,19 @@
 | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
 
 
+## Summary
+
+OSPointer owns system pointer/cursor state and updates it across display and buffer lifecycle changes.
+
+
+
+## Relationships
+
+![Diagram from Module_OSPointer](https://ro64status.riscos.online/Module_OSPointer-02-13ad2c5a413e1847.png)
+
+![Diagram from Module_OSPointer](https://ro64status.riscos.online/Module_OSPointer-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

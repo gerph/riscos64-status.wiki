@@ -23,7 +23,7 @@
 |  21.88% |  50.00% |  25.00% |
 
 
-## Overview
+## Summary
 
 The Kernel is being worked on in parts, to allow it to have delineated
 implementation. This component will provide the handling of the `OS_Heap`

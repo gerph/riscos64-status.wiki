@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+Toolbox is the object-oriented GUI framework above Wimp. It creates, shows, hides, copies and destroys objects from templates; registers object modules and Wimp filters; owns Toolbox task lifetime; raises Toolbox events; and provides timers/resources. Object-class modules register with it rather than having applications manipulate all Wimp details directly.
+
+
+
+## Relationships
+
+![Diagram from Module_Toolbox](https://ro64status.riscos.online/Module_Toolbox-02-d994f25eb4ee40f1.png)
+
+![Diagram from Module_Toolbox](https://ro64status.riscos.online/Module_Toolbox-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

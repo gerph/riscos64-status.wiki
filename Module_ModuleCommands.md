@@ -23,6 +23,19 @@
 |  84.62% |  84.62% |
 
 
+## Summary
+
+ModuleCommands implements command-line operations on the module chain (listing, loading, killing and inspecting modules), using the Kernel's OS_Module interface.
+
+
+
+## Relationships
+
+![Diagram from Module_ModuleCommands](https://ro64status.riscos.online/Module_ModuleCommands-02-94084ec18d5dc8df.png)
+
+![Diagram from Module_ModuleCommands](https://ro64status.riscos.online/Module_ModuleCommands-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

@@ -9,6 +9,19 @@
 | DiagnosticDump | ROM modules | - |  |  |  | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Summary
+
+DiagnosticDump records C-program abnormal-exit/backtrace diagnostics. It captures register/stack/memory details, writes dump records, and by default opens a Filer window for the result; configurable options control enablement, detail and automatic viewing.
+
+
+
+## Relationships
+
+![Diagram from Module_DiagnosticDump](https://ro64status.riscos.online/Module_DiagnosticDump-01-59fdc4b6dc9fd95b.png)
+
+![Diagram from Module_DiagnosticDump](https://ro64status.riscos.online/Module_DiagnosticDump-02-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

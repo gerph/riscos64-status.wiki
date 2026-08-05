@@ -23,9 +23,22 @@
 |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+Squash is a restartable, lossless streaming compression/decompression module. Its store-to-store SWI interface was designed so a caller can resume work when buffers are exhausted, rather than needing the full input/output in memory.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/squash.html)
+
+
+## Relationships
+
+![Diagram from Module_Squash](https://ro64status.riscos.online/Module_Squash-02-6dbacb3450f9afbe.png)
+
+![Diagram from Module_Squash](https://ro64status.riscos.online/Module_Squash-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

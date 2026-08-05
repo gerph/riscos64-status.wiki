@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+Scale is a Toolbox scale/zoom selection object class. It packages a standard scale dialogue and uses the normal Toolbox object, task and filter lifecycle.
+
+
+
+## Relationships
+
+![Diagram from Module_Scale](https://ro64status.riscos.online/Module_Scale-02-19a1e6487af25fbb.png)
+
+![Diagram from Module_Scale](https://ro64status.riscos.online/Module_Scale-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

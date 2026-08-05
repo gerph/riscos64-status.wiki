@@ -1,5 +1,6 @@
 # Module: VideoGuard
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | Services | Vectors | TOTAL |
 | --- | --- | --- | --- |
 | 100.00% | 100.00% | 100.00% | 100.00% |
+
+
+## Relationships
+
+![Diagram from Module_VideoGuard](https://ro64status.riscos.online/Module_VideoGuard-02-7b90d6d2890db462.png)
+
+![Diagram from Module_VideoGuard](https://ro64status.riscos.online/Module_VideoGuard-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

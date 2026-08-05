@@ -1,5 +1,6 @@
 # Module: AppPatcher
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -22,6 +23,13 @@
 | Functionality | Commands | Services | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
+
+
+## Relationships
+
+![Diagram from Module_AppPatcher](https://ro64status.riscos.online/Module_AppPatcher-02-75acb89e06c5f20e.png)
+
+![Diagram from Module_AppPatcher](https://ro64status.riscos.online/Module_AppPatcher-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

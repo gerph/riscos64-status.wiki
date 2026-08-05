@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |  81.82% |   0.00% |   0.00% |  47.37% |
 
 
+## Summary
+
+DDEUtils is the desktop development-environment utility module. Its source is organised around variable, vector, callback and Throwback support, making common development/debugger protocols available to clients.
+
+
+
+## Relationships
+
+![Diagram from Module_DDEUtils](https://ro64status.riscos.online/Module_DDEUtils-02-05348669ba8f2c68.png)
+
+![Diagram from Module_DDEUtils](https://ro64status.riscos.online/Module_DDEUtils-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

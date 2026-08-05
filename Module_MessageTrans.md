@@ -23,9 +23,22 @@
 |  45.00% |   0.00% |  50.00% |  35.71% |
 
 
+## Summary
+
+MessageTrans is the system message-catalogue service. It opens message files, looks up tokens with parameter substitution, constructs translated Wimp menus and manages file descriptors/caching for localised application messages.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/messagetrans.html)
+
+
+## Relationships
+
+![Diagram from Module_MessageTrans](https://ro64status.riscos.online/Module_MessageTrans-02-1b77f2f965e9724c.png)
+
+![Diagram from Module_MessageTrans](https://ro64status.riscos.online/Module_MessageTrans-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

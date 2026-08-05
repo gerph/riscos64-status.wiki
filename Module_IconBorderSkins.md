@@ -1,5 +1,6 @@
 # Module: IconBorderSkins
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -9,6 +10,13 @@
 | IconBorderSkins | Additional modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Relationships
+
+![Diagram from Module_IconBorderSkins](https://ro64status.riscos.online/Module_IconBorderSkins-01-771a39df27bd726b.png)
+
+![Diagram from Module_IconBorderSkins](https://ro64status.riscos.online/Module_IconBorderSkins-02-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

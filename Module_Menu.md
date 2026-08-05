@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+Menu is the Toolbox object class for hierarchical menus. It is a Toolbox/Window-filter participant and responds to Toolbox submenu service calls so object modules can contribute nested menus.
+
+
+
+## Relationships
+
+![Diagram from Module_Menu](https://ro64status.riscos.online/Module_Menu-02-d636aabc0e74601e.png)
+
+![Diagram from Module_Menu](https://ro64status.riscos.online/Module_Menu-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

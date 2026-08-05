@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+ColourMenu is a Toolbox menu object for choosing colours; its pre/post filters and submenu service integration make it usable as a normal Toolbox menu hierarchy node.
+
+
+
+## Relationships
+
+![Diagram from Module_ColourMenu](https://ro64status.riscos.online/Module_ColourMenu-02-fc551398212e9cad.png)
+
+![Diagram from Module_ColourMenu](https://ro64status.riscos.online/Module_ColourMenu-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

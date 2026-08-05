@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+FilerAction implements the asynchronous file-operation engine behind desktop filer actions: copying, moving, deleting and reporting progress/errors. It is deliberately separable from the directory-viewing Filer so other clients can request standard Filer operations without duplicating transfer UI and error handling.
+
+
+
+## Relationships
+
+![Diagram from Module_Filer_Action](https://ro64status.riscos.online/Module_Filer_Action-02-fb82702bd669b2ac.png)
+
+![Diagram from Module_Filer_Action](https://ro64status.riscos.online/Module_Filer_Action-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

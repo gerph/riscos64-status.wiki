@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+ScrSaver is the screen-blanker manager. It responds to blanking/restoration and desktop start/shutdown lifecycle services, allowing screen-saver modules/settings to be coordinated with actual screen state.
+
+
+
+## Relationships
+
+![Diagram from Module_ScrSaver](https://ro64status.riscos.online/Module_ScrSaver-02-f8a2adec27e10ca2.png)
+
+![Diagram from Module_ScrSaver](https://ro64status.riscos.online/Module_ScrSaver-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

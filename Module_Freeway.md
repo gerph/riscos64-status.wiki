@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+Freeway is the AUN remote-access transport. It registers clients, transports framed request/reply data over available network drivers and reports asynchronous transport events/status.
+
+
+
+## Relationships
+
+![Diagram from Module_Freeway](https://ro64status.riscos.online/Module_Freeway-02-ef5f2a404085f252.png)
+
+![Diagram from Module_Freeway](https://ro64status.riscos.online/Module_Freeway-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

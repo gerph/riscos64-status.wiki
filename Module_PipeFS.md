@@ -23,9 +23,22 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+PipeFS is an in-memory pipe filing system used to expose producer/consumer streams through normal RISC OS file handles. It deliberately has no private SWI chunk; its public interface is the FileSwitch filing-system protocol.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/pipefs.html)
+
+
+## Relationships
+
+![Diagram from Module_PipeFS](https://ro64status.riscos.online/Module_PipeFS-02-fa3040caab36e7c2.png)
+
+![Diagram from Module_PipeFS](https://ro64status.riscos.online/Module_PipeFS-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

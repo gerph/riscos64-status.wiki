@@ -23,9 +23,22 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+Internet is the RISC OS TCP/IP stack and Berkeley-socket API module. It supplies Socket_* calls for TCP/UDP/IP sockets, select/ioctl and vector I/O; it attaches to DCI-4 network drivers and can invoke packet filters/InetServices.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/internet.html)
+
+
+## Relationships
+
+![Diagram from Module_Internet](https://ro64status.riscos.online/Module_Internet-02-c88976e7a76aa8c9.png)
+
+![Diagram from Module_Internet](https://ro64status.riscos.online/Module_Internet-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

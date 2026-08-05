@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+ProgInfo is the Toolbox program-information/about dialogue object, packaging application metadata in standard desktop UI.
+
+
+
+## Relationships
+
+![Diagram from Module_ProgInfo](https://ro64status.riscos.online/Module_ProgInfo-02-a166880696dd3230.png)
+
+![Diagram from Module_ProgInfo](https://ro64status.riscos.online/Module_ProgInfo-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

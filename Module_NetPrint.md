@@ -23,9 +23,22 @@
 |   0.00% |  37.50% | 100.00% |   0.00% |   0.00% |   0.00% |  55.26% |
 
 
+## Summary
+
+NetPrint supplies a network printer filing-system/device interface over Econet. It claims Econet ports, registers a FileSwitch filesystem endpoint and implements unbuffered printer-byte output to remote printers.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/netprint.html)
+
+
+## Relationships
+
+![Diagram from Module_NetPrint](https://ro64status.riscos.online/Module_NetPrint-02-7323d3b6c032265b.png)
+
+![Diagram from Module_NetPrint](https://ro64status.riscos.online/Module_NetPrint-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

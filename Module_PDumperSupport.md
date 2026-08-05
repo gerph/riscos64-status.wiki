@@ -1,5 +1,6 @@
 # Module: PDumperSupport
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | SWIs | Uses Services | TOTAL |
 | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |
+
+
+## Relationships
+
+![Diagram from Module_PDumperSupport](https://ro64status.riscos.online/Module_PDumperSupport-02-63e60a96492f38ef.png)
+
+![Diagram from Module_PDumperSupport](https://ro64status.riscos.online/Module_PDumperSupport-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+AIF is the executable-image handler for Acorn Image Format programs. It processes AIF files, invokes applications, provides debug/environment/file-I/O support and participates in FileSwitch redeclaration and UKCompression service protocols.
+
+
+
+## Relationships
+
+![Diagram from Module_AIF](https://ro64status.riscos.online/Module_AIF-02-4c354a5bfdb03ffb.png)
+
+![Diagram from Module_AIF](https://ro64status.riscos.online/Module_AIF-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

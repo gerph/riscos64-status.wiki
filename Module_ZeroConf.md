@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+ZeroConf configures IPv4 link-local addressing and associated zero-configuration state for an interface. It monitors driver/protocol/Internet state, provides control/status/statistics SWIs, and uses Internet events plus deferred callbacks while probing/defending addresses.
+
+
+
+## Relationships
+
+![Diagram from Module_ZeroConf](https://ro64status.riscos.online/Module_ZeroConf-02-99c362b9bcbae896.png)
+
+![Diagram from Module_ZeroConf](https://ro64status.riscos.online/Module_ZeroConf-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

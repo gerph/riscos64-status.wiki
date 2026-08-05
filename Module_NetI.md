@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+cmhg header file for NetI module
+
+
+
+## Relationships
+
+![Diagram from Module_NetI](https://ro64status.riscos.online/Module_NetI-02-f07dcb470da73854.png)
+
+![Diagram from Module_NetI](https://ro64status.riscos.online/Module_NetI-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

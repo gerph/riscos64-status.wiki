@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+ShareFS exports selected local filesystem shares over the Freeway remote-filesystem transport and receives remote filesystem messages to create/manage accessible shares.
+
+
+
+## Relationships
+
+![Diagram from Module_ShareFS](https://ro64status.riscos.online/Module_ShareFS-02-da528ff048d1a3bc.png)
+
+![Diagram from Module_ShareFS](https://ro64status.riscos.online/Module_ShareFS-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

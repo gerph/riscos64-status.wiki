@@ -23,9 +23,22 @@
 |   8.33% |  50.00% |  50.00% |   0.00% |  16.67% |
 
 
+## Summary
+
+ShellCLI supplies a command-line shell within the desktop environment, coordinating shell execution with Wimp task lifetime and memory availability.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/shellcli.html)
+
+
+## Relationships
+
+![Diagram from Module_ShellCLI](https://ro64status.riscos.online/Module_ShellCLI-02-95be7cd7ecc03cc8.png)
+
+![Diagram from Module_ShellCLI](https://ro64status.riscos.online/Module_ShellCLI-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

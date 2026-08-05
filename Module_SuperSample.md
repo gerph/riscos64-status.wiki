@@ -9,9 +9,22 @@
 | SuperSample | ROM modules | Functional | Internals | Gerph |  | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Summary
+
+Super is the supersampling image utility module. Its stated purpose is to convert 1-bpp images to 4-bpp by 4x4 reduction, with Sample90 and Sample45 operations/matrices for the supported sampling transforms.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/supersample.html)
+
+
+## Relationships
+
+![Diagram from Module_SuperSample](https://ro64status.riscos.online/Module_SuperSample-01-ce0a5e45af7a33de.png)
+
+![Diagram from Module_SuperSample](https://ro64status.riscos.online/Module_SuperSample-02-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

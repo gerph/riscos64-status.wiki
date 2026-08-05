@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+SoundChannels is the Level 1 legacy sound synthesiser and mixer. It exposes the SOUND-style control SWIs, manages channel control blocks and attached voice generators, and is called by SoundDMA to fill each 8-bit mu-law buffer. It converts foreground Sound_Control requests into channel gate/update state, provides volume and pitch control, and publishes a Service_SoundControl interception point so another module can suppress or alter a requested note.
+
+
+
+## Relationships
+
+![Diagram from Module_SoundChannels](https://ro64status.riscos.online/Module_SoundChannels-02-0aeef1864acd8d25.png)
+
+![Diagram from Module_SoundChannels](https://ro64status.riscos.online/Module_SoundChannels-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

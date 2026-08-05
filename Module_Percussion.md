@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+Percussion is a SoundChannels voice-generator module, supplying percussion synthesis routines that SoundChannels can install and invoke for attached channels. It tracks SoundChannels coming and going, and refreshes localised voice names when ResourceFS starts.
+
+
+
+## Relationships
+
+![Diagram from Module_Percussion](https://ro64status.riscos.online/Module_Percussion-02-6495bc5644286a03.png)
+
+![Diagram from Module_Percussion](https://ro64status.riscos.online/Module_Percussion-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

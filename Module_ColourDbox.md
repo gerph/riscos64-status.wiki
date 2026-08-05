@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+ColourDbox is a Toolbox colour-selection dialogue object, normally coordinating with the Colour Picker to edit a chosen colour and delivering the result as Toolbox events.
+
+
+
+## Relationships
+
+![Diagram from Module_ColourDbox](https://ro64status.riscos.online/Module_ColourDbox-02-be499a52ed9c61be.png)
+
+![Diagram from Module_ColourDbox](https://ro64status.riscos.online/Module_ColourDbox-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

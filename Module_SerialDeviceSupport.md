@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+SerialDeviceSupport is common support for serial drivers, separating shared serial configuration/device logic from the hardware-specific Serial and DualSerial drivers.
+
+
+
+## Relationships
+
+![Diagram from Module_SerialDeviceSupport](https://ro64status.riscos.online/Module_SerialDeviceSupport-02-dbb7e61c90172502.png)
+
+![Diagram from Module_SerialDeviceSupport](https://ro64status.riscos.online/Module_SerialDeviceSupport-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

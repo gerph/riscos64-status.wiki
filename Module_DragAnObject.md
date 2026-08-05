@@ -23,9 +23,22 @@
 |   0.00% |   0.00% |
 
 
+## Summary
+
+DragAnObj supplies standard desktop drag feedback for arbitrary objects, allowing a Wimp client to present and move a dragged object consistently.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/draganobject.html)
+
+
+## Relationships
+
+![Diagram from Module_DragAnObject](https://ro64status.riscos.online/Module_DragAnObject-02-e4bb7884436dba57.png)
+
+![Diagram from Module_DragAnObject](https://ro64status.riscos.online/Module_DragAnObject-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

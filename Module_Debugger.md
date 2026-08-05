@@ -23,9 +23,22 @@
 |  19.64% |  77.27% |  50.00% |   0.00% |  36.96% |
 
 
+## Summary
+
+Debugger is the low-level RISC OS debugger/disassembler module, including ARM and Thumb disassembly support plus debugger workspace, floating-point and option handling.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/debugger.html)
+
+
+## Relationships
+
+![Diagram from Module_Debugger](https://ro64status.riscos.online/Module_Debugger-02-6cfb0d25e3d2a0ac.png)
+
+![Diagram from Module_Debugger](https://ro64status.riscos.online/Module_Debugger-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

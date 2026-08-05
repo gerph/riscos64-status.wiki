@@ -9,9 +9,22 @@
 | WindowManager | ROM modules |  |  |  |  | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Summary
+
+Wimp is the Window Manager Protocol implementation: it owns RISC OS desktop windows, icons, menus, pointer/keyboard dispatch and task-to-task Wimp messaging. It is the foundational desktop service used by Filer, Pinboard, Switcher, TaskWindow, Toolbox and almost every GUI application; it reacts to memory/mode/resource changes so those clients see a consistent desktop.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/wimp.html)
+
+
+## Relationships
+
+![Diagram from Module_WindowManager](https://ro64status.riscos.online/Module_WindowManager-01-0c08b2c3200fdd55.png)
+
+![Diagram from Module_WindowManager](https://ro64status.riscos.online/Module_WindowManager-02-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

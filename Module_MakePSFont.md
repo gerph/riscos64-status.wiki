@@ -23,9 +23,22 @@
 |  50.00% |  50.00% |
 
 
+## Summary
+
+library-initialisation-code: _makepsf_initialisemodule
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/makepsfont.html)
+
+
+## Relationships
+
+![Diagram from Module_MakePSFont](https://ro64status.riscos.online/Module_MakePSFont-02-008174336aa345d7.png)
+
+![Diagram from Module_MakePSFont](https://ro64status.riscos.online/Module_MakePSFont-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

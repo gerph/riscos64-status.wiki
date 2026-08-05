@@ -1,6 +1,5 @@
 # Module: BufferManager
 
-
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -24,9 +23,23 @@
 |  95.00% |   0.00% |  50.00% |  80.00% | 100.00% | 100.00% | 100.00% | 100.00% |  82.86% |
 
 
+## Summary
+
+BufferManager owns shared character buffers used by DeviceFS-backed drivers. It links devices to buffers, schedules filling/emptying, and drives the BufferFilling/BufferEmptying upcall path used by serial and parallel-style devices.
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/bufferman.html)
+
+
+## Relationships
+
+![Diagram from Module_BufferManager](https://ro64status.riscos.online/Module_BufferManager-02-c68ed055700b1eae.png)
+
+![Diagram from Module_BufferManager](https://ro64status.riscos.online/Module_BufferManager-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

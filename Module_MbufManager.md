@@ -23,6 +23,17 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+mbufmanager implements the mbuf packet-buffer primitives used by the TCP/IP stack: allocating, chaining and copying packet data and maintaining core buffer state.
+
+
+
+## Relationships
+
+_Relationship diagram not yet generated._
+
+
 ## Discovered features
 
 

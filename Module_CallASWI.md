@@ -9,6 +9,17 @@
 | CallASWI | ROM modules |  |  |  |  | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Summary
+
+CallASWI is a compatibility support module for old RISC OS releases, supplying the mechanism required to call arbitrary SWIs from assembler/application code where the native environment lacks the newer facility.
+
+
+
+## Relationships
+
+_Relationship diagram not yet generated._
+
+
 ## Discovered features
 
 

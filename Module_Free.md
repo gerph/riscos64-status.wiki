@@ -23,9 +23,22 @@
 |   7.14% |   0.00% |   0.00% |   0.00% |   0.00% |   4.35% |
 
 
+## Summary
+
+Free is the desktop free-space provider registry. Filing-system-specific backends (ADFS, NFS, SCSI and PCCardFS) register with its two public SWIs so the desktop Free application can obtain a consistent free-space view.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/freenew.html)
+
+
+## Relationships
+
+![Diagram from Module_Free](https://ro64status.riscos.online/Module_Free-02-97239e2f3465bd7f.png)
+
+![Diagram from Module_Free](https://ro64status.riscos.online/Module_Free-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

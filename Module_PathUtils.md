@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+PathUtils is a small path-manipulation utility module. It enumerates a search path, joins path components and removes a component without requiring each caller to reimplement RISC OS path syntax.
+
+
+
+## Relationships
+
+![Diagram from Module_PathUtils](https://ro64status.riscos.online/Module_PathUtils-02-7079274f859095fd.png)
+
+![Diagram from Module_PathUtils](https://ro64status.riscos.online/Module_PathUtils-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

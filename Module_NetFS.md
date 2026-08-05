@@ -23,9 +23,22 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+NetFS is the classic Econet/AUN network filing system. It maps RISC OS file operations onto remote file servers, manages network login/catalogue/cache state and supplies a FileSwitch filing-system entry.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/netfs.html)
+
+
+## Relationships
+
+![Diagram from Module_NetFS](https://ro64status.riscos.online/Module_NetFS-02-36274732f7df1750.png)
+
+![Diagram from Module_NetFS](https://ro64status.riscos.online/Module_NetFS-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

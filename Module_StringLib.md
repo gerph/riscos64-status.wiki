@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+StringLib is a SoundChannels voice-generator module providing string instrument synthesis routines. It re-registers its voices when SoundChannels returns and refreshes localised names after ResourceFS starts.
+
+
+
+## Relationships
+
+![Diagram from Module_StringLib](https://ro64status.riscos.online/Module_StringLib-02-048de14fffe8e47c.png)
+
+![Diagram from Module_StringLib](https://ro64status.riscos.online/Module_StringLib-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

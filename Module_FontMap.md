@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+FontMap translates font identifiers/mappings for clients that need stable mapping across the Font Manager's current font set; it reloads resources and reacts to font changes.
+
+
+
+## Relationships
+
+![Diagram from Module_FontMap](https://ro64status.riscos.online/Module_FontMap-02-f244551089699d70.png)
+
+![Diagram from Module_FontMap](https://ro64status.riscos.online/Module_FontMap-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

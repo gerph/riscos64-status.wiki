@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+FileInfo is a Toolbox object class for displaying/editing file information in standard UI. Like other Toolbox classes it has object/task/filter/create/show/hide lifecycle layers rather than owning the Wimp directly.
+
+
+
+## Relationships
+
+![Diagram from Module_FileInfo](https://ro64status.riscos.online/Module_FileInfo-02-61e493c6a80e86bd.png)
+
+![Diagram from Module_FileInfo](https://ro64status.riscos.online/Module_FileInfo-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

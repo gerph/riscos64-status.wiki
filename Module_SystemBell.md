@@ -23,6 +23,19 @@
 | 100.00% | 100.00% |
 
 
+## Summary
+
+SystemBell provides the default system bell and allows an external bell provider to take over.
+
+
+
+## Relationships
+
+![Diagram from Module_SystemBell](https://ro64status.riscos.online/Module_SystemBell-02-f14cbbd0bef4f27b.png)
+
+![Diagram from Module_SystemBell](https://ro64status.riscos.online/Module_SystemBell-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

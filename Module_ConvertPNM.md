@@ -1,5 +1,6 @@
 # Module: ConvertPNM
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | Services | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
+
+
+## Relationships
+
+![Diagram from Module_ConvertPNM](https://ro64status.riscos.online/Module_ConvertPNM-02-6cffe30aa4989485.png)
+
+![Diagram from Module_ConvertPNM](https://ro64status.riscos.online/Module_ConvertPNM-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

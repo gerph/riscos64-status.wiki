@@ -1,5 +1,6 @@
 # Module: ColourMap
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | SWIs | TOTAL |
 | --- | --- |
 |  50.00% |  50.00% |
+
+
+## Relationships
+
+![Diagram from Module_ColourMap](https://ro64status.riscos.online/Module_ColourMap-02-bd91506a1acacb4f.png)
+
+![Diagram from Module_ColourMap](https://ro64status.riscos.online/Module_ColourMap-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

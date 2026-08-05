@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+InetServices is the system network service-name database/utility. It resolves service names to ports and protocols, decodes socket errors and can construct a services menu.
+
+
+
+## Relationships
+
+![Diagram from Module_InetServices](https://ro64status.riscos.online/Module_InetServices-02-378c6950eeb04d70.png)
+
+![Diagram from Module_InetServices](https://ro64status.riscos.online/Module_InetServices-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

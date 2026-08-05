@@ -23,6 +23,19 @@
 |  96.15% | 100.00% | 100.00% | 100.00% |  97.22% |
 
 
+## Summary
+
+* C Module Header for MimeMap module
+
+
+
+## Relationships
+
+![Diagram from Module_MimeMap](https://ro64status.riscos.online/Module_MimeMap-02-a3558705c394ef88.png)
+
+![Diagram from Module_MimeMap](https://ro64status.riscos.online/Module_MimeMap-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

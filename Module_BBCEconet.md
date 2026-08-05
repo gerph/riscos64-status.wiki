@@ -28,6 +28,14 @@
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/bbceconet.html)
 
+
+## Relationships
+
+![Diagram from Module_BBCEconet](https://ro64status.riscos.online/Module_BBCEconet-02-9ee65bbde4f21ce9.png)
+
+![Diagram from Module_BBCEconet](https://ro64status.riscos.online/Module_BBCEconet-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

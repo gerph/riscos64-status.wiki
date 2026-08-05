@@ -23,9 +23,22 @@
 |  15.38% |   0.00% |  50.00% |   0.00% |  50.00% |   0.00% |  20.45% |
 
 
+## Summary
+
+ResourceFS is the ROM/RMA resource filing system. Modules register embedded, named resource files (messages, sprites, templates, etc.); ResourceFS links them into Resources: and notifies consumers after the combined resource namespace changes.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/resourcefs.html)
+
+
+## Relationships
+
+![Diagram from Module_ResourceFS](https://ro64status.riscos.online/Module_ResourceFS-02-a3dd683d6263a71a.png)
+
+![Diagram from Module_ResourceFS](https://ro64status.riscos.online/Module_ResourceFS-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

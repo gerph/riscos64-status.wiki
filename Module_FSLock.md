@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+FSLock provides a lock/status control service for filing systems, including a deferred callback used to discover hard-drive names. It is a policy/control adjunct, not a filesystem implementation.
+
+
+
+## Relationships
+
+![Diagram from Module_FSLock](https://ro64status.riscos.online/Module_FSLock-02-41cd2907e9c9ec13.png)
+
+![Diagram from Module_FSLock](https://ro64status.riscos.online/Module_FSLock-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+FontMenu is a Toolbox menu object that presents fonts and rebuilds when the Font Manager reports a font-set change.
+
+
+
+## Relationships
+
+![Diagram from Module_FontMenu](https://ro64status.riscos.online/Module_FontMenu-02-3d59e01272ae3766.png)
+
+![Diagram from Module_FontMenu](https://ro64status.riscos.online/Module_FontMenu-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

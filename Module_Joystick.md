@@ -23,9 +23,22 @@
 |  33.33% |   0.00% |   0.00% |  20.00% |
 
 
+## Summary
+
+Joystick exposes the machine joystick hardware through a small Joystick SWI interface, converting physical joystick state into the standard RISC OS joystick representation.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/16bitjoystick.html)
+
+
+## Relationships
+
+![Diagram from Module_Joystick](https://ro64status.riscos.online/Module_Joystick-02-3c2124d17535ae02.png)
+
+![Diagram from Module_Joystick](https://ro64status.riscos.online/Module_Joystick-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

@@ -1,5 +1,6 @@
 # Module: PDriverDP
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | Services | Vectors | Uses Services | Uses Vectors | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
+
+
+## Relationships
+
+![Diagram from Module_PDriverDP](https://ro64status.riscos.online/Module_PDriverDP-02-9c9b7e75573e584d.png)
+
+![Diagram from Module_PDriverDP](https://ro64status.riscos.online/Module_PDriverDP-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+PS2Driver is the hardware driver for PS/2 keyboard/mouse devices. It decodes PS/2 protocol traffic, supplies the system input path and carries configuration/message support for the device.
+
+
+
+## Relationships
+
+![Diagram from Module_PS2Driver](https://ro64status.riscos.online/Module_PS2Driver-02-76aa5b1903282f94.png)
+
+![Diagram from Module_PS2Driver](https://ro64status.riscos.online/Module_PS2Driver-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

@@ -23,6 +23,19 @@
 |   0.00% | 100.00% |   0.00% |  88.24% |
 
 
+## Summary
+
+SpriteUtils is a sprite manipulation utility module. It claims an OS vector and provides shared sprite functions used by graphical clients, with separate message and workspace support.
+
+
+
+## Relationships
+
+![Diagram from Module_SpriteUtils](https://ro64status.riscos.online/Module_SpriteUtils-02-ef61c1f41e0c91f2.png)
+
+![Diagram from Module_SpriteUtils](https://ro64status.riscos.online/Module_SpriteUtils-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

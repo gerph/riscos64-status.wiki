@@ -1,5 +1,6 @@
 # Module: ConvertXBM
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | TOTAL |
 | --- | --- |
 |  50.00% |  50.00% |
+
+
+## Relationships
+
+![Diagram from Module_ConvertXBM](https://ro64status.riscos.online/Module_ConvertXBM-02-1061c181f74cb7b9.png)
+
+![Diagram from Module_ConvertXBM](https://ro64status.riscos.online/Module_ConvertXBM-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

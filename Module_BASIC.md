@@ -1,6 +1,5 @@
 # Module: BASIC
 
-
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -24,9 +23,23 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+BASIC is the RISC OS BBC BASIC interpreter module, responsible for executing BASIC programs and providing the BASIC command/runtime environment.
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/basic.html)
+
+
+## Relationships
+
+![Diagram from Module_BASIC](https://ro64status.riscos.online/Module_BASIC-02-610d4fd9f84f132e.png)
+
+![Diagram from Module_BASIC](https://ro64status.riscos.online/Module_BASIC-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

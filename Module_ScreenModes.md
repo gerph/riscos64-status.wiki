@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+ScreenModes supplies the screen-mode catalogue/query interface and participates in mode enumeration/extension. It issues Service_ModeFileChanged when the configured mode definitions change.
+
+
+
+## Relationships
+
+![Diagram from Module_ScreenModes](https://ro64status.riscos.online/Module_ScreenModes-02-cb72e97ecbb5ca37.png)
+
+![Diagram from Module_ScreenModes](https://ro64status.riscos.online/Module_ScreenModes-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

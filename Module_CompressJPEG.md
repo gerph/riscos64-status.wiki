@@ -1,6 +1,5 @@
 # Module: CompressJPEG
 
-
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -24,9 +23,23 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+CompressJPEG is the JPEG compression module, adapting the Independent JPEG Group codec to RISC OS module/SWI use. It is the compression-side counterpart to JPEG decoding/rendering components.
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/compressjpeg.html)
+
+
+## Relationships
+
+![Diagram from Module_CompressJPEG](https://ro64status.riscos.online/Module_CompressJPEG-02-6cb1afc96fc71645.png)
+
+![Diagram from Module_CompressJPEG](https://ro64status.riscos.online/Module_CompressJPEG-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

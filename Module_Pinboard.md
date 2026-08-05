@@ -23,9 +23,22 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+Pinboard is the desktop-background and pinned-object application. It starts after Wimp and Filer, owns the backdrop/desktop icons and responds to memory/resource changes so the persistent desktop presentation can be rebuilt.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/pinboard.html)
+
+
+## Relationships
+
+![Diagram from Module_Pinboard](https://ro64status.riscos.online/Module_Pinboard-02-2578d6169fd6d4c5.png)
+
+![Diagram from Module_Pinboard](https://ro64status.riscos.online/Module_Pinboard-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

@@ -1,5 +1,6 @@
 # Module: ConvertGIF
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | Services | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
+
+
+## Relationships
+
+![Diagram from Module_ConvertGIF](https://ro64status.riscos.online/Module_ConvertGIF-02-a988275d329ef0a0.png)
+
+![Diagram from Module_ConvertGIF](https://ro64status.riscos.online/Module_ConvertGIF-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+SysLog supplies system logging facilities, including configuration, host-name lookup, ticker/callback scheduling and a server. It follows Internet interface-status changes so logging transport state is correctly updated during network bring-up/shutdown.
+
+
+
+## Relationships
+
+![Diagram from Module_SysLog](https://ro64status.riscos.online/Module_SysLog-02-6e3420c114c8f06f.png)
+
+![Diagram from Module_SysLog](https://ro64status.riscos.online/Module_SysLog-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+ConvertBMP is an ImageFileConvert plugin that converts BMP/DIB images to RISC OS sprites and can produce BMP from sprites. It registers its capability through the common ImageFileConvert interface rather than imposing a format-specific API on applications.
+
+
+
+## Relationships
+
+![Diagram from Module_ConvertBMP](https://ro64status.riscos.online/Module_ConvertBMP-02-1a7c29c53b987437.png)
+
+![Diagram from Module_ConvertBMP](https://ro64status.riscos.online/Module_ConvertBMP-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

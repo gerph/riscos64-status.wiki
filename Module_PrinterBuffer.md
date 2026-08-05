@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+PrinterBuffer is the OS printer output buffer and driver bridge. It is started/reinitialised when the Kernel buffer system starts.
+
+
+
+## Relationships
+
+![Diagram from Module_PrinterBuffer](https://ro64status.riscos.online/Module_PrinterBuffer-02-7bc435f07fb8fcba.png)
+
+![Diagram from Module_PrinterBuffer](https://ro64status.riscos.online/Module_PrinterBuffer-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

@@ -23,9 +23,22 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+Fonts is the Font Manager: it manages font resources and rendering/printing support, reacts to mode, reset, Wimp error and territory changes, and issues the internationalisation service used by other text/rendering components.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/fontmanager.html)
+
+
+## Relationships
+
+![Diagram from Module_FontManager](https://ro64status.riscos.online/Module_FontManager-02-dc4a11898f267772.png)
+
+![Diagram from Module_FontManager](https://ro64status.riscos.online/Module_FontManager-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

@@ -23,7 +23,7 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
-## Overview
+## Summary
 
 The Kernel is being worked on in parts, to allow it to have delineated
 implementation. This component provides `OS_Byte` implementation. The

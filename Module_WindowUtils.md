@@ -9,6 +9,17 @@
 | WindowUtils | ROM modules |  |  |  |  | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Summary
+
+WimpUtils (titled WindowUtils) is a small support module providing reusable Wimp window utility operations for desktop applications.
+
+
+
+## Relationships
+
+_Relationship diagram not yet generated._
+
+
 ## Discovered features
 
 

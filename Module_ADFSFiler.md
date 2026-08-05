@@ -9,6 +9,19 @@
 | ADFSFiler | ROM modules |  |  |  |  | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Summary
+
+ADFSFiler is the desktop filer client for ADFS volumes: it registers its resources, starts with the Filer, and presents mounted ADFS discs rather than implementing disc access itself.
+
+
+
+## Relationships
+
+![Diagram from Module_ADFSFiler](https://ro64status.riscos.online/Module_ADFSFiler-01-3e162a84153d7a40.png)
+
+![Diagram from Module_ADFSFiler](https://ro64status.riscos.online/Module_ADFSFiler-02-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

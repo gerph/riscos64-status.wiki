@@ -1,5 +1,6 @@
 # Module: ConvertSprite
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
+
+
+## Relationships
+
+![Diagram from Module_ConvertSprite](https://ro64status.riscos.online/Module_ConvertSprite-02-748d1b78ce4951c8.png)
+
+![Diagram from Module_ConvertSprite](https://ro64status.riscos.online/Module_ConvertSprite-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

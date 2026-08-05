@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+UK is the concrete United Kingdom territory plug-in: it supplies UK date/time/calendar, collation/transform and symbol tables, installs UK$Path and opens UK message resources when the Territory Manager is available.
+
+
+
+## Relationships
+
+![Diagram from Module_UK](https://ro64status.riscos.online/Module_UK-02-b873193846015a12.png)
+
+![Diagram from Module_UK](https://ro64status.riscos.online/Module_UK-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

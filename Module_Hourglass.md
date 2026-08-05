@@ -23,9 +23,22 @@
 |  76.92% | 100.00% |  71.43% |   0.00% |  73.91% |
 
 
+## Summary
+
+Hourglass is the standard busy/progress pointer module. It maintains nested busy and percentage state, changes pointer/palette data and exposes the Hourglass SWI chunk for On, Off, Smash, Start and progress operations.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/hourglass.html)
+
+
+## Relationships
+
+![Diagram from Module_Hourglass](https://ro64status.riscos.online/Module_Hourglass-02-51f37c51863a5b1b.png)
+
+![Diagram from Module_Hourglass](https://ro64status.riscos.online/Module_Hourglass-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

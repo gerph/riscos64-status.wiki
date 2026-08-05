@@ -1,6 +1,5 @@
 # Module: ColourTrans
 
-
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -24,9 +23,23 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+Colours is the ColourTrans/colour-translation rendering service. It tracks mode, calibration and palette-related changes and is used by rendering clients to map colours correctly between sprites, screen modes and output contexts.
+
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/colourtrans.html)
+
+
+## Relationships
+
+![Diagram from Module_ColourTrans](https://ro64status.riscos.online/Module_ColourTrans-02-84e62ab037009cab.png)
+
+![Diagram from Module_ColourTrans](https://ro64status.riscos.online/Module_ColourTrans-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

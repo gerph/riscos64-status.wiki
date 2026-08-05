@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+SharedSound is a higher-level multiplexing sound framework: clients install named sample-producing handlers, while SharedSound selects and drives them through either SoundDMA's 16-bit linear-handler interface or the legacy SoundChannels path. It tracks sound-system restarts, can resample handlers to the chosen hardware rate, and also registers as a SoundDriver recording driver.
+
+
+
+## Relationships
+
+![Diagram from Module_SharedSound](https://ro64status.riscos.online/Module_SharedSound-02-7b6d5e06d05511d3.png)
+
+![Diagram from Module_SharedSound](https://ro64status.riscos.online/Module_SharedSound-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+Messages is the UK/global message-resource provider. It registers its embedded message files in ResourceFS and restores them on ResourceFSStarting; MessageTrans then opens and translates these files for other components.
+
+
+
+## Relationships
+
+![Diagram from Module_Messages](https://ro64status.riscos.online/Module_Messages-02-45199bce27afaea1.png)
+
+![Diagram from Module_Messages](https://ro64status.riscos.online/Module_Messages-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

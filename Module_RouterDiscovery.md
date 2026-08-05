@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+RouterDiscovery implements ICMP Router Discovery per interface, allowing host/router/remove control and reporting status/statistics.
+
+
+
+## Relationships
+
+![Diagram from Module_RouterDiscovery](https://ro64status.riscos.online/Module_RouterDiscovery-02-3a48e948573a29ea.png)
+
+![Diagram from Module_RouterDiscovery](https://ro64status.riscos.online/Module_RouterDiscovery-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

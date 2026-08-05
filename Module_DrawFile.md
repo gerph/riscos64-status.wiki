@@ -23,9 +23,22 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+DrawFile provides the stable SWI interface for rendering Draw files, calculating their bounding boxes and declaring their fonts. It is the consumer-facing wrapper around Draw module rendering.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/drawfile.html)
+
+
+## Relationships
+
+![Diagram from Module_DrawFile](https://ro64status.riscos.online/Module_DrawFile-02-2ed1ffae9e23c5ed.png)
+
+![Diagram from Module_DrawFile](https://ro64status.riscos.online/Module_DrawFile-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

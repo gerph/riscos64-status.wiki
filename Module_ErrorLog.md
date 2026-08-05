@@ -1,5 +1,6 @@
 # Module: ErrorLog
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -22,6 +23,13 @@
 | Functionality | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- |
 | 100.00% | 100.00% | 100.00% | 100.00% |
+
+
+## Relationships
+
+![Diagram from Module_ErrorLog](https://ro64status.riscos.online/Module_ErrorLog-02-1d2d365a3eba1fef.png)
+
+![Diagram from Module_ErrorLog](https://ro64status.riscos.online/Module_ErrorLog-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

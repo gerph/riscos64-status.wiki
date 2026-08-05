@@ -1,5 +1,6 @@
 # Module: ConvertDoom
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -9,6 +10,13 @@
 | ConvertDoom | ROM modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Relationships
+
+![Diagram from Module_ConvertDoom](https://ro64status.riscos.online/Module_ConvertDoom-01-97cb873b10ff287b.png)
+
+![Diagram from Module_ConvertDoom](https://ro64status.riscos.online/Module_ConvertDoom-02-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

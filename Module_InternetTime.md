@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+InternetTime collects Internet/DCI network statistics and uses Internet events to update its state; it is the network-time/status support module rather than a transport driver.
+
+
+
+## Relationships
+
+![Diagram from Module_InternetTime](https://ro64status.riscos.online/Module_InternetTime-02-6bdb635da940d2e8.png)
+
+![Diagram from Module_InternetTime](https://ro64status.riscos.online/Module_InternetTime-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

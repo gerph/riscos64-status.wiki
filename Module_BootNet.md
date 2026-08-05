@@ -1,5 +1,6 @@
 # Module: BootNet
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,11 @@
 |
 |
 |
+
+
+## Relationships
+
+_Relationship diagram not yet generated._
 
 
 ## Discovered features

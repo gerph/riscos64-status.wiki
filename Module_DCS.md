@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+DCS (Device Control/Configuration-style dialogue) is a Toolbox object class with its own quit-class handling, used for standard dialogue interaction rather than an independent desktop subsystem.
+
+
+
+## Relationships
+
+![Diagram from Module_DCS](https://ro64status.riscos.online/Module_DCS-02-38d1e4aae6947bb9.png)
+
+![Diagram from Module_DCS](https://ro64status.riscos.online/Module_DCS-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

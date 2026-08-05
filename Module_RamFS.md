@@ -23,9 +23,22 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+RAMFS is a volatile RAM-backed FileCore-compatible filing system. It supplies disc/drive/free-space and sector operations while storing the filesystem in a dynamic area rather than persistent media.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/ramfs.html)
+
+
+## Relationships
+
+![Diagram from Module_RamFS](https://ro64status.riscos.online/Module_RamFS-02-42dac9e4f88e1cd2.png)
+
+![Diagram from Module_RamFS](https://ro64status.riscos.online/Module_RamFS-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

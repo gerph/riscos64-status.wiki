@@ -23,6 +23,19 @@
 | 100.00% | 100.00% |
 
 
+## Summary
+
+ConvertClear is an ImageFileConvert converter plug-in for the Clear image/screen format. It registers with ImageFileConvert and follows its start/dying/converter-changed service lifecycle.
+
+
+
+## Relationships
+
+![Diagram from Module_ConvertClear](https://ro64status.riscos.online/Module_ConvertClear-02-60028860e4765bfa.png)
+
+![Diagram from Module_ConvertClear](https://ro64status.riscos.online/Module_ConvertClear-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

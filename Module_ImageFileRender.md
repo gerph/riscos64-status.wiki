@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+ImageFileRender is the pluggable image-renderer registry and common rendering API. Renderer modules register/deregister capabilities; callers render, obtain bounds, transform images, declare fonts and enumerate renderer metadata without knowing a particular file format.
+
+
+
+## Relationships
+
+![Diagram from Module_ImageFileRender](https://ro64status.riscos.online/Module_ImageFileRender-02-aff02fc29abb9e36.png)
+
+![Diagram from Module_ImageFileRender](https://ro64status.riscos.online/Module_ImageFileRender-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

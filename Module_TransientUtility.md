@@ -1,5 +1,6 @@
 # Module: TransientUtility
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | Commands | Services | Vectors | TOTAL |
 | --- | --- | --- | --- | --- |
 |   0.00% |  50.00% |  50.00% |  50.00% |  16.67% |
+
+
+## Relationships
+
+![Diagram from Module_TransientUtility](https://ro64status.riscos.online/Module_TransientUtility-02-55c7fa6cb895f7bf.png)
+
+![Diagram from Module_TransientUtility](https://ro64status.riscos.online/Module_TransientUtility-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

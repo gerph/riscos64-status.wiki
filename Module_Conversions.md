@@ -23,6 +23,19 @@
 | 100.00% | 100.00% | 100.00% |
 
 
+## Summary
+
+Conversions implements standard number/string and character conversion helpers used by core OS SWIs and commands, separated from the kernel for modular builds.
+
+
+
+## Relationships
+
+![Diagram from Module_Conversions](https://ro64status.riscos.online/Module_Conversions-02-3d4824017f63828f.png)
+
+![Diagram from Module_Conversions](https://ro64status.riscos.online/Module_Conversions-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

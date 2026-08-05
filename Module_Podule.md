@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+Podule is the expansion-card manager. It enumerates podule ROMs, validates ROM data, exposes podule information/control to software and provides the commands and support needed by expansion-card drivers.
+
+
+
+## Relationships
+
+![Diagram from Module_Podule](https://ro64status.riscos.online/Module_Podule-02-cc90478ec81b6aa3.png)
+
+![Diagram from Module_Podule](https://ro64status.riscos.online/Module_Podule-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

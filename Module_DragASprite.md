@@ -23,9 +23,22 @@
 |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+DragASprit supplies sprite-based drag feedback, the companion primitive for clients that need to drag an image/sprite rather than an abstract object.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/dragasprite.html)
+
+
+## Relationships
+
+![Diagram from Module_DragASprite](https://ro64status.riscos.online/Module_DragASprite-02-22ca9510d4510831.png)
+
+![Diagram from Module_DragASprite](https://ro64status.riscos.online/Module_DragASprite-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

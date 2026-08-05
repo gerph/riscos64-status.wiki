@@ -27,6 +27,14 @@
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/wavesynth.html)
 
+
+## Relationships
+
+![Diagram from Module_WaveSynth](https://ro64status.riscos.online/Module_WaveSynth-02-fcd9cdd1d17ebd3c.png)
+
+![Diagram from Module_WaveSynth](https://ro64status.riscos.online/Module_WaveSynth-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

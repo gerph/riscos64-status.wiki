@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+SaveAs is the Toolbox save/export dialogue object. It handles the standard RISC OS drag-to-save protocol and reports the application's save selection through Toolbox events.
+
+
+
+## Relationships
+
+![Diagram from Module_SaveAs](https://ro64status.riscos.online/Module_SaveAs-02-5d323dff97a049bc.png)
+
+![Diagram from Module_SaveAs](https://ro64status.riscos.online/Module_SaveAs-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

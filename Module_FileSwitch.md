@@ -23,10 +23,23 @@
 |   1.19% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.80% |
 
 
+## Summary
+
+FileSwitch is the generic pathname/file-handle layer of RISC OS. It implements the OS_Find, OS_File, OS_GBPB, OS_Args and OS_FSControl family, canonicalises paths, tracks open streams/current directories and dispatches operations to the active filing system (for example FileCore, NetFS or ResourceFS).
+
+
 ## Documentation
 
 * URL: [PRM](http://www.riscos.com/support/developers/prm/fileswitch.html)
 * URL: [PRM](http://www.riscos.com/support/developers/prm/fileswitchnew.html)
+
+
+## Relationships
+
+![Diagram from Module_FileSwitch](https://ro64status.riscos.online/Module_FileSwitch-02-b3b071dda66b1309.png)
+
+![Diagram from Module_FileSwitch](https://ro64status.riscos.online/Module_FileSwitch-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+Display is the desktop display-configuration/front-end component. It responds to mode, calibration and palette changes and to the Wimp/Filer start sequence, presenting and maintaining the user's display settings.
+
+
+
+## Relationships
+
+![Diagram from Module_DisplayManager](https://ro64status.riscos.online/Module_DisplayManager-02-b1904e794f5cfdfd.png)
+
+![Diagram from Module_DisplayManager](https://ro64status.riscos.online/Module_DisplayManager-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

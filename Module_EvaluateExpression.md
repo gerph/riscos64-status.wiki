@@ -32,6 +32,14 @@ The expectation is that there will be both command line versions of the
 implementation that can be used for testing, and a module which
 implements the equivalent of the `OS_EvaluateExpression` SWI calls.
 
+
+## Relationships
+
+![Diagram from Module_EvaluateExpression](https://ro64status.riscos.online/Module_EvaluateExpression-02-505c3239f53e39e7.png)
+
+![Diagram from Module_EvaluateExpression](https://ro64status.riscos.online/Module_EvaluateExpression-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

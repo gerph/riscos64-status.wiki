@@ -1,5 +1,6 @@
 # Module: LegacyScreen
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,11 @@
 | Services | Vectors | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
+
+
+## Relationships
+
+_Relationship diagram not yet generated._
 
 
 ## Discovered features

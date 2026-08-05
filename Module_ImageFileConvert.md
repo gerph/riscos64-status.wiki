@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+ImageFileConvert is the companion pluggable image-converter registry. It lets converter modules register their formats and lets callers convert/enumerate/query converters through one API; it tracks ImageFileRender lifetime because conversion can require rendering support.
+
+
+
+## Relationships
+
+![Diagram from Module_ImageFileConvert](https://ro64status.riscos.online/Module_ImageFileConvert-02-e4a808fe071ad9d1.png)
+
+![Diagram from Module_ImageFileConvert](https://ro64status.riscos.online/Module_ImageFileConvert-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

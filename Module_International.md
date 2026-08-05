@@ -23,9 +23,22 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+International is the central locale/internationalisation broker. It supplies the International service interface used to locate country-specific behaviour and resources, and restores its ResourceFS files when ResourceFS restarts.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/international.html)
+
+
+## Relationships
+
+![Diagram from Module_International](https://ro64status.riscos.online/Module_International-02-54f511d7b842f845.png)
+
+![Diagram from Module_International](https://ro64status.riscos.online/Module_International-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

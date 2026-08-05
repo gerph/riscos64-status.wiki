@@ -1,5 +1,6 @@
 # Module: RTCHW
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,11 @@
 | Functionality | Vectors | TOTAL |
 | --- | --- | --- |
 |   0.00% |   0.00% |   0.00% |
+
+
+## Relationships
+
+_Relationship diagram not yet generated._
 
 
 ## Discovered features

@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+Obey implements execution of RISC OS Obey command files, the command-script mechanism used during boot and application setup.
+
+
+
+## Relationships
+
+![Diagram from Module_Obey](https://ro64status.riscos.online/Module_Obey-02-1e5054fd9895caa3.png)
+
+![Diagram from Module_Obey](https://ro64status.riscos.online/Module_Obey-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

@@ -23,9 +23,22 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+DOSFS is a MultiFS image filing system for mounting and accessing PC DOS/FAT discs (or images). It translates DOS names, timestamps and on-disc layout into RISC OS filing-system operations and participates in the format-identification protocol.
+
+
 ## Documentation
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/dosfsnew.html)
+
+
+## Relationships
+
+![Diagram from Module_DOSFS](https://ro64status.riscos.online/Module_DOSFS-02-d4416c98e758ec28.png)
+
+![Diagram from Module_DOSFS](https://ro64status.riscos.online/Module_DOSFS-03-ba44670b423e3d18.png)
+
 
 ## Discovered features
 

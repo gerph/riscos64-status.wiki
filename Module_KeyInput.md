@@ -23,6 +23,17 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+KeyInput is a keyboard-input helper/driver module. Its SWIs test or scan one/multiple keys, and it intercepts KeyV (with old-vector chaining) to implement the input semantics.
+
+
+
+## Relationships
+
+_Relationship diagram not yet generated._
+
+
 ## Discovered features
 
 

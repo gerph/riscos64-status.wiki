@@ -1,5 +1,6 @@
 # Module: OSSWIs
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 |  68.57% |  55.56% |  65.91% |
+
+
+## Relationships
+
+![Diagram from Module_OSSWIs](https://ro64status.riscos.online/Module_OSSWIs-02-4cc6b8b077e4777f.png)
+
+![Diagram from Module_OSSWIs](https://ro64status.riscos.online/Module_OSSWIs-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+RTCAdjust is a small Real Time Clock adjustment module, providing the platform mechanism to correct/maintain the hardware clock's time relative to system time.
+
+
+
+## Relationships
+
+![Diagram from Module_RTCAdjust](https://ro64status.riscos.online/Module_RTCAdjust-02-e6bc2e1b0a4ebccf.png)
+
+![Diagram from Module_RTCAdjust](https://ro64status.riscos.online/Module_RTCAdjust-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

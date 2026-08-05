@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+Switcher is the desktop task-switcher and task-management UI. It tracks Wimp/Filer lifetime, screen-mode and dynamic-area changes, and TaskManager acknowledgements so it can show and switch the set of runnable desktop tasks, including their resource use.
+
+
+
+## Relationships
+
+![Diagram from Module_TaskManager](https://ro64status.riscos.online/Module_TaskManager-02-c0758bbb02bbf95d.png)
+
+![Diagram from Module_TaskManager](https://ro64status.riscos.online/Module_TaskManager-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

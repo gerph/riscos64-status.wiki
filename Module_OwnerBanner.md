@@ -23,6 +23,19 @@
 | 100.00% | 100.00% | 100.00% |
 
 
+## Summary
+
+OwnerBanner contributes a configurable ownership/welcome banner during OS and desktop startup. It reads system/mode information and responds to the banner services rather than supplying a public SWI interface.
+
+
+
+## Relationships
+
+![Diagram from Module_OwnerBanner](https://ro64status.riscos.online/Module_OwnerBanner-02-9772e20e9ae3004f.png)
+
+![Diagram from Module_OwnerBanner](https://ro64status.riscos.online/Module_OwnerBanner-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

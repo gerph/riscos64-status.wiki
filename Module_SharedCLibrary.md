@@ -9,6 +9,19 @@
 | SharedCLibrary | ROM modules | - |  |  |  | not built in repo, not tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Summary
+
+SCL is the Shared C Library module and its associated run-time. It provides a shared implementation of the Norcroft C library for applications/modules, manages its run-time/module initialisation, and carries ResourceFS messages for C-library diagnostics.
+
+
+
+## Relationships
+
+![Diagram from Module_SharedCLibrary](https://ro64status.riscos.online/Module_SharedCLibrary-01-4e313258888f52c5.png)
+
+![Diagram from Module_SharedCLibrary](https://ro64status.riscos.online/Module_SharedCLibrary-02-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

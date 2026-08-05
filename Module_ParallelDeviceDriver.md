@@ -23,6 +23,19 @@
 |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |   0.00% |
 
 
+## Summary
+
+ParallelDeviceDriver implements the parallel-printer/device port across IOC, IOMD/IOEB and FastCent variants. It uses DeviceFS streams and BufferManager buffering to provide interrupt-driven parallel output.
+
+
+
+## Relationships
+
+![Diagram from Module_ParallelDeviceDriver](https://ro64status.riscos.online/Module_ParallelDeviceDriver-02-ed1802034f7f1db3.png)
+
+![Diagram from Module_ParallelDeviceDriver](https://ro64status.riscos.online/Module_ParallelDeviceDriver-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

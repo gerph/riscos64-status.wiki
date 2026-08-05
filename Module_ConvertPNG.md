@@ -1,5 +1,6 @@
 # Module: ConvertPNG
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | SWIs | TOTAL |
 | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |
+
+
+## Relationships
+
+![Diagram from Module_ConvertPNG](https://ro64status.riscos.online/Module_ConvertPNG-02-9d8141dbf562248c.png)
+
+![Diagram from Module_ConvertPNG](https://ro64status.riscos.online/Module_ConvertPNG-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

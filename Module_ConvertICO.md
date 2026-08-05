@@ -1,5 +1,6 @@
 # Module: ConvertICO
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -21,6 +22,13 @@
 | Functionality | Services | Uses Services | TOTAL |
 | --- | --- | --- | --- |
 |  50.00% |  50.00% |  50.00% |  50.00% |
+
+
+## Relationships
+
+![Diagram from Module_ConvertICO](https://ro64status.riscos.online/Module_ConvertICO-02-d7e32e0e1c53273a.png)
+
+![Diagram from Module_ConvertICO](https://ro64status.riscos.online/Module_ConvertICO-03-ba44670b423e3d18.png)
 
 
 ## Discovered features

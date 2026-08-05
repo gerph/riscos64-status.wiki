@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+ClipboardHolder is the desktop clipboard holder. It owns copy/paste data, can save/restore it as files, processes Wimp messages, and can publish clipboard changes through the Freeway distributed-clipboard protocol.
+
+
+
+## Relationships
+
+![Diagram from Module_ClipboardHolder](https://ro64status.riscos.online/Module_ClipboardHolder-02-4858303dab94e88f.png)
+
+![Diagram from Module_ClipboardHolder](https://ro64status.riscos.online/Module_ClipboardHolder-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

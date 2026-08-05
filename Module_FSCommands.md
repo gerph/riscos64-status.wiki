@@ -23,6 +23,19 @@
 |  95.24% |  95.24% |
 
 
+## Summary
+
+FSCommands supplies the kernel-level *command implementations that operate through FileSwitch/filing systems (catalogue, directory, copy/rename-style filesystem commands).
+
+
+
+## Relationships
+
+![Diagram from Module_FSCommands](https://ro64status.riscos.online/Module_FSCommands-02-295295b15597bc16.png)
+
+![Diagram from Module_FSCommands](https://ro64status.riscos.online/Module_FSCommands-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

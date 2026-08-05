@@ -23,6 +23,19 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+DHCPClient configures IPv4 network interfaces dynamically through DHCP, maintains leases/state and contributes DCI statistics.
+
+
+
+## Relationships
+
+![Diagram from Module_DHCPClient](https://ro64status.riscos.online/Module_DHCPClient-02-200658d15b4115fa.png)
+
+![Diagram from Module_DHCPClient](https://ro64status.riscos.online/Module_DHCPClient-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

@@ -23,6 +23,17 @@
 |  50.00% |  50.00% |  50.00% |  50.00% |  50.00% |
 
 
+## Summary
+
+ReadLine implements the interactive line editor used by command prompts and other OS text-input clients.
+
+
+
+## Relationships
+
+_Relationship diagram not yet generated._
+
+
 ## Discovered features
 
 * Uses console input

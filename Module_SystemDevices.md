@@ -27,6 +27,14 @@
 
 URL: [PRM](http://www.riscos.com/support/developers/prm/systemdevs.html)
 
+
+## Relationships
+
+![Diagram from Module_SystemDevices](https://ro64status.riscos.online/Module_SystemDevices-02-e21e05fc43a3ce03.png)
+
+![Diagram from Module_SystemDevices](https://ro64status.riscos.online/Module_SystemDevices-03-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 

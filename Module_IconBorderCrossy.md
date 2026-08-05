@@ -1,5 +1,6 @@
 # Module: IconBorderCrossy
 
+
 <!-- GENERATED STATUS HEADER BEGIN -->
 
 ## Status summary
@@ -10,6 +11,13 @@
 | IconBorderCrossy | Additional modules | - | Built | Gerph |  | 32-bit built, 64-bit built, tested in repo |
 
 <!-- GENERATED STATUS HEADER END -->
+## Relationships
+
+![Diagram from Module_IconBorderCrossy](https://ro64status.riscos.online/Module_IconBorderCrossy-01-7423886af9a0c0fb.png)
+
+![Diagram from Module_IconBorderCrossy](https://ro64status.riscos.online/Module_IconBorderCrossy-02-ba44670b423e3d18.png)
+
+
 ## Discovered features
 
 
